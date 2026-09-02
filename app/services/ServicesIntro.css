@@ -1,0 +1,30 @@
+.services-intro {
+  background: #ffffff;
+  padding: 80px 40px 40px;
+}
+
+.services-intro-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.services-intro-body {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.services-intro-body strong {
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .services-intro {
+    padding: 60px 22px 30px;
+  }
+}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
+import BookNowButton from "./BookNowButton";
 import "./Hero.css";
 
 export default function Hero() {
@@ -39,9 +40,9 @@ export default function Hero() {
         </p>
 
         <div className="hero-ctas">
-          <Link href="#book" className="btn btn-primary">
+          <BookNowButton className="btn btn-primary">
             BOOK YOUR SLOT <FiArrowRight />
-          </Link>
+          </BookNowButton>
           <Link href="#services" className="btn btn-ghost">
             EXPLORE SERVICES <FiArrowRight />
           </Link>

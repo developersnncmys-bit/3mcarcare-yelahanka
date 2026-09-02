@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import FloatingActions from "./components/FloatingActions";
+import BookingModalProvider from "./components/BookingModalProvider";
 
 const poppins = Poppins({
   variable: "--font-body",
@@ -34,10 +35,12 @@ export default function RootLayout({ children }) {
       className={`${poppins.variable} ${plusJakartaSans.variable}`}
     >
       <body>
-        <Header />
-        <main>{children}</main>
-        <Footer />
-        <FloatingActions />
+        <BookingModalProvider>
+          <Header />
+          <main>{children}</main>
+          <Footer />
+          <FloatingActions />
+        </BookingModalProvider>
       </body>
     </html>
   );

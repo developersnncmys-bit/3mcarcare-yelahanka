@@ -20,6 +20,15 @@ export default function FloatingActions() {
 
   return (
     <div className="floating-actions" aria-hidden={false}>
+      <button
+        type="button"
+        onClick={scrollToTop}
+        className={`fab fab-top ${showTop ? "visible" : ""}`}
+        aria-label="Back to top"
+      >
+        <FiArrowUp />
+      </button>
+
       <a
         href="https://wa.me/917899712345?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."
         target="_blank"
@@ -29,15 +38,6 @@ export default function FloatingActions() {
       >
         <FaWhatsapp />
       </a>
-
-      <button
-        type="button"
-        onClick={scrollToTop}
-        className={`fab fab-top ${showTop ? "visible" : ""}`}
-        aria-label="Back to top"
-      >
-        <FiArrowUp />
-      </button>
     </div>
   );
 }

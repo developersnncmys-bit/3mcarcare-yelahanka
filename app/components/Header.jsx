@@ -3,20 +3,29 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { FiMapPin, FiPhone, FiArrowRight } from "react-icons/fi";
+import BookNowButton from "./BookNowButton";
 import "./Header.css";
 
 const navLinks = [
-  { label: "HOME", href: "/", active: true },
-  { label: "ABOUT US", href: "#" },
-  { label: "SERVICES", href: "#" },
-  { label: "GALLERY", href: "#" },
-  { label: "BLOG", href: "#" },
-  { label: "CONTACT US", href: "#" },
+  { label: "HOME", href: "/" },
+  { label: "ABOUT US", href: "/about" },
+  { label: "SERVICES", href: "/services" },
+  { label: "BLOG", href: "/blog" },
+  { label: "CONTACT US", href: "/contact" },
 ];
+
+function isActive(pathname, href) {
+  if (!pathname) return false;
+  const normalized = pathname.replace(/\/+$/, "") || "/";
+  if (href === "/") return normalized === "/";
+  return normalized === href || normalized.startsWith(`${href}/`);
+}
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <header className="navbar">
@@ -54,10 +63,10 @@ export default function Header() {
             </div>
           </div>
 
-          <Link href="#book" className="appointment-btn">
+          <BookNowButton className="appointment-btn">
             BOOK YOUR SLOT
             <FiArrowRight />
-          </Link>
+          </BookNowButton>
         </div>
 
         <button
@@ -72,15 +81,20 @@ export default function Header() {
       </div>
 
       <nav className={`navbar-menu ${menuOpen ? "active" : ""}`}>
-        {navLinks.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            className={`nav-link ${l.active ? "active" : ""}`}
-          >
-            {l.label}
-          </Link>
-        ))}
+        {navLinks.map((l) => {
+          const active = isActive(pathname, l.href);
+          return (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={`nav-link ${active ? "active" : ""}`}
+              aria-current={active ? "page" : undefined}
+              onClick={() => setMenuOpen(false)}
+            >
+              {l.label}
+            </Link>
+          );
+        })}
       </nav>
     </header>
   );

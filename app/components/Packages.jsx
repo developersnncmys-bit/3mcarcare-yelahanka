@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { FiCheck, FiArrowRight } from "react-icons/fi";
+import BookNowButton from "./BookNowButton";
 import "./Packages.css";
 
 const packages = [
@@ -68,9 +68,9 @@ export default function Packages() {
                   </li>
                 ))}
               </ul>
-              <Link href="#book" className="package-cta">
+              <BookNowButton className="package-cta">
                 ENQUIRE NOW <FiArrowRight />
-              </Link>
+              </BookNowButton>
             </article>
           ))}
         </div>

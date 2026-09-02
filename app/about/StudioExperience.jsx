@@ -26,7 +26,7 @@ export default function StudioExperience() {
       <div className="studio-exp-inner">
         <div className="studio-exp-media">
           <Image
-            src="/images/blog-details-img-box-img-1.jpg"
+            src="/images/car-detailing-services-in-bengalur-complete-interior-and-exterior-guide.png"
             alt="Inside the 3M Car Care Studio workspace"
             fill
             sizes="(max-width: 900px) 100vw, 50vw"

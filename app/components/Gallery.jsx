@@ -67,12 +67,6 @@ From 3M ceramic coating and 3M graphene coating to 3M car wraps, see how profess
             </figure>
           ))}
         </div>
-
-        <div className="gallery-cta">
-          <Link href="/gallery" className="btn btn-outline">
-            VIEW GALLERY <FiArrowRight />
-          </Link>
-        </div>
       </div>
     </section>
   );

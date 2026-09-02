@@ -1,9 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import { FiArrowRight, FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import BookNowButton from "./BookNowButton";
 import "./BeforeAfter.css";
 
 export default function BeforeAfter() {
@@ -111,9 +111,9 @@ export default function BeforeAfter() {
         </figure>
 
         <div className="ba-cta">
-          <Link href="#book" className="btn btn-primary">
+          <BookNowButton className="btn btn-primary">
             BOOK YOUR TRANSFORMATION <FiArrowRight />
-          </Link>
+          </BookNowButton>
         </div>
       </div>
     </section>

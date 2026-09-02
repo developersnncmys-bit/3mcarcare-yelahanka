@@ -1,0 +1,186 @@
+.find-care {
+  position: relative;
+  background: #050505;
+  color: #ffffff;
+  padding: 90px 40px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.find-care-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(227, 6, 19, 0.18) 0%, rgba(227, 6, 19, 0) 40%),
+    radial-gradient(circle at 85% 80%, rgba(227, 6, 19, 0.12) 0%, rgba(227, 6, 19, 0) 45%);
+}
+
+.find-care-inner {
+  position: relative;
+  max-width: 1220px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* COPY */
+.find-care-copy {
+  max-width: 480px;
+}
+
+.find-care-title {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  line-height: 1.15;
+  margin: 8px 0 20px;
+  color: #ffffff;
+}
+
+.find-care-title-accent {
+  color: var(--brand-red);
+}
+
+.find-care-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #b8b8b8;
+  font-size: 14.5px;
+  line-height: 1.75;
+}
+
+/* FORM */
+.find-care-form {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 32px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  position: relative;
+}
+
+.find-care-form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--brand-red);
+}
+
+.find-care-form-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.2px;
+  margin-bottom: 4px;
+}
+
+.find-care-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.find-care-field span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+}
+
+.find-care-field select {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-family: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23ffffff' opacity='0.6'><path d='M5 8l5 5 5-5H5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  padding-right: 36px;
+}
+
+.find-care-field select option {
+  background: #050505;
+  color: #ffffff;
+}
+
+.find-care-field select:focus {
+  outline: none;
+  border-color: var(--brand-red);
+  background: rgba(227, 6, 19, 0.08);
+}
+
+.find-care-submit {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  background: var(--brand-red);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+  font-family: inherit;
+}
+
+.find-care-submit:hover {
+  background: var(--brand-red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(227, 6, 19, 0.3);
+}
+
+.find-care-submit svg {
+  font-size: 14px;
+}
+
+.find-care-hint {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.5;
+}
+
+.find-care-success {
+  padding: 22px;
+  background: rgba(37, 211, 102, 0.08);
+  border: 1px solid rgba(37, 211, 102, 0.35);
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .find-care {
+    padding: 70px 22px;
+  }
+  .find-care-inner {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .find-care-title {
+    font-size: 26px;
+  }
+}

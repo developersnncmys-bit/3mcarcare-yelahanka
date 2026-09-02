@@ -1,6 +1,6 @@
-import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
+import BookNowButton from "./BookNowButton";
 import "./CtaBanner.css";
 
 export default function CtaBanner() {
@@ -12,9 +12,9 @@ export default function CtaBanner() {
           Protect the paint. Refresh the interior. Enhance the finish. Personalise the look. At 3M Car Care Studio, find professional car protection, detailing and styling solutions for your vehicle at our Sarjapura and HSR Layout locations.
         </p>
         <div className="cta-actions">
-          <Link href="#book" className="cta-btn cta-btn-primary">
+          <BookNowButton className="cta-btn cta-btn-primary">
             BOOK AN APPOINTMENT <FiArrowRight />
-          </Link>
+          </BookNowButton>
           <a
             href="https://wa.me/917899712345"
             className="cta-btn cta-btn-whatsapp"

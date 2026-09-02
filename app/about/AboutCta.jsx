@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
+import BookNowButton from "../components/BookNowButton";
 import "./AboutCta.css";
 
 export default function AboutCta() {
@@ -37,9 +38,9 @@ export default function AboutCta() {
           <Link href="/services" className="btn btn-primary">
             EXPLORE OUR SERVICES <FiArrowRight />
           </Link>
-          <Link href="/#book" className="btn btn-ghost">
+          <BookNowButton className="btn btn-ghost">
             BOOK YOUR SLOT <FiArrowRight />
-          </Link>
+          </BookNowButton>
         </div>
       </div>
     </section>

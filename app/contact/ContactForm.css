@@ -1,0 +1,135 @@
+.contact-form-section {
+  background: #ffffff;
+  padding: 90px 40px;
+}
+
+.contact-form-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.contact-form-lede {
+  max-width: 640px;
+  margin: 16px auto 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.contact-form {
+  margin-top: 40px;
+  background: #f7f7f7;
+  border: 1px solid #eaeaea;
+  padding: 38px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.contact-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-form-field span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+.contact-form-field span em {
+  color: var(--brand-red);
+  font-style: normal;
+  margin-left: 3px;
+}
+
+.contact-form-field input,
+.contact-form-field select,
+.contact-form-field textarea {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--ink);
+  border: 1px solid #d5d5d5;
+  background: #ffffff;
+  font-family: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  resize: vertical;
+}
+
+.contact-form-field input:focus,
+.contact-form-field select:focus,
+.contact-form-field textarea:focus {
+  outline: none;
+  border-color: var(--brand-red);
+  box-shadow: 0 0 0 3px rgba(227, 6, 19, 0.12);
+}
+
+.contact-form-submit {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--brand-red);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+  font-family: inherit;
+  margin-top: 6px;
+}
+
+.contact-form-submit:hover {
+  background: var(--brand-red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(227, 6, 19, 0.3);
+}
+
+.contact-form-submit svg {
+  font-size: 15px;
+}
+
+.contact-form-success {
+  margin-top: 40px;
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-left: 3px solid var(--brand-red);
+  padding: 34px;
+  text-align: center;
+}
+
+.contact-form-success h3 {
+  color: var(--brand-red);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.contact-form-success p {
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .contact-form-section {
+    padding: 60px 22px;
+  }
+  .contact-form {
+    padding: 28px 22px;
+  }
+  .contact-form-row {
+    grid-template-columns: 1fr;
+  }
+}

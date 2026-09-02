@@ -50,7 +50,7 @@ export default function People() {
 
         <div className="people-media">
           <Image
-            src="/images/3m-interior-germkleen-treatment-bangalore.png"
+            src="/images/graphene-coating-in-kanakapura-road-a-complete-car-care-guide.webp"
             alt="3M Car Care Studio technicians at work"
             fill
             sizes="(max-width: 900px) 100vw, 50vw"
