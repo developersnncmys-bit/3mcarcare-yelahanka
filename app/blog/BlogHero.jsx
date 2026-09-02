@@ -8,7 +8,7 @@ export default function BlogHero() {
     <section className="blog-hero">
       <div className="blog-hero-bg">
         <Image
-          src="/images/hero-banner.png"
+          src="/images/blog-img.png"
           alt=""
           fill
           priority

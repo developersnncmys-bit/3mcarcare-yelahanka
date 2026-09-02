@@ -85,9 +85,9 @@ export default function Services() {
               </span>
               <h3 className="service-title">{title}</h3>
               <p className="service-text">{text}</p>
-              <Link href={`/services/${slug}`} className="service-link">
+              {/* <Link href={`/services/${slug}`} className="service-link">
                 Know More <FiArrowRight />
-              </Link>
+              </Link> */}
             </li>
           ))}
         </ul>

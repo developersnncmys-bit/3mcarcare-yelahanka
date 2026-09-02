@@ -8,7 +8,7 @@ export default function ContactHero() {
     <section className="contact-hero">
       <div className="contact-hero-bg">
         <Image
-          src="/images/hero-banner.png"
+          src="/images/contact-img.png"
           alt=""
           fill
           priority
