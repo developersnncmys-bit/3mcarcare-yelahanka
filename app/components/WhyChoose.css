@@ -1,0 +1,134 @@
+.why {
+  position: relative;
+  background: #050505;
+  color: #ffffff;
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.why-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.why-bg-img {
+  object-fit: cover;
+  object-position: right center;
+  opacity: 0.4;
+}
+
+.why-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 5, 5, 0.7) 0%,
+    rgba(5, 5, 5, 0.65) 100%
+  );
+}
+
+.why-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.why-head {
+  text-align: center;
+  margin-bottom: 46px;
+}
+
+.eyebrow-red {
+  color: var(--brand-red);
+}
+
+.eyebrow-red .eyebrow-line {
+  background: var(--brand-red);
+}
+
+.why-title {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+}
+
+.why-title-red {
+  color: var(--brand-red);
+}
+
+.why-lede {
+  max-width: 640px;
+  margin: 14px auto 0;
+  color: #b8b8b8;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.why-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.why-item {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.why-item:hover {
+  border-color: var(--brand-red);
+  transform: translateY(-3px);
+}
+
+.why-icon {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-red);
+  font-size: 20px;
+  background: rgba(227, 6, 19, 0.15);
+  border-radius: 50%;
+}
+
+.why-item-title {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.why-item-text {
+  font-size: 12px;
+  color: #bcbcbc;
+  line-height: 1.55;
+}
+
+@media (max-width: 1100px) {
+  .why-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .why-inner {
+    padding: 0 20px;
+  }
+  .why-title {
+    font-size: 24px;
+  }
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

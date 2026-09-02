@@ -1,0 +1,133 @@
+.philosophy {
+  position: relative;
+  background: #ffffff;
+  padding: 90px 40px;
+  overflow: hidden;
+}
+
+.philosophy::before {
+  content: "";
+  position: absolute;
+  top: -160px;
+  right: -160px;
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(
+    circle,
+    rgba(227, 6, 19, 0.06) 0%,
+    rgba(227, 6, 19, 0) 70%
+  );
+  pointer-events: none;
+}
+
+.philosophy-inner {
+  position: relative;
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.philosophy-lede {
+  max-width: 720px;
+  margin: 16px auto 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.philosophy-grid {
+  list-style: none;
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.philosophy-card {
+  position: relative;
+  background: #ffffff;
+  padding: 34px 28px 30px;
+  border: 1px solid #eaeaea;
+  transition: transform 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--brand-red);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+.philosophy-num {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  font-family: var(--font-heading), sans-serif;
+  font-size: 56px;
+  font-weight: 800;
+  color: #f4f4f4;
+  line-height: 1;
+  letter-spacing: -2px;
+  transition: color 0.25s ease;
+  pointer-events: none;
+}
+
+.philosophy-card:hover .philosophy-num {
+  color: rgba(227, 6, 19, 0.1);
+}
+
+.philosophy-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: rgba(227, 6, 19, 0.1);
+  color: var(--brand-red);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.philosophy-card-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.2px;
+}
+
+.philosophy-card-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.philosophy-tagline {
+  text-align: center;
+  margin-top: 44px;
+  padding-top: 30px;
+  border-top: 1px solid #eaeaea;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-heading), sans-serif;
+  letter-spacing: -0.2px;
+}
+
+.philosophy-tagline span {
+  color: var(--brand-red);
+}
+
+@media (max-width: 900px) {
+  .philosophy {
+    padding: 60px 22px;
+  }
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+  }
+  .philosophy-tagline {
+    font-size: 14px;
+  }
+}

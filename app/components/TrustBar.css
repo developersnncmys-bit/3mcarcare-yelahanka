@@ -1,0 +1,116 @@
+.trust-bar {
+  position: relative;
+  background: #0a0a0a;
+  color: #ffffff;
+  padding: 40px;
+  z-index: 5;
+}
+
+.trust-bar-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #111111 0%, #060606 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 3px solid var(--brand-red);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.trust-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: stretch;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.25s ease;
+}
+
+.trust-item:last-child {
+  border-right: none;
+}
+
+.trust-item:hover {
+  background: rgba(227, 6, 19, 0.06);
+}
+
+.trust-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-red);
+  font-size: 18px;
+  background: rgba(227, 6, 19, 0.12);
+  border: 1px solid rgba(227, 6, 19, 0.3);
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.trust-item:hover .trust-icon {
+  background: var(--brand-red);
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+.trust-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+@media (max-width: 1100px) {
+  .trust-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .trust-item:nth-child(3n) {
+    border-right: none;
+  }
+  .trust-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .trust-item:nth-last-child(-n + 3) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .trust-bar {
+    padding: 24px 16px;
+  }
+  .trust-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .trust-item {
+    padding: 18px 14px;
+    gap: 10px;
+  }
+  .trust-item:nth-child(2n) {
+    border-right: none;
+  }
+  .trust-item:nth-child(3n) {
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .trust-item:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+  .trust-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+  .trust-label {
+    font-size: 11px;
+    letter-spacing: 0.4px;
+  }
+}

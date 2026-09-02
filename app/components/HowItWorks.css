@@ -1,0 +1,74 @@
+.how {
+  background: #050505;
+  color: #ffffff;
+  padding: 70px 40px;
+}
+
+.how-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.how-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.how-title {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  margin-top: 8px;
+}
+
+.how-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  counter-reset: how;
+}
+
+.how-step {
+  padding: 26px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.how-step-num {
+  font-size: 40px;
+  font-weight: 900;
+  color: var(--brand-red);
+  line-height: 1;
+  letter-spacing: -1px;
+  opacity: 0.9;
+}
+
+.how-step-title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  margin: 14px 0 8px;
+}
+
+.how-step-text {
+  font-size: 13px;
+  color: #bcbcbc;
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .how {
+    padding: 50px 20px;
+  }
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+}

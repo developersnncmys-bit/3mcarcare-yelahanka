@@ -1,0 +1,85 @@
+.cta-banner {
+  background: #050505;
+  color: #ffffff;
+  padding: 70px 40px;
+  border-top: 3px solid var(--brand-red);
+  border-bottom: 3px solid var(--brand-red);
+}
+
+.cta-banner-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-title {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+.cta-text {
+  color: #c8c8c8;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
+
+.cta-actions {
+  display: inline-flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.cta-btn svg {
+  font-size: 16px;
+}
+
+.cta-btn-primary {
+  background: var(--brand-red);
+  color: #ffffff;
+}
+
+.cta-btn-primary:hover {
+  background: var(--brand-red-dark);
+  transform: translateY(-2px);
+}
+
+.cta-btn-whatsapp {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.cta-btn-whatsapp:hover {
+  background: #1eb85a;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .cta-banner {
+    padding: 50px 20px;
+  }
+  .cta-title {
+    font-size: 24px;
+  }
+  .cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .cta-btn {
+    justify-content: center;
+  }
+}

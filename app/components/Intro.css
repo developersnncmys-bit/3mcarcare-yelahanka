@@ -1,0 +1,33 @@
+.intro {
+  background: #ffffff;
+  padding: 70px 40px;
+}
+
+.intro-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-copy {
+  margin-top: 24px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.intro-cta {
+  margin-top: 30px;
+}
+
+@media (max-width: 640px) {
+  .intro {
+    padding: 50px 20px;
+  }
+  .intro-copy {
+    font-size: 14px;
+  }
+}

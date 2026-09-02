@@ -1,0 +1,140 @@
+.locations {
+  background: #ffffff;
+  padding: 70px 40px;
+}
+
+.locations-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.location-grid {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.location-card {
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.location-card-media {
+  position: relative;
+  aspect-ratio: 16 / 8;
+  background: #0a0a0a;
+}
+
+.location-card-img {
+  object-fit: cover;
+}
+
+.location-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.2) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.location-city-tag {
+  position: absolute;
+  left: 20px;
+  bottom: 18px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-city-tag svg {
+  color: var(--brand-red);
+}
+
+.location-card-body {
+  padding: 26px 26px 28px;
+}
+
+.location-name {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+
+.location-intro {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.location-meta {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.location-meta li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.location-meta-icon {
+  color: var(--brand-red);
+  font-size: 15px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.location-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: var(--brand-red);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.location-btn:hover {
+  background: var(--brand-red-dark);
+  transform: translateY(-2px);
+}
+
+.location-btn svg {
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .locations {
+    padding: 50px 20px;
+  }
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+}
