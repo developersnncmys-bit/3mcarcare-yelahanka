@@ -1,0 +1,130 @@
+.thankyou {
+  background: #ffffff;
+  padding: 120px 40px 140px;
+  min-height: calc(100vh - 240px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thankyou-inner {
+  max-width: 720px;
+  text-align: center;
+}
+
+.thankyou-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: rgba(227, 6, 19, 0.08);
+  color: var(--brand-red);
+  font-size: 52px;
+  margin-bottom: 26px;
+}
+
+.thankyou-title {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.8px;
+  color: var(--ink);
+  margin: 18px 0 20px;
+}
+
+.thankyou-title-accent {
+  color: var(--brand-red);
+}
+
+.thankyou-lede {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto 34px;
+}
+
+.thankyou-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.thankyou-home,
+.thankyou-call,
+.thankyou-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease, color 0.2s ease;
+  font-family: inherit;
+}
+
+.thankyou-home {
+  background: var(--brand-red);
+  color: #ffffff;
+}
+
+.thankyou-home:hover {
+  background: var(--brand-red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(227, 6, 19, 0.3);
+}
+
+.thankyou-call {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.thankyou-call:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+.thankyou-wa {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.thankyou-wa:hover {
+  background: #1eba58;
+  transform: translateY(-2px);
+}
+
+.thankyou-home svg,
+.thankyou-call svg,
+.thankyou-wa svg {
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .thankyou {
+    padding: 80px 22px 90px;
+  }
+  .thankyou-title {
+    font-size: 32px;
+  }
+  .thankyou-lede {
+    font-size: 14px;
+  }
+  .thankyou-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .thankyou-home,
+  .thankyou-call,
+  .thankyou-wa {
+    justify-content: center;
+    width: 100%;
+  }
+}

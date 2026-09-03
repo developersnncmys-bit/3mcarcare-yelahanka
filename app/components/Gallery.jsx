@@ -48,7 +48,7 @@ export default function Gallery() {
           <h2 className="section-title">Real Cars. Real Transformations.</h2>
           <p className="gallery-lede">
             Explore completed vehicle transformations featuring detailing, coating, protection and styling work carried out at our studios.
-From 3M ceramic coating and 3M graphene coating to 3M car wraps, see how professional treatment can transform the look and finish of your vehicle.
+From 3M ceramic coating and 3M Graphene Shield Coating to 3M car wraps, see how professional treatment can transform the look and finish of your vehicle.
           </p>
         </header>
 

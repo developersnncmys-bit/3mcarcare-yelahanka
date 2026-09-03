@@ -97,11 +97,15 @@ export default function Footer() {
           <ul className="footer-locations">
             <li>
               <FiMapPin className="footer-icon" />
-              <Link href="/locations/sarjapura">Sarjapura</Link>
+              <Link href="https://maps.app.goo.gl/nZnEVjUk9cr8n4Fw6" target="_blank" rel="noopener noreferrer">
+                Sarjapura
+              </Link>
             </li>
             <li>
               <FiMapPin className="footer-icon" />
-              <Link href="/locations/hsr-layout">HSR Layout</Link>
+              <Link href="https://maps.app.goo.gl/mqtbsL6M7hdcKMky9" target="_blank" rel="noopener noreferrer">
+                HSR Layout
+              </Link>
             </li>
           </ul>
 

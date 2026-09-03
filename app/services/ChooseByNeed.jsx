@@ -22,7 +22,7 @@ const needs = [
     Icon: FaGem,
     need: "Make My Car Look Glossy",
     service: "3M Graphene & Ceramic Coating",
-    text: "Explore 3M graphene coating and 3M ceramic coating when you want to enhance your vehicle's gloss and maintain a premium exterior finish.",
+    text: "Explore 3M Graphene Shield Coating and 3M ceramic coating when you want to enhance your vehicle's gloss and maintain a premium exterior finish.",
     slug: "ceramic-coating",
   },
   {

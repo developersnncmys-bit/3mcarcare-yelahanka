@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 import "./ServicesList.css";
 
@@ -24,10 +25,10 @@ const services = [
   {
     slug: "graphene-coating",
     category: "Coating",
-    title: "3M Graphene Coating",
+    title: "3M Graphene Shield Coating",
     tagline: "Bring Out a Deeper, Refined Finish",
     image: "/images/graphene-coating-in-kanakapura-road-a-complete-car-care-guide.webp",
-    body: "Give your vehicle's exterior a smooth, premium appearance with 3M graphene coating. Designed for car owners who value gloss and easier exterior maintenance, graphene coating for cars enhances the painted surface and helps your vehicle retain a polished, well-maintained finish.",
+    body: "Give your vehicle's exterior a smooth, premium appearance with 3M Graphene Shield Coating. Designed for car owners who value gloss and easier exterior maintenance, graphene coating for cars enhances the painted surface and helps your vehicle retain a polished, well-maintained finish.",
     features: ["Deeper gloss", "Easier maintenance", "Long-lasting finish"],
   },
   {
@@ -104,6 +105,10 @@ export default function ServicesList() {
                   ))}
                 </ul>
               )}
+
+              <Link href={`/services/${slug}`} className="svc-know-more">
+                KNOW MORE <FiArrowRight />
+              </Link>
             </div>
 
             <div className="svc-media">

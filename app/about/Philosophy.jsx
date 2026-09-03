@@ -15,7 +15,7 @@ const pillars = [
   {
     Icon: FaMagic,
     title: "Enhance",
-    text: "Bring out more of your vehicle's finish and personality with 3M graphene coating, graphene coating for cars, 3M ceramic coating and 3M ceramic coating for cars. For owners looking for a visual transformation, 3M car wraps and a professionally applied automotive wrap offer additional styling possibilities.",
+    text: "Bring out more of your vehicle's finish and personality with 3M Graphene Shield Coating, graphene coating for cars, 3M ceramic coating and 3M ceramic coating for cars. For owners looking for a visual transformation, 3M car wraps and a professionally applied automotive wrap offer additional styling possibilities.",
   },
 ];
 

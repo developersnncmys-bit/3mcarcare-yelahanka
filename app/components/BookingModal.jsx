@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import { FiArrowRight, FiX } from "react-icons/fi";
 import "./BookingModal.css";
 
 const serviceOptions = [
   "3M Paint Protection Film",
   "3M Sun Control Film",
-  "3M Graphene Coating",
+  "3M Graphene Shield Coating",
   "3M Ceramic Coating",
   "3M Car Detailing",
   "3M Anti-Corrosion Treatment",
@@ -16,6 +17,7 @@ const serviceOptions = [
 ];
 
 export default function BookingModal({ onClose }) {
+  const router = useRouter();
   const [submitted, setSubmitted] = useState(false);
   const firstFieldRef = useRef(null);
   const dialogRef = useRef(null);
@@ -43,6 +45,8 @@ export default function BookingModal({ onClose }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitted(true);
+    onClose();
+    router.push("/thank-you");
   };
 
   const handleBackdrop = (e) => {

@@ -92,14 +92,28 @@
   margin-top: 6px;
 }
 
-.contact-form-submit:hover {
+.contact-form-submit:hover:not(:disabled) {
   background: var(--brand-red-dark);
   transform: translateY(-2px);
   box-shadow: 0 12px 24px rgba(227, 6, 19, 0.3);
 }
 
+.contact-form-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
 .contact-form-submit svg {
   font-size: 15px;
+}
+
+.contact-form-error {
+  color: #b3261e;
+  background: rgba(179, 38, 30, 0.08);
+  border: 1px solid rgba(179, 38, 30, 0.25);
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .contact-form-success {

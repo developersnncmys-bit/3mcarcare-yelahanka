@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { FiArrowRight } from "react-icons/fi";
 import "./BookingForm.css";
 
@@ -15,12 +16,42 @@ const serviceOptions = [
   "3M Car Mats",
 ];
 
-export default function BookingForm() {
-  const [submitted, setSubmitted] = useState(false);
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
 
-  const handleSubmit = (e) => {
+export default function BookingForm() {
+  const router = useRouter();
+  const [status, setStatus] = useState("idle"); // idle | sending | success | error
+  const [errorMsg, setErrorMsg] = useState("");
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (status === "sending") return;
+
+    setStatus("sending");
+    setErrorMsg("");
+
+    const form = e.currentTarget;
+    const data = Object.fromEntries(new FormData(form).entries());
+
+    try {
+      const res = await fetch(`${API_URL}/api/send-enquiry`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.ok) {
+        throw new Error(json.error || `Request failed (${res.status})`);
+      }
+
+      setStatus("success");
+      form.reset();
+      router.push("/thank-you");
+    } catch (err) {
+      setStatus("error");
+      setErrorMsg(err.message || "Something went wrong. Please try again.");
+    }
   };
 
   return (
@@ -33,17 +64,19 @@ export default function BookingForm() {
           </p>
           <h2 className="section-title">Tell Us What Your Car Needs</h2>
           <p className="booking-lede">
-            Looking for PPF, coating, detailing, sun films, interior care or car styling? Send us your requirements and our team will help you choose a suitable solution.
+            Looking for PPF, coating, detailing, sun films, interior care or car
+            styling? Send us your requirements and our team will help you choose
+            a suitable solution.
           </p>
         </header>
 
-        {submitted ? (
+        {status === "success" ? (
           <div className="booking-success">
             <h3>Thank you — we&rsquo;ve received your enquiry.</h3>
             <p>Our team will reach out shortly to confirm your appointment.</p>
           </div>
         ) : (
-          <form className="booking-form" onSubmit={handleSubmit}>
+          <form className="booking-form" onSubmit={handleSubmit} noValidate>
             <div className="form-row">
               <label className="form-field">
                 <span>Name</span>
@@ -63,12 +96,12 @@ export default function BookingForm() {
             <div className="form-row">
               <label className="form-field">
                 <span>Select Location</span>
-                <select name="location" required defaultValue="">
+                <select name="studio" required defaultValue="">
                   <option value="" disabled>
                     Choose a studio
                   </option>
-                  <option value="sarjapura">Sarjapura</option>
-                  <option value="hsr-layout">HSR Layout</option>
+                  <option value="Sarjapur">Sarjapur</option>
+                  <option value="HSR Layout">HSR Layout</option>
                 </select>
               </label>
               <label className="form-field">
@@ -102,8 +135,19 @@ export default function BookingForm() {
               </label>
             </div>
 
-            <button type="submit" className="booking-submit">
-              SUBMIT ENQUIRY <FiArrowRight />
+            {status === "error" && (
+              <p className="booking-error" role="alert">
+                {errorMsg}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              className="booking-submit"
+              disabled={status === "sending"}
+            >
+              {status === "sending" ? "SENDING…" : "SUBMIT ENQUIRY"}{" "}
+              <FiArrowRight />
             </button>
           </form>
         )}

@@ -40,7 +40,7 @@ export default function WhoWeAre() {
               At 3M Car Care Studio Bangalore, our approach combines professional application, careful workmanship and attention to the details that make a visible difference.
             </p>
             <p>
-              Our expertise covers complete vehicle care, including 3M paint protection film, paint protection film, 3M graphene coating, graphene coating for cars, 3M ceramic coating, 3M ceramic coating for cars and professional 3M car detailing.
+              Our expertise covers complete vehicle care, including 3M paint protection film, paint protection film, 3M Graphene Shield Coating, graphene coating for cars, 3M ceramic coating, 3M ceramic coating for cars and professional 3M car detailing.
             </p>
             <p>
               We also provide solutions for interiors, windows, underbody protection and vehicle styling, allowing car owners to find the right care based on their vehicle, usage and expectations.

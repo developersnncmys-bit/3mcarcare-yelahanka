@@ -84,13 +84,27 @@
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.booking-submit:hover {
+.booking-submit:hover:not(:disabled) {
   background: var(--brand-red-dark);
   transform: translateY(-2px);
 }
 
+.booking-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
 .booking-submit svg {
   font-size: 15px;
+}
+
+.booking-error {
+  color: #b3261e;
+  background: rgba(179, 38, 30, 0.08);
+  border: 1px solid rgba(179, 38, 30, 0.25);
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .booking-success {
