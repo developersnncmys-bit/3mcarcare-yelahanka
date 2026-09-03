@@ -6,14 +6,14 @@ const channels = [
   {
     Icon: FiPhone,
     label: "Call Us",
-    value: "+91 78997 12345",
-    href: "tel:+917899712345",
+    value: "+91 8951100010",
+    href: "tel:+918951100010",
   },
   {
     Icon: FaWhatsapp,
     label: "WhatsApp Us",
-    value: "+91 78997 12345",
-    href: "https://wa.me/917899712345",
+    value: "+91 8951100010",
+    href: "https://wa.me/918951100010",
     accent: "whatsapp",
   },
   {

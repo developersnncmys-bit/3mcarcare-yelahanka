@@ -30,7 +30,7 @@ export default function FloatingActions() {
       </button>
 
       <a
-        href="https://wa.me/917899712345?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."
+        href="https://wa.me/918951100010?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."
         target="_blank"
         rel="noopener noreferrer"
         className="fab fab-whatsapp"

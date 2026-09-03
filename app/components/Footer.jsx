@@ -115,7 +115,7 @@ export default function Footer() {
           <ul className="footer-contact">
             <li>
               <FiPhone className="footer-icon" />
-              +91 78997 12345
+              +91 8951100010
             </li>
             <li>
               <FiMail className="footer-icon" />

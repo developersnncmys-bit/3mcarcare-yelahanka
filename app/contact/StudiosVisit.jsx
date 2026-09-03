@@ -8,7 +8,7 @@ const studios = [
     intro:
       "Visit our Sarjapur studio for professional car protection, detailing, coatings, interior care and styling solutions.",
     address: "[Add Complete Sarjapur Address]",
-    phone: "+91 78997 12345",
+    phone: "+91 8951100010",
     hours: "Mon – Sun · 9:00 AM – 8:00 PM",
     mapSrc:
       "https://maps.google.com/maps?q=3M%20Car%20Care%20Sarjapura%20Bangalore&t=&z=14&ie=UTF8&iwloc=&output=embed",
@@ -21,7 +21,7 @@ const studios = [
     intro:
       "Looking for professional car care in HSR Layout? Visit our studio and speak with our team about the right protection, detailing or styling solution for your vehicle.",
     address: "[Add Complete HSR Layout Address]",
-    phone: "+91 78997 12345",
+    phone: "+91 8951100010",
     hours: "Mon – Sun · 9:00 AM – 8:00 PM",
     mapSrc:
       "https://maps.google.com/maps?q=3M%20Car%20Care%20HSR%20Layout%20Bangalore&t=&z=14&ie=UTF8&iwloc=&output=embed",

@@ -34,11 +34,11 @@ export default function ContactFinalCta() {
         </p>
 
         <div className="contact-final-actions">
-          <a href="tel:+917899712345" className="contact-final-call">
+          <a href="tel:+918951100010" className="contact-final-call">
             <FiPhone /> CALL NOW <FiArrowRight />
           </a>
           <a
-            href="https://wa.me/917899712345"
+            href="https://wa.me/918951100010"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-final-wa"

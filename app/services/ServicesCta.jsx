@@ -40,7 +40,7 @@ export default function ServicesCta() {
             BOOK YOUR SLOT <FiArrowRight />
           </BookNowButton>
           <a
-            href="https://wa.me/917899712345"
+            href="https://wa.me/918951100010"
             className="services-cta-whatsapp"
             target="_blank"
             rel="noopener noreferrer"
