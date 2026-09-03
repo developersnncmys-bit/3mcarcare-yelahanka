@@ -230,20 +230,35 @@
   transition: transform 0.5s ease;
 }
 
-.booking-modal-submit:hover {
+.booking-modal-submit:hover:not(:disabled) {
   background: var(--brand-red-dark);
   transform: translateY(-2px);
   box-shadow: 0 12px 24px -8px rgba(227, 6, 19, 0.5);
 }
 
-.booking-modal-submit:hover::before {
+.booking-modal-submit:hover:not(:disabled)::before {
   transform: translateX(100%);
+}
+
+.booking-modal-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }
 
 .booking-modal-submit svg {
   font-size: 16px;
   position: relative;
   z-index: 1;
+}
+
+.booking-modal-error {
+  color: #ff6b6b;
+  background: rgba(227, 6, 19, 0.12);
+  border: 1px solid rgba(227, 6, 19, 0.35);
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
 }
 
 .booking-modal-success {

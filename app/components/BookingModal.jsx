@@ -18,9 +18,12 @@ const serviceOptions = [
   "3M Car Mats",
 ];
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
+
 export default function BookingModal({ onClose }) {
   const router = useRouter();
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState("idle"); // idle | sending | error
+  const [errorMsg, setErrorMsg] = useState("");
   const firstFieldRef = useRef(null);
   const dialogRef = useRef(null);
 
@@ -44,11 +47,34 @@ export default function BookingModal({ onClose }) {
     };
   }, [onClose]);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
-    onClose();
-    router.push("/thank-you");
+    if (status === "sending") return;
+
+    setStatus("sending");
+    setErrorMsg("");
+
+    const form = e.currentTarget;
+    const data = Object.fromEntries(new FormData(form).entries());
+
+    try {
+      const res = await fetch(`${API_URL}/api/send-enquiry`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.ok) {
+        throw new Error(json.error || `Request failed (${res.status})`);
+      }
+
+      onClose();
+      router.push("/thank-you");
+    } catch (err) {
+      setStatus("error");
+      setErrorMsg(err.message || "Something went wrong. Please try again.");
+    }
   };
 
   const handleBackdrop = (e) => {
@@ -74,107 +100,100 @@ export default function BookingModal({ onClose }) {
           <FiX />
         </button>
 
-        {submitted ? (
-          <div className="booking-modal-success">
-            <h3 id="booking-modal-title">
-              Thank you &mdash; we&rsquo;ve received your enquiry.
-            </h3>
-            <p>Our team will reach out shortly to confirm your appointment.</p>
-            <button
-              type="button"
-              className="booking-modal-submit"
-              onClick={onClose}
-            >
-              CLOSE
-            </button>
+        <header className="booking-modal-head">
+          <p className="booking-modal-eyebrow">
+            <span className="eyebrow-line" /> BOOK YOUR SLOT{" "}
+            <span className="eyebrow-line" />
+          </p>
+          <h3 id="booking-modal-title" className="booking-modal-title">
+            Tell Us What Your Car Needs
+          </h3>
+          <p className="booking-modal-lede">
+            Share a few details and our team will help you pick the right
+            service.
+          </p>
+        </header>
+
+        <form className="booking-modal-form" onSubmit={handleSubmit} noValidate>
+          <div className="booking-modal-row">
+            <label className="booking-modal-field">
+              <span>Name</span>
+              <input
+                ref={firstFieldRef}
+                type="text"
+                name="name"
+                required
+                placeholder="Your full name"
+              />
+            </label>
+            <label className="booking-modal-field">
+              <span>Phone Number</span>
+              <input
+                type="tel"
+                name="phone"
+                required
+                placeholder="+91 98765 43210"
+              />
+            </label>
           </div>
-        ) : (
-          <>
-            <header className="booking-modal-head">
-              <p className="booking-modal-eyebrow">
-                <span className="eyebrow-line" /> BOOK YOUR SLOT{" "}
-                <span className="eyebrow-line" />
-              </p>
-              <h3 id="booking-modal-title" className="booking-modal-title">
-                Tell Us What Your Car Needs
-              </h3>
-              <p className="booking-modal-lede">
-                Share a few details and our team will help you pick the right
-                service.
-              </p>
-            </header>
 
-            <form className="booking-modal-form" onSubmit={handleSubmit}>
-              <div className="booking-modal-row">
-                <label className="booking-modal-field">
-                  <span>Name</span>
-                  <input
-                    ref={firstFieldRef}
-                    type="text"
-                    name="name"
-                    required
-                    placeholder="Your full name"
-                  />
-                </label>
-                <label className="booking-modal-field">
-                  <span>Phone Number</span>
-                  <input
-                    type="tel"
-                    name="phone"
-                    required
-                    placeholder="+91 98765 43210"
-                  />
-                </label>
-              </div>
+          <div className="booking-modal-row">
+            <label className="booking-modal-field">
+              <span>Select Location</span>
+              <select name="studio" required defaultValue="">
+                <option value="" disabled>
+                  Choose a studio
+                </option>
+                <option value="sarjapura">Sarjapura</option>
+                <option value="hsr-layout">HSR Layout</option>
+              </select>
+            </label>
+            <label className="booking-modal-field">
+              <span>Select Service</span>
+              <select name="service" required defaultValue="">
+                <option value="" disabled>
+                  Choose a service
+                </option>
+                {serviceOptions.map((s) => (
+                  <option key={s} value={s}>
+                    {s}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
 
-              <div className="booking-modal-row">
-                <label className="booking-modal-field">
-                  <span>Select Location</span>
-                  <select name="location" required defaultValue="">
-                    <option value="" disabled>
-                      Choose a studio
-                    </option>
-                    <option value="sarjapura">Sarjapura</option>
-                    <option value="hsr-layout">HSR Layout</option>
-                  </select>
-                </label>
-                <label className="booking-modal-field">
-                  <span>Select Service</span>
-                  <select name="service" required defaultValue="">
-                    <option value="" disabled>
-                      Choose a service
-                    </option>
-                    {serviceOptions.map((s) => (
-                      <option key={s} value={s}>
-                        {s}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              </div>
+          <div className="booking-modal-row">
+            <label className="booking-modal-field">
+              <span>Vehicle Make &amp; Model</span>
+              <input
+                type="text"
+                name="vehicle"
+                required
+                placeholder="e.g. Hyundai Creta 2023"
+              />
+            </label>
+            <label className="booking-modal-field">
+              <span>Preferred Date</span>
+              <input type="date" name="date" required />
+            </label>
+          </div>
 
-              <div className="booking-modal-row">
-                <label className="booking-modal-field">
-                  <span>Vehicle Make &amp; Model</span>
-                  <input
-                    type="text"
-                    name="vehicle"
-                    required
-                    placeholder="e.g. Hyundai Creta 2023"
-                  />
-                </label>
-                <label className="booking-modal-field">
-                  <span>Preferred Date</span>
-                  <input type="date" name="date" required />
-                </label>
-              </div>
+          {status === "error" && (
+            <p className="booking-modal-error" role="alert">
+              {errorMsg}
+            </p>
+          )}
 
-              <button type="submit" className="booking-modal-submit">
-                SUBMIT ENQUIRY <FiArrowRight />
-              </button>
-            </form>
-          </>
-        )}
+          <button
+            type="submit"
+            className="booking-modal-submit"
+            disabled={status === "sending"}
+          >
+            {status === "sending" ? "SENDING…" : "SUBMIT ENQUIRY"}{" "}
+            <FiArrowRight />
+          </button>
+        </form>
       </div>
     </div>
   );

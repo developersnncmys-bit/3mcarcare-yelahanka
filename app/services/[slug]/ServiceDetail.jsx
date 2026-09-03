@@ -112,91 +112,38 @@ export default function ServiceDetail({ service }) {
       </section>
 
       {/* ============== SERVICE SHOWCASE ============== */}
-<section className="svd-service-showcase">
-  <div className="svd-service-bg" aria-hidden>
-    <span className="svd-service-glow" />
-    <span className="svd-service-line svd-service-line-1" />
-    <span className="svd-service-line svd-service-line-2" />
-  </div>
+      <section className="svd-showcase">
+        <div className="svd-showcase-inner">
+          <header className="svd-showcase-head">
+            <p className="svd-showcase-eyebrow">
+              <span className="svd-showcase-eyebrow-bar" />
+              SERVICE HIGHLIGHTS
+            </p>
 
-  <div className="svd-service-inner">
-    <div className="svd-service-layout">
+            <h2 className="svd-showcase-title">
+              The details that <span>matter.</span>
+            </h2>
 
-      {/* STICKY LEFT */}
-      <aside className="svd-service-sidebar">
-        <div className="svd-service-sidebar-inner">
+            <p className="svd-showcase-lead">
+              Every service is built around precision, transparency and
+              attention to detail — from the first inspection to the final
+              handover.
+            </p>
+          </header>
 
-          <div className="svd-service-number">
-            <span>01</span>
-            <i />
-            <span>05</span>
+          <div className="svd-showcase-grid">
+            {sections.map((s, index) => (
+              <article key={s.title} className="svd-showcase-card">
+                <span className="svd-showcase-card-num">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="svd-showcase-card-title">{s.title}</h3>
+                <p className="svd-showcase-card-text">{s.body}</p>
+              </article>
+            ))}
           </div>
-
-          <p className="svd-service-eyebrow">
-            SERVICE HIGHLIGHTS
-          </p>
-
-          <h2 className="svd-service-title">
-            The Details
-            <br />
-            That <span>Matter.</span>
-          </h2>
-
-          <p className="svd-service-description">
-            Every service is built around precision, transparency and
-            attention to detail — from the first inspection to the final
-            handover.
-          </p>
-
-          <div className="svd-service-sidebar-bottom">
-            <span className="svd-service-scroll-line" />
-            <span>SCROLL TO EXPLORE</span>
-          </div>
-
         </div>
-      </aside>
-
-      {/* SCROLLABLE RIGHT */}
-      <div className="svd-service-list">
-
-        {sections.map((s, index) => (
-          <article
-            key={s.title}
-            className="svd-service-card"
-          >
-            <div className="svd-service-card-number">
-              0{index + 1}
-            </div>
-
-            <div className="svd-service-card-main">
-              <div className="svd-service-card-top">
-                <span className="svd-service-card-label">
-                  SERVICE {String(index + 1).padStart(2, "0")}
-                </span>
-
-                <span className="svd-service-card-arrow">
-                  <FiArrowRight />
-                </span>
-              </div>
-
-              <h3>{s.title}</h3>
-
-              <p>{s.body}</p>
-
-              <div className="svd-service-card-footer">
-                <span>PROFESSIONAL SERVICE</span>
-                <span className="svd-service-card-dot" />
-                <span>PRECISION & CARE</span>
-              </div>
-            </div>
-          </article>
-        ))}
-
-      </div>
-
-    </div>
-  </div>
-</section>
+      </section>
 
 
       {/* ============== FEATURES ============== */}

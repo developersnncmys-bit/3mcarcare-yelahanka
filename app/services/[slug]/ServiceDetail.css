@@ -374,633 +374,174 @@
 }
 
 /* =========================================================
-   SERVICE SHOWCASE
+   SERVICE SHOWCASE — Simple Dark 4-Grid
 ========================================================= */
 
-.svd-service-showcase {
-  position: relative;
-  background: #f7f7f5;
-  padding: 110px 40px 130px;
-  overflow: hidden;
+.svd-showcase {
+  padding: 110px 40px 120px;
+  background: #0d0d0d;
+  color: #ededea;
 }
 
-/* =========================================================
-   BACKGROUND
-========================================================= */
-
-.svd-service-bg {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.svd-service-glow {
-  position: absolute;
-  width: 650px;
-  height: 650px;
-  top: -280px;
-  right: -250px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(227, 6, 19, 0.09) 0%,
-    rgba(227, 6, 19, 0.025) 40%,
-    transparent 70%
-  );
-}
-
-.svd-service-line {
-  position: absolute;
-  width: 1px;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.045);
-}
-
-.svd-service-line-1 {
-  left: 15%;
-}
-
-.svd-service-line-2 {
-  right: 15%;
-}
-
-/* =========================================================
-   CONTAINER
-========================================================= */
-
-.svd-service-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 1280px;
+.svd-showcase-inner {
+  max-width: 1180px;
   margin: 0 auto;
 }
 
-/* =========================================================
-   MAIN LAYOUT
-========================================================= */
+/* ---------- HEAD ---------- */
 
-.svd-service-layout {
-  display: grid;
-  grid-template-columns: minmax(300px, 0.85fr) minmax(500px, 1.15fr);
-  gap: 100px;
-  align-items: start;
+.svd-showcase-head {
+  max-width: 760px;
+  margin: 0 auto 70px;
+  text-align: center;
 }
 
-/* =========================================================
-   STICKY LEFT SIDE
-========================================================= */
-
-.svd-service-sidebar {
-  position: sticky;
-  top: 100px;
-  height: calc(100vh - 140px);
-  min-height: 520px;
-}
-
-.svd-service-sidebar-inner {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  position: relative;
-}
-
-/* =========================================================
-   SIDE NUMBER
-========================================================= */
-
-.svd-service-number {
-  display: flex;
+.svd-showcase-eyebrow {
+  display: inline-flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 42px;
-  color: #999;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
 
-.svd-service-number span:first-child {
-  color: var(--brand-red);
-}
-
-.svd-service-number i {
-  display: block;
-  width: 45px;
-  height: 1px;
-  background: #cfcfcf;
-}
-
-/* =========================================================
-   EYEBROW
-========================================================= */
-
-.svd-service-eyebrow {
-  position: relative;
   margin: 0 0 22px;
-  padding-left: 28px;
+
   color: var(--brand-red);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 2.8px;
 }
 
-.svd-service-eyebrow::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 50%;
-  width: 16px;
+.svd-showcase-eyebrow-bar {
+  width: 22px;
   height: 2px;
   background: var(--brand-red);
-  transform: translateY(-50%);
 }
 
-/* =========================================================
-   TITLE
-========================================================= */
+.svd-showcase-title {
+  margin: 0 0 22px;
+  color: #ffffff;
 
-.svd-service-title {
-  margin: 0;
-  color: var(--ink);
   font-family: var(--font-heading), sans-serif;
-  font-size: clamp(46px, 5vw, 72px);
+  font-size: clamp(38px, 4.8vw, 60px);
   font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -2.8px;
+  line-height: 1.05;
+  letter-spacing: -1.8px;
 }
 
-.svd-service-title span {
+.svd-showcase-title span {
   color: var(--brand-red);
 }
 
-/* =========================================================
-   DESCRIPTION
-========================================================= */
+.svd-showcase-lead {
+  max-width: 600px;
+  margin: 0 auto;
 
-.svd-service-description {
-  max-width: 420px;
-  margin: 34px 0 0;
-  color: var(--ink-soft);
+  color: #a9a9a4;
   font-size: 16px;
-  line-height: 1.85;
+  line-height: 1.8;
 }
 
-/* =========================================================
-   SIDEBAR BOTTOM
-========================================================= */
+/* ---------- GRID ---------- */
 
-.svd-service-sidebar-bottom {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-
-  display: flex;
-  align-items: center;
-  gap: 14px;
-
-  color: #999;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 2px;
-}
-
-.svd-service-scroll-line {
-  width: 42px;
-  height: 1px;
-  background: var(--brand-red);
-  position: relative;
-}
-
-.svd-service-scroll-line::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 50%;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--brand-red);
-  transform: translateY(-50%);
-}
-
-/* =========================================================
-   RIGHT SCROLLABLE CONTENT
-========================================================= */
-
-.svd-service-list {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-}
-
-/* =========================================================
-   SERVICE CARD
-========================================================= */
-
-.svd-service-card {
-  position: relative;
-
+.svd-showcase-grid {
   display: grid;
-  grid-template-columns: 90px 1fr;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
 
-  min-height: 330px;
+.svd-showcase-card {
+  padding: 40px 36px;
 
-  background: #ffffff;
-  border: 1px solid #e5e5e3;
-
-  overflow: hidden;
+  background: #161616;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 
   transition:
-    transform 0.4s ease,
-    box-shadow 0.4s ease,
-    border-color 0.4s ease;
+    border-color 0.3s ease,
+    background 0.3s ease;
 }
 
-.svd-service-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(227, 6, 19, 0.22);
-
-  box-shadow:
-    0 28px 60px rgba(0, 0, 0, 0.08);
+.svd-showcase-card:hover {
+  border-color: rgba(227, 6, 19, 0.35);
+  background: #1a1a1a;
 }
 
-/* =========================================================
-   CARD NUMBER
-========================================================= */
+.svd-showcase-card-num {
+  display: inline-block;
 
-.svd-service-card-number {
-  position: relative;
+  margin-bottom: 22px;
 
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-
-  padding-top: 38px;
-
-  color: #d6d6d4;
-
+  color: var(--brand-red);
   font-family: var(--font-heading), sans-serif;
-  font-size: 46px;
-  font-weight: 800;
-  letter-spacing: -2px;
-}
-
-.svd-service-card-number::after {
-  content: "";
-
-  position: absolute;
-
-  top: 38px;
-  right: 0;
-
-  width: 1px;
-  height: 48px;
-
-  background: #e6e6e4;
-}
-
-/* =========================================================
-   CARD MAIN
-========================================================= */
-
-.svd-service-card-main {
-  position: relative;
-
-  display: flex;
-  flex-direction: column;
-
-  padding: 38px 42px 32px;
-}
-
-/* =========================================================
-   CARD TOP
-========================================================= */
-
-.svd-service-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  margin-bottom: 55px;
-}
-
-.svd-service-card-label {
-  color: #a2a2a0;
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 2px;
 }
 
-/* =========================================================
-   ARROW
-========================================================= */
-
-.svd-service-card-arrow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 40px;
-  height: 40px;
-
-  border: 1px solid #e3e3e1;
-
-  color: var(--ink);
-
-  transition:
-    background 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease,
-    transform 0.3s ease;
-}
-
-.svd-service-card:hover .svd-service-card-arrow {
-  background: var(--brand-red);
-  border-color: var(--brand-red);
-  color: #ffffff;
-  transform: translateX(4px);
-}
-
-/* =========================================================
-   CARD TITLE
-========================================================= */
-
-.svd-service-card h3 {
+.svd-showcase-card-title {
   margin: 0 0 16px;
-
-  color: var(--ink);
+  color: #ffffff;
 
   font-family: var(--font-heading), sans-serif;
-  font-size: 30px;
+  font-size: 22px;
   font-weight: 800;
-  line-height: 1.15;
-
-  letter-spacing: -0.8px;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
 }
 
-/* =========================================================
-   CARD BODY
-========================================================= */
-
-.svd-service-card p {
-  max-width: 570px;
-
+.svd-showcase-card-text {
   margin: 0;
 
-  color: var(--ink-soft);
-
-  font-size: 15px;
-  line-height: 1.85;
+  color: #a8a8a3;
+  font-size: 14.5px;
+  line-height: 1.8;
 }
 
 /* =========================================================
-   CARD FOOTER
+   SHOWCASE — TABLET
 ========================================================= */
 
-.svd-service-card-footer {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+@media (max-width: 900px) {
+  .svd-showcase {
+    padding: 80px 28px 90px;
+  }
 
-  margin-top: auto;
-  padding-top: 32px;
+  .svd-showcase-head {
+    margin-bottom: 56px;
+  }
 
-  color: #aaa;
-
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 1.8px;
-}
-
-.svd-service-card-dot {
-  width: 4px;
-  height: 4px;
-
-  border-radius: 50%;
-
-  background: var(--brand-red);
+  .svd-showcase-card {
+    padding: 32px 28px;
+  }
 }
 
 /* =========================================================
-   RED ACCENT
+   SHOWCASE — MOBILE
 ========================================================= */
 
-.svd-service-card::before {
-  content: "";
-
-  position: absolute;
-
-  left: 0;
-  top: 0;
-  bottom: 0;
-
-  width: 3px;
-
-  background: var(--brand-red);
-
-  transform: scaleY(0);
-  transform-origin: bottom;
-
-  transition: transform 0.4s ease;
-}
-
-.svd-service-card:hover::before {
-  transform: scaleY(1);
-}
-
-/* =========================================================
-   DECORATIVE CORNER
-========================================================= */
-
-.svd-service-card::after {
-  content: "";
-
-  position: absolute;
-
-  right: 0;
-  bottom: 0;
-
-  width: 110px;
-  height: 110px;
-
-  background:
-    linear-gradient(
-      135deg,
-      transparent 49.5%,
-      rgba(227, 6, 19, 0.07) 50%
-    );
-
-  pointer-events: none;
-}
-
-/* =========================================================
-   TABLET
-========================================================= */
-
-@media (max-width: 1000px) {
-
-  .svd-service-showcase {
-    padding: 80px 30px 100px;
-  }
-
-  .svd-service-layout {
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 50px;
-  }
-
-  .svd-service-title {
-    font-size: 52px;
-  }
-
-  .svd-service-card {
-    grid-template-columns: 65px 1fr;
-  }
-
-  .svd-service-card-main {
-    padding: 32px;
-  }
-
-  .svd-service-card-top {
-    margin-bottom: 38px;
-  }
-
-  .svd-service-card h3 {
-    font-size: 26px;
-  }
-
-}
-
-/* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 760px) {
-
-  .svd-service-showcase {
+@media (max-width: 640px) {
+  .svd-showcase {
     padding: 70px 20px 80px;
   }
 
-  .svd-service-layout {
-    display: block;
+  .svd-showcase-title {
+    font-size: clamp(32px, 8vw, 44px);
+    letter-spacing: -1.2px;
   }
 
-  /* Remove sticky behavior on mobile */
-  .svd-service-sidebar {
-    position: relative;
-    top: auto;
-
-    height: auto;
-    min-height: auto;
-
-    margin-bottom: 55px;
+  .svd-showcase-lead {
+    font-size: 15px;
   }
 
-  .svd-service-sidebar-inner {
-    height: auto;
+  .svd-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
-  .svd-service-number {
-    margin-bottom: 28px;
+  .svd-showcase-card {
+    padding: 28px 24px;
   }
 
-  .svd-service-title {
-    font-size: clamp(42px, 12vw, 58px);
-    letter-spacing: -2px;
+  .svd-showcase-card-title {
+    font-size: 20px;
   }
-
-  .svd-service-description {
-    margin-top: 26px;
-    font-size: 14px;
-    line-height: 1.75;
-  }
-
-  .svd-service-sidebar-bottom {
-    display: none;
-  }
-
-  .svd-service-list {
-    gap: 18px;
-  }
-
-  .svd-service-card {
-    grid-template-columns: 58px 1fr;
-    min-height: 310px;
-  }
-
-  .svd-service-card-number {
-    padding-top: 28px;
-    font-size: 34px;
-  }
-
-  .svd-service-card-number::after {
-    top: 28px;
-    height: 40px;
-  }
-
-  .svd-service-card-main {
-    padding: 28px 22px 25px;
-  }
-
-  .svd-service-card-top {
-    margin-bottom: 38px;
-  }
-
-  .svd-service-card h3 {
-    font-size: 23px;
-  }
-
-  .svd-service-card p {
-    font-size: 14px;
-    line-height: 1.75;
-  }
-
-  .svd-service-card-footer {
-    padding-top: 25px;
-    font-size: 7px;
-  }
-
-}
-
-/* =========================================================
-   SMALL MOBILE
-========================================================= */
-
-@media (max-width: 480px) {
-
-  .svd-service-showcase {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-
-  .svd-service-card {
-    grid-template-columns: 48px 1fr;
-  }
-
-  .svd-service-card-number {
-    font-size: 27px;
-  }
-
-  .svd-service-card-main {
-    padding-left: 18px;
-    padding-right: 18px;
-  }
-
-  .svd-service-card-arrow {
-    width: 34px;
-    height: 34px;
-  }
-
-  .svd-service-card h3 {
-    font-size: 21px;
-  }
-
-  .svd-service-card-footer {
-    flex-wrap: wrap;
-  }
-
 }
 
 /* ==============================
