@@ -7,7 +7,21 @@ const studios = [
     name: "3M Car Care Studio Sarjapur",
     intro:
       "Visit our Sarjapur studio for professional car protection, detailing, coatings, interior care and styling solutions.",
-    address: "[Add Complete Sarjapur Address]",
+   address: (
+  <>
+    3M Car Care Studio, Sarjapur Road
+    <br />
+    Survey No. 48, Doddakannelli
+    <br />
+    Radha Reddy Layout Road
+    <br />
+    Opp. to Mana Seldon Apartment
+    <br />
+    Carmelaram Post, Sarjapur Road
+    <br />
+    Bangalore - 560035
+  </>
+),
     phone: "+91 8951100010",
     hours: "Mon – Sun · 9:00 AM – 8:00 PM",
     mapSrc:
@@ -20,7 +34,19 @@ const studios = [
     name: "3M Car Care Studio HSR Layout",
     intro:
       "Looking for professional car care in HSR Layout? Visit our studio and speak with our team about the right protection, detailing or styling solution for your vehicle.",
-    address: "[Add Complete HSR Layout Address]",
+    address: (
+  <>
+    3M Car Care Studio, HSR Layout
+    <br />
+    7th Sector, Besides State Bank of Hyderabad
+    <br />
+    No. 991 & 992, 5th Main Rd
+    <br />
+    7th Sector, HSR Layout
+    <br />
+    Bengaluru, Karnataka - 560102
+  </>
+),
     phone: "+91 8951100010",
     hours: "Mon – Sun · 9:00 AM – 8:00 PM",
     mapSrc:
