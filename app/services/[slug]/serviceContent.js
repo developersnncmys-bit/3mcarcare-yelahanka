@@ -525,42 +525,42 @@ export const serviceContent = {
 
   "road-triplet-treatment": {
     metaTitle:
-      "3M Road & Triplet Treatment in Bangalore | Paint Finish Care",
+      "3M Rodent Repellent Treatment in Bangalore | Paint Finish Care",
     metaDescription:
-      "3M road and triplet treatment at Sarjapur & HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
+      "3M rodent repellent treatment at Sarjapur & HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
     canonical:
       "https://www.3mcarcarestudio.com/services/road-triplet-treatment",
     image: "/images/ceramic-car-3m.png",
     category: "Treatment",
     hero: {
       eyebrow: "ROAD & TRIPLET TREATMENT",
-      titleLead: "3M Road & Triplet Treatment",
+      titleLead: "3M Rodent Repellent Treatment",
       titleAccent: "for a Cleaner, Smoother Finish",
       tagline: "Defend the Finish. Own the Road.",
       subtitle:
-        "3M road and triplet treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our Sarjapur and HSR Layout studios.",
+        "3M rodent repellent treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our Sarjapur and HSR Layout studios.",
       breadcrumb: "Road & Triplet Treatment",
     },
     intro: {
-      title: "Professional 3M Road & Triplet Treatment",
-      body: "Everyday driving exposes your vehicle's paint to road grime, tar, industrial fallout and environmental contaminants that dull the finish over time. Our 3M road and triplet treatment is designed as a three-stage exterior care service that cleans, corrects and enhances the painted surface. 3M road and triplet treatment is chosen by car owners who want more than a routine wash — it's a structured process that restores clarity, adds gloss and helps the paint stay cleaner between washes. When you book 3M road and triplet treatment at a professional studio, you're investing in the long-term appearance of your car.",
+      title: "Professional 3M Rodent Repellent Treatment",
+      body: "Everyday driving exposes your vehicle's paint to road grime, tar, industrial fallout and environmental contaminants that dull the finish over time. Our 3M rodent repellent treatment is designed as a three-stage exterior care service that cleans, corrects and enhances the painted surface. 3M rodent repellent treatment is chosen by car owners who want more than a routine wash — it's a structured process that restores clarity, adds gloss and helps the paint stay cleaner between washes. When you book 3M rodent repellent treatment at a professional studio, you're investing in the long-term appearance of your car.",
     },
     sections: [
       {
-        title: "What 3M Road & Triplet Treatment Includes",
-        body: "3M road and triplet treatment is a three-step exterior process focused on deep cleaning, mild paint correction and finish enhancement. The service starts with a thorough decontamination wash that removes embedded road grime, tar and iron particles. Next, our team applies the triplet compound to reduce swirl marks and light surface imperfections. Finally, 3M road and triplet treatment finishes with a protective enhancer that boosts gloss and helps the paint repel contaminants. Each step in the 3M road and triplet treatment process is designed to work with the next, so the vehicle leaves the studio with a noticeably cleaner, smoother finish.",
+        title: "What 3M Rodent Repellent Treatment Includes",
+        body: "3M rodent repellent treatment is a three-step exterior process focused on deep cleaning, mild paint correction and finish enhancement. The service starts with a thorough decontamination wash that removes embedded road grime, tar and iron particles. Next, our team applies the triplet compound to reduce swirl marks and light surface imperfections. Finally, 3M rodent repellent treatment finishes with a protective enhancer that boosts gloss and helps the paint repel contaminants. Each step in the 3M rodent repellent treatment process is designed to work with the next, so the vehicle leaves the studio with a noticeably cleaner, smoother finish.",
       },
       {
-        title: "Why Choose 3M Road & Triplet Treatment",
-        body: "3M road and triplet treatment is a strong option for owners who feel their car's paint has lost its shine but aren't ready for a full ceramic or graphene coating. 3M road and triplet treatment refreshes the exterior and gives the paint a well-cared-for appearance without the longer commitment of a coating package. Many customers use 3M road and triplet treatment between coating cycles, or as a mid-life refresh for older vehicles. Because 3M road and triplet treatment uses trusted 3M materials, results are consistent across a wide range of vehicles.",
+        title: "Why Choose 3M Rodent Repellent Treatment",
+        body: "3M rodent repellent treatment is a strong option for owners who feel their car's paint has lost its shine but aren't ready for a full ceramic or graphene coating. 3M rodent repellent treatment refreshes the exterior and gives the paint a well-cared-for appearance without the longer commitment of a coating package. Many customers use 3M rodent repellent treatment between coating cycles, or as a mid-life refresh for older vehicles. Because 3M rodent repellent treatment uses trusted 3M materials, results are consistent across a wide range of vehicles.",
       },
       {
         title: "Who Should Consider This Treatment",
-        body: "3M road and triplet treatment is well suited to daily-driven cars, vehicles parked outdoors and cars that regularly encounter dusty or high-traffic routes. If your car's paint feels rough to the touch, looks dull under sunlight or shows light swirl marks from washing, 3M road and triplet treatment can meaningfully improve the surface. 3M road and triplet treatment is also a good pre-coating preparation step for owners planning ceramic or graphene coating later — a clean, corrected surface helps any subsequent coating perform better.",
+        body: "3M rodent repellent treatment is well suited to daily-driven cars, vehicles parked outdoors and cars that regularly encounter dusty or high-traffic routes. If your car's paint feels rough to the touch, looks dull under sunlight or shows light swirl marks from washing, 3M rodent repellent treatment can meaningfully improve the surface. 3M rodent repellent treatment is also a good pre-coating preparation step for owners planning ceramic or graphene coating later — a clean, corrected surface helps any subsequent coating perform better.",
       },
       {
         title: "Book at Our Bangalore Studios",
-        body: "3M road and triplet treatment is available at our Sarjapur and HSR Layout studios. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M road and triplet treatment can realistically deliver on your car. Because 3M road and triplet treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
+        body: "3M rodent repellent treatment is available at our Sarjapur and HSR Layout studios. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M rodent repellent treatment can realistically deliver on your car. Because 3M rodent repellent treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
       },
     ],
     features: [
@@ -572,28 +572,28 @@ export const serviceContent = {
     ],
     faqs: [
       {
-        q: "How is 3M road and triplet treatment different from a normal wash?",
-        a: "A normal wash removes surface dust and dirt, but 3M road and triplet treatment goes further with decontamination, mild correction and a protective enhancer. 3M road and triplet treatment is a studio-grade service, not a routine wash.",
+        q: "How is 3M rodent repellent treatment different from a normal wash?",
+        a: "A normal wash removes surface dust and dirt, but 3M rodent repellent treatment goes further with decontamination, mild correction and a protective enhancer. 3M rodent repellent treatment is a studio-grade service, not a routine wash.",
       },
       {
-        q: "How long does 3M road and triplet treatment last?",
-        a: "The visible results of 3M road and triplet treatment last for weeks to a few months, depending on driving conditions and wash habits. For longer-lasting protection, many owners follow up 3M road and triplet treatment with a ceramic or graphene coating.",
+        q: "How long does 3M rodent repellent treatment last?",
+        a: "The visible results of 3M rodent repellent treatment last for weeks to a few months, depending on driving conditions and wash habits. For longer-lasting protection, many owners follow up 3M rodent repellent treatment with a ceramic or graphene coating.",
       },
       {
-        q: "Is 3M road and triplet treatment safe for all car colours?",
-        a: "Yes. 3M road and triplet treatment is designed to work across a wide range of paint colours and finishes. Our team inspects the vehicle first and adjusts the process where required.",
+        q: "Is 3M rodent repellent treatment safe for all car colours?",
+        a: "Yes. 3M rodent repellent treatment is designed to work across a wide range of paint colours and finishes. Our team inspects the vehicle first and adjusts the process where required.",
       },
       {
-        q: "Can 3M road and triplet treatment fix deep scratches?",
-        a: "3M road and triplet treatment addresses light swirl marks and surface imperfections but is not a substitute for deeper paint correction or repainting. For deep scratches, our team can recommend the right next step after inspecting your car.",
+        q: "Can 3M rodent repellent treatment fix deep scratches?",
+        a: "3M rodent repellent treatment addresses light swirl marks and surface imperfections but is not a substitute for deeper paint correction or repainting. For deep scratches, our team can recommend the right next step after inspecting your car.",
       },
       {
-        q: "How long does a 3M road and triplet treatment session take?",
-        a: "A typical 3M road and triplet treatment session takes several hours, depending on vehicle size and paint condition. Our team confirms a realistic timeline for your 3M road and triplet treatment before starting.",
+        q: "How long does a 3M rodent repellent treatment session take?",
+        a: "A typical 3M rodent repellent treatment session takes several hours, depending on vehicle size and paint condition. Our team confirms a realistic timeline for your 3M rodent repellent treatment before starting.",
       },
       {
-        q: "Should I get 3M road and triplet treatment before a ceramic coating?",
-        a: "Yes, 3M road and triplet treatment is often used as a preparation step before ceramic or graphene coating. A clean, corrected surface helps any subsequent coating bond and perform better.",
+        q: "Should I get 3M rodent repellent treatment before a ceramic coating?",
+        a: "Yes, 3M rodent repellent treatment is often used as a preparation step before ceramic or graphene coating. A clean, corrected surface helps any subsequent coating bond and perform better.",
       },
     ],
   },

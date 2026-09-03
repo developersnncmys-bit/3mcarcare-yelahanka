@@ -10,7 +10,7 @@ const serviceOptions = [
   "3M Sun Control Film",
   "3M Graphene Shield Coating",
   "3M Ceramic Coating",
-  "3M Road & Triplet Treatment",
+  "3M Rodent Repellent Treatment",
   "3M Car Interior Detailing",
   "3M Car Detailing",
   "3M Anti-Corrosion Treatment",

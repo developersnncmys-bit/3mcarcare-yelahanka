@@ -43,10 +43,10 @@ const services = [
   {
     slug: "road-triplet-treatment",
     category: "Treatment",
-    title: "3M Road & Triplet Treatment",
+    title: "3M Rodent Repellent Treatment",
     tagline: "Defend the Finish. Own the Road.",
     image: "/images/ceramic-car-3m.png",
-    body: "3M Road & Triplet Treatment helps protect your car’s exterior from road grime, tar, stains, and environmental contaminants while enhancing its overall finish. It keeps the paint cleaner, smoother, and looking fresh for longer.",
+    body: "3M Rodent Repellent Treatment helps protect your car’s exterior from road grime, tar, stains, and environmental contaminants while enhancing its overall finish. It keeps the paint cleaner, smoother, and looking fresh for longer.",
     features: ["Deep Surface Protection", "Enhanced Gloss", "Long-Lasting Protection"],
   },
   {
