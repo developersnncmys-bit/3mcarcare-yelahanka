@@ -8,8 +8,10 @@ import "./BookingForm.css";
 const serviceOptions = [
   "3M Paint Protection Film",
   "3M Sun Control Film",
-  "3M Graphene Coating",
+  "3M Graphene Shield Coating",
   "3M Ceramic Coating",
+  "3M Road & Triplet Treatment",
+  "3M Car Interior Detailing",
   "3M Car Detailing",
   "3M Anti-Corrosion Treatment",
   "3M Car Wraps",

@@ -1,0 +1,22 @@
+# Reverse-proxy /api/* to the Vercel-hosted API so the browser sees
+# everything on a single origin (no CORS, no cross-domain fetches).
+#
+# Replace THREE_M_API_HOST below with the actual host of your Vercel
+# deployment for the api-server project (e.g. 3mcarcare-api.vercel.app).
+# Do NOT include https:// or a trailing slash in the host itself; keep
+# them in the RewriteRule target.
+#
+# Requires mod_rewrite + mod_proxy + mod_proxy_http on the Hostinger
+# plan. If mod_proxy is unavailable, use a subdomain instead
+# (api.3mcarcarestudio.com CNAME'd to Vercel) and revert the frontend
+# to an absolute NEXT_PUBLIC_API_URL.
+
+RewriteEngine On
+
+# Keep POST body + method intact when proxying.
+RewriteRule ^api/(.*)$ https://THREE_M_API_HOST/api/$1 [P,L]
+
+# Preserve the proxied response headers (needed so JSON comes back as JSON).
+<IfModule mod_headers.c>
+  RequestHeader unset Accept-Encoding
+</IfModule>

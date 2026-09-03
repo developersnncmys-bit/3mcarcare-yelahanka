@@ -1,9 +1,13 @@
+// Named `route.api.js` (not the standard `route.js`) so it's ignored by
+// the default Hostinger static-export build. `next.config.mjs` opts in
+// to the `.api.js` extension only when INCLUDE_API=1, which is set on
+// the Vercel deploy that actually runs this handler.
+
 import nodemailer from "nodemailer";
 
-// Map every accepted studio value → recipient inbox.
-// Add lowercased variants (with and without the trailing "a") so both
-// the home-page BookingForm ("sarjapura") and the contact ContactForm
-// ("Sarjapur") route to the same address.
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
 const STUDIO_RECIPIENTS = {
   sarjapur: "3mcarcare.sarjapur@gmail.com",
   sarjapura: "3mcarcare.sarjapur@gmail.com",
@@ -63,39 +67,37 @@ function buildHtml(data, studioLabel) {
   </div>`;
 }
 
-export default async function handler(req, res) {
-  // CORS
+function corsHeaders() {
   const allowed = process.env.ALLOWED_ORIGIN || "*";
-  res.setHeader("Access-Control-Allow-Origin", allowed);
-  res.setHeader("Vary", "Origin");
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  return {
+    "Access-Control-Allow-Origin": allowed,
+    Vary: "Origin",
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+  };
+}
 
-  if (req.method === "OPTIONS") {
-    return res.status(204).end();
-  }
-  if (req.method !== "POST") {
-    return res.status(405).json({ ok: false, error: "Method not allowed" });
-  }
+export async function OPTIONS() {
+  return new Response(null, { status: 204, headers: corsHeaders() });
+}
 
+export async function POST(req) {
   try {
-    // Vercel parses JSON bodies automatically for `application/json`.
-    // Fall back for other content types.
-    const data =
-      typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
-
+    const data = await req.json().catch(() => ({}));
     const { name, phone, service, studio } = data;
     if (!name || !phone || !service || !studio) {
-      return res
-        .status(400)
-        .json({ ok: false, error: "Missing required fields (name, phone, service, studio)." });
+      return Response.json(
+        { ok: false, error: "Missing required fields (name, phone, service, studio)." },
+        { status: 400, headers: corsHeaders() },
+      );
     }
 
     const to = pickRecipient(studio);
     if (!to) {
-      return res
-        .status(400)
-        .json({ ok: false, error: `Unknown studio: ${studio}` });
+      return Response.json(
+        { ok: false, error: `Unknown studio: ${studio}` },
+        { status: 400, headers: corsHeaders() },
+      );
     }
 
     const studioLabel = to.includes("sarjapur") ? "Sarjapur" : "HSR Layout";
@@ -103,9 +105,10 @@ export default async function handler(req, res) {
     const { GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
     if (!GMAIL_USER || !GMAIL_APP_PASSWORD) {
       console.error("Missing GMAIL_USER or GMAIL_APP_PASSWORD env vars");
-      return res
-        .status(500)
-        .json({ ok: false, error: "Mail service is not configured." });
+      return Response.json(
+        { ok: false, error: "Mail service is not configured." },
+        { status: 500, headers: corsHeaders() },
+      );
     }
 
     const transporter = nodemailer.createTransport({
@@ -136,11 +139,12 @@ export default async function handler(req, res) {
         .join("\n"),
     });
 
-    return res.status(200).json({ ok: true, to });
+    return Response.json({ ok: true, to }, { headers: corsHeaders() });
   } catch (err) {
     console.error("send-enquiry error:", err);
-    return res
-      .status(500)
-      .json({ ok: false, error: "Failed to send enquiry. Please try again." });
+    return Response.json(
+      { ok: false, error: "Failed to send enquiry. Please try again." },
+      { status: 500, headers: corsHeaders() },
+    );
   }
 }

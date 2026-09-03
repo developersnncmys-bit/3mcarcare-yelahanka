@@ -41,6 +41,15 @@ const services = [
     features: ["Premium gloss", "Surface protection", "Hydrophobic finish"],
   },
   {
+    slug: "road-triplet-treatment",
+    category: "Treatment",
+    title: "3M Road & Triplet Treatment",
+    tagline: "Defend the Finish. Own the Road.",
+    image: "/images/ceramic-car-3m.png",
+    body: "3M Road & Triplet Treatment helps protect your car’s exterior from road grime, tar, stains, and environmental contaminants while enhancing its overall finish. It keeps the paint cleaner, smoother, and looking fresh for longer.",
+    features: ["Deep Surface Protection", "Enhanced Gloss", "Long-Lasting Protection"],
+  },
+  {
     slug: "car-detailing",
     category: "Detailing",
     title: "3M Car Detailing",
@@ -75,6 +84,15 @@ const services = [
     image: "/images/mats-car.png",
     body: "Dust, mud and everyday dirt often enter your car through footwear. 3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring. Designed for practical everyday protection, they help keep the cabin cleaner while complementing a well-maintained interior.",
     features: ["Traps dirt", "Easy to clean", "Custom-fit range"],
+  },
+  {
+    slug: "car-interior-detailing",
+    category: "Detailing",
+    title: "3M Car Interior Detailing",
+    tagline: "Bring Back the Fresh-Car Feel",
+    image: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
+    body: "3M Car Interior Detailing gives your car’s cabin a deep, professional clean—removing dust, stains, and unwanted odours while refreshing and protecting interior surfaces. Our interior detailing services help restore a cleaner, better-maintained feel to your vehicle’s interior.",
+    features: ["Interior refresh", "Exterior clean-up", "Showroom finish"],
   },
 ];
 

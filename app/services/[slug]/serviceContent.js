@@ -523,6 +523,157 @@ export const serviceContent = {
     ],
   },
 
+  "road-triplet-treatment": {
+    metaTitle:
+      "3M Road & Triplet Treatment in Bangalore | Paint Finish Care",
+    metaDescription:
+      "3M road and triplet treatment at Sarjapur & HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
+    canonical:
+      "https://www.3mcarcarestudio.com/services/road-triplet-treatment",
+    image: "/images/ceramic-car-3m.png",
+    category: "Treatment",
+    hero: {
+      eyebrow: "ROAD & TRIPLET TREATMENT",
+      titleLead: "3M Road & Triplet Treatment",
+      titleAccent: "for a Cleaner, Smoother Finish",
+      tagline: "Defend the Finish. Own the Road.",
+      subtitle:
+        "3M road and triplet treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our Sarjapur and HSR Layout studios.",
+      breadcrumb: "Road & Triplet Treatment",
+    },
+    intro: {
+      title: "Professional 3M Road & Triplet Treatment",
+      body: "Everyday driving exposes your vehicle's paint to road grime, tar, industrial fallout and environmental contaminants that dull the finish over time. Our 3M road and triplet treatment is designed as a three-stage exterior care service that cleans, corrects and enhances the painted surface. 3M road and triplet treatment is chosen by car owners who want more than a routine wash — it's a structured process that restores clarity, adds gloss and helps the paint stay cleaner between washes. When you book 3M road and triplet treatment at a professional studio, you're investing in the long-term appearance of your car.",
+    },
+    sections: [
+      {
+        title: "What 3M Road & Triplet Treatment Includes",
+        body: "3M road and triplet treatment is a three-step exterior process focused on deep cleaning, mild paint correction and finish enhancement. The service starts with a thorough decontamination wash that removes embedded road grime, tar and iron particles. Next, our team applies the triplet compound to reduce swirl marks and light surface imperfections. Finally, 3M road and triplet treatment finishes with a protective enhancer that boosts gloss and helps the paint repel contaminants. Each step in the 3M road and triplet treatment process is designed to work with the next, so the vehicle leaves the studio with a noticeably cleaner, smoother finish.",
+      },
+      {
+        title: "Why Choose 3M Road & Triplet Treatment",
+        body: "3M road and triplet treatment is a strong option for owners who feel their car's paint has lost its shine but aren't ready for a full ceramic or graphene coating. 3M road and triplet treatment refreshes the exterior and gives the paint a well-cared-for appearance without the longer commitment of a coating package. Many customers use 3M road and triplet treatment between coating cycles, or as a mid-life refresh for older vehicles. Because 3M road and triplet treatment uses trusted 3M materials, results are consistent across a wide range of vehicles.",
+      },
+      {
+        title: "Who Should Consider This Treatment",
+        body: "3M road and triplet treatment is well suited to daily-driven cars, vehicles parked outdoors and cars that regularly encounter dusty or high-traffic routes. If your car's paint feels rough to the touch, looks dull under sunlight or shows light swirl marks from washing, 3M road and triplet treatment can meaningfully improve the surface. 3M road and triplet treatment is also a good pre-coating preparation step for owners planning ceramic or graphene coating later — a clean, corrected surface helps any subsequent coating perform better.",
+      },
+      {
+        title: "Book at Our Bangalore Studios",
+        body: "3M road and triplet treatment is available at our Sarjapur and HSR Layout studios. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M road and triplet treatment can realistically deliver on your car. Because 3M road and triplet treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
+      },
+    ],
+    features: [
+      "Three-stage exterior treatment",
+      "Removes road grime, tar and light contaminants",
+      "Reduces swirl marks and surface imperfections",
+      "Enhances gloss and finish",
+      "Trusted 3M materials for consistent results",
+    ],
+    faqs: [
+      {
+        q: "How is 3M road and triplet treatment different from a normal wash?",
+        a: "A normal wash removes surface dust and dirt, but 3M road and triplet treatment goes further with decontamination, mild correction and a protective enhancer. 3M road and triplet treatment is a studio-grade service, not a routine wash.",
+      },
+      {
+        q: "How long does 3M road and triplet treatment last?",
+        a: "The visible results of 3M road and triplet treatment last for weeks to a few months, depending on driving conditions and wash habits. For longer-lasting protection, many owners follow up 3M road and triplet treatment with a ceramic or graphene coating.",
+      },
+      {
+        q: "Is 3M road and triplet treatment safe for all car colours?",
+        a: "Yes. 3M road and triplet treatment is designed to work across a wide range of paint colours and finishes. Our team inspects the vehicle first and adjusts the process where required.",
+      },
+      {
+        q: "Can 3M road and triplet treatment fix deep scratches?",
+        a: "3M road and triplet treatment addresses light swirl marks and surface imperfections but is not a substitute for deeper paint correction or repainting. For deep scratches, our team can recommend the right next step after inspecting your car.",
+      },
+      {
+        q: "How long does a 3M road and triplet treatment session take?",
+        a: "A typical 3M road and triplet treatment session takes several hours, depending on vehicle size and paint condition. Our team confirms a realistic timeline for your 3M road and triplet treatment before starting.",
+      },
+      {
+        q: "Should I get 3M road and triplet treatment before a ceramic coating?",
+        a: "Yes, 3M road and triplet treatment is often used as a preparation step before ceramic or graphene coating. A clean, corrected surface helps any subsequent coating bond and perform better.",
+      },
+    ],
+  },
+
+  "car-interior-detailing": {
+    metaTitle:
+      "3M Car Interior Detailing in Bangalore | Cabin Deep Clean",
+    metaDescription:
+      "3M car interior detailing at Sarjapur & HSR Layout. Deep cabin cleaning that removes dust, stains and odours while refreshing interior surfaces.",
+    canonical:
+      "https://www.3mcarcarestudio.com/services/car-interior-detailing",
+    image:
+      "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
+    category: "Detailing",
+    hero: {
+      eyebrow: "CAR INTERIOR DETAILING",
+      titleLead: "3M Car Interior Detailing",
+      titleAccent: "for a Fresh, Clean Cabin",
+      tagline: "Bring Back the Fresh-Car Feel",
+      subtitle:
+        "3M car interior detailing gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our Sarjapur and HSR Layout studios.",
+      breadcrumb: "Car Interior Detailing",
+    },
+    intro: {
+      title: "Deep 3M Car Interior Detailing",
+      body: "The cabin is the part of your car you spend the most time in — yet it's often the first place to show signs of daily use. Our 3M car interior detailing service is a focused deep-clean of the cabin, covering seats, dashboard, panels, roof lining, floor and hard-to-reach areas. Car interior detailing goes well beyond a routine vacuum — it treats the interior as an environment that deserves the same care as the exterior. 3M car interior detailing uses appropriate cleaning products for each surface type, so fabric, leather, plastic and vinyl are all cleaned without damage. Whether your car sees heavy family use or long daily commutes, 3M car interior detailing helps restore the fresh, well-kept feel you had when the vehicle was new.",
+    },
+    sections: [
+      {
+        title: "What 3M Car Interior Detailing Covers",
+        body: "3M car interior detailing starts with removing loose items and thorough vacuuming — under seats, between seat rails and inside every storage pocket. Car interior detailing then moves to surface cleaning: dashboard, centre console, door panels, steering wheel, gear shifter and switchgear. Fabric seats are shampooed where required, leather seats are cleaned with appropriate conditioner, and mats are cleaned separately. 3M car interior detailing also includes attention to the roof lining, pillars and floor carpet, so the cabin gets a complete refresh rather than a surface wipe.",
+      },
+      {
+        title: "Odour Management and Cabin Refresh",
+        body: "Over time, cabins can develop lingering odours from food spills, damp mats, pets or long hours of use. Our 3M car interior detailing process addresses these at source — by cleaning the affected surfaces rather than masking the smell. Car interior detailing includes attention to fabric surfaces, floor carpet and other areas that trap odours. After a 3M car interior detailing session, the cabin feels noticeably fresher and cleaner. For owners with kids or pets, regular car interior detailing is one of the best ways to maintain cabin hygiene.",
+      },
+      {
+        title: "Why Professional Car Interior Detailing",
+        body: "There's a meaningful difference between a DIY vacuum session and a full 3M car interior detailing at a studio. Professional car interior detailing uses studio-grade equipment, appropriate cleaning agents for each surface and a structured process so nothing is missed. 3M car interior detailing is also faster and more thorough than trying to clean the cabin yourself. If you value your time and want a consistently clean cabin, professional car interior detailing is worth building into your regular car care routine.",
+      },
+      {
+        title: "Book at Our Bangalore Studios",
+        body: "3M car interior detailing is available at our Sarjapur and HSR Layout studios. Our team walks you through the current cabin condition and suggests the right level of car interior detailing for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior detailing is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
+      },
+    ],
+    features: [
+      "Deep vacuuming and cabin refresh",
+      "Fabric, leather, plastic and vinyl surface care",
+      "Odour management at the source",
+      "Roof lining, pillars and floor carpet cleaning",
+      "Structured, studio-grade process",
+    ],
+    faqs: [
+      {
+        q: "How often should I book 3M car interior detailing?",
+        a: "For most drivers, professional car interior detailing every few months is a good baseline. Owners with kids, pets or long daily commutes often benefit from more frequent 3M car interior detailing sessions.",
+      },
+      {
+        q: "What does a full 3M car interior detailing session include?",
+        a: "A full 3M car interior detailing session includes deep vacuuming, surface cleaning, seat care, mat cleaning, dashboard and console cleaning, and attention to the roof lining and floor carpet. Car interior detailing is tailored to the condition of your vehicle.",
+      },
+      {
+        q: "Can 3M car interior detailing remove pet fur and odour?",
+        a: "Yes. Car interior detailing for pet owners includes extra attention to fur removal and odour management. Our 3M car interior detailing team can tailor the process for pet-related concerns during your visit.",
+      },
+      {
+        q: "Is 3M car interior detailing safe for leather seats?",
+        a: "Yes. 3M car interior detailing uses appropriate cleaning products and conditioners for leather surfaces, so the seats are cleaned without damaging the finish. Our team confirms the correct approach based on your interior.",
+      },
+      {
+        q: "How long does a 3M car interior detailing session take?",
+        a: "A full 3M car interior detailing session typically takes several hours, depending on the size and condition of the cabin. Our team shares a realistic timeline before starting the car interior detailing work.",
+      },
+      {
+        q: "Can you remove stains from car seats during interior detailing?",
+        a: "Our 3M car interior detailing service includes stain treatment on fabric and leather seats. Some deep-set or old stains may not fully lift, but our team will share what to expect before starting the car interior detailing process.",
+      },
+    ],
+  },
+
   "car-mats": {
     metaTitle:
       "3M Nomad Mats for Cars in Bangalore | Custom-Fit Car Mats",
