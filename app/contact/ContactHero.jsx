@@ -42,8 +42,7 @@ export default function ContactHero() {
 
         <p className="contact-hero-tagline">
           Professional car care is just a call away. Connect with our team at
-          Sarjapur or HSR Layout for the right care and protection for your
-          car.
+          HSR Layout for the right care and protection for your car.
         </p>
       </div>
     </section>

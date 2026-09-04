@@ -20,9 +20,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "3M Car Care Studio Sarjapura & HSR Layout | Premium Car Care",
+  title: "3M Car Care Studio HSR Layout | Premium Car Care",
   description:
-    "Visit 3M Car Care Studio in Sarjapura & HSR Layout for PPF, ceramic and graphene coating, detailing, sun films, car wraps and interior care.",
+    "Visit 3M Car Care Studio in HSR Layout for PPF, ceramic and graphene coating, detailing, sun films, car wraps and interior care.",
   alternates: {
     canonical: "https://www.3mcarcarestudio.com/",
   },

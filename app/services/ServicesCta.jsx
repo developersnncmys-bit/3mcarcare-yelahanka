@@ -50,7 +50,7 @@ export default function ServicesCta() {
         </div>
 
         <p className="services-cta-locations">
-          Visit us at <strong>Sarjapura</strong> or <strong>HSR Layout</strong>
+          Visit us at <strong>HSR Layout</strong>
         </p>
       </div>
     </section>

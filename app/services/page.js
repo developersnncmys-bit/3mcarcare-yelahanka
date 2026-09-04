@@ -7,7 +7,7 @@ import FindRightCare from "./FindRightCare";
 import ServicesCta from "./ServicesCta";
 
 export const metadata = {
-  title: "3M Car Care Services in Bangalore | Sarjapura & HSR Layout",
+  title: "3M Car Care Services in Bangalore | HSR Layout",
   description:
     "Explore 3M car care services for PPF, ceramic and graphene coating, detailing, sun films, anti-rust care, wraps and mats in Bangalore.",
   alternates: {

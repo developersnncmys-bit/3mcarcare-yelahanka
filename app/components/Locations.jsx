@@ -1,34 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
 import { FiMapPin, FiPhone, FiArrowRight } from "react-icons/fi";
 import "./Locations.css";
 
 const locations = [
-  {
-    slug: "sarjapura",
-    city: "Sarjapura",
-    image: "/images/blog-details-img-1.jpg",
-    intro:
-      "Looking for professional car protection, detailing or styling solutions around Sarjapura? Visit our Sarjapura studio for complete vehicle care, from graphene coating for cars and 3M ceramic coating for cars to detailing, PPF and interior solutions.",
-   address: (
-  <>
-    3M Car Care Studio, Sarjapur Road
-    <br />
-    Survey No. 48, Doddakannelli
-    <br />
-    Radha Reddy Layout Road
-    <br />
-    Opp. to Mana Seldon Apartment
-    <br />
-    Carmelaram Post, Sarjapur Road
-    <br />
-    Bangalore - 560035
-  </>
-),
-    phone: "+91 7899924024",
-    mapsLink:
-      "https://maps.app.goo.gl/nZnEVjUk9cr8n4Fw6",
-  },
   {
     slug: "hsr-layout",
     city: "HSR Layout",
@@ -52,6 +26,8 @@ const locations = [
     phone: "+91 9167049834",
     mapsLink:
       "https://maps.app.goo.gl/mqtbsL6M7hdcKMky9",
+    mapEmbed:
+      "https://maps.google.com/maps?q=3M%20Car%20Care%20HSR%20Layout%20Bangalore&t=&z=15&ie=UTF8&iwloc=&output=embed",
   },
 ];
 
@@ -65,7 +41,7 @@ export default function Locations() {
             <span className="eyebrow-line" />
           </p>
 
-          <h2 className="section-title">Two Convenient Locations</h2>
+          <h2 className="section-title">Visit Our Studio</h2>
         </header>
 
         <div className="location-grid">
@@ -117,6 +93,18 @@ export default function Locations() {
               </div>
             </article>
           ))}
+
+          <div className="location-map">
+            <iframe
+              src={locations[0].mapEmbed}
+              title={`Map — 3M Car Care Studio ${locations[0].city}`}
+              width="100%"
+              height="100%"
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
         </div>
       </div>
     </section>

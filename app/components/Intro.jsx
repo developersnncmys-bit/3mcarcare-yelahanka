@@ -23,8 +23,8 @@ export default function Intro() {
           <p>
             Whether you want to protect your vehicle's paint from everyday road
             exposure, restore its appearance, refresh the cabin or personalise
-            its exterior, our studios in Sarjapura and HSR Layout provide
-            solutions tailored to your vehicle.
+            its exterior, our studio in HSR Layout provides solutions
+            tailored to your vehicle.
           </p>
           <p>
             Our services range from paint protection film and 3M paint

@@ -137,17 +137,9 @@ export default function BookingModal({ onClose }) {
             </label>
           </div>
 
+          <input type="hidden" name="studio" value="hsr-layout" />
+
           <div className="booking-modal-row">
-            <label className="booking-modal-field">
-              <span>Select Location</span>
-              <select name="studio" required defaultValue="">
-                <option value="" disabled>
-                  Choose a studio
-                </option>
-                <option value="sarjapura">Sarjapura</option>
-                <option value="hsr-layout">HSR Layout</option>
-              </select>
-            </label>
             <label className="booking-modal-field">
               <span>Select Service</span>
               <select name="service" required defaultValue="">
@@ -161,9 +153,6 @@ export default function BookingModal({ onClose }) {
                 ))}
               </select>
             </label>
-          </div>
-
-          <div className="booking-modal-row">
             <label className="booking-modal-field">
               <span>Vehicle Make &amp; Model</span>
               <input
@@ -173,7 +162,13 @@ export default function BookingModal({ onClose }) {
                 placeholder="e.g. Hyundai Creta 2023"
               />
             </label>
-            <label className="booking-modal-field">
+          </div>
+
+          <div className="booking-modal-row">
+            <label
+              className="booking-modal-field"
+              style={{ gridColumn: "1 / -1" }}
+            >
               <span>Preferred Date</span>
               <input type="date" name="date" required />
             </label>

@@ -19,7 +19,7 @@
 .studios-grid {
   margin-top: 42px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 26px;
 }
 
@@ -27,8 +27,8 @@
   background: #ffffff;
   border: 1px solid #eaeaea;
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -39,7 +39,7 @@
 
 .studio-map {
   position: relative;
-  aspect-ratio: 16 / 10;
+  min-height: 420px;
   background: #0a0a0a;
   overflow: hidden;
 }
@@ -135,7 +135,10 @@
   .studios {
     padding: 60px 22px;
   }
-  .studios-grid {
+  .studio-card {
     grid-template-columns: 1fr;
+  }
+  .studio-map {
+    min-height: 280px;
   }
 }

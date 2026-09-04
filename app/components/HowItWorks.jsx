@@ -9,7 +9,7 @@ const steps = [
   {
     n: "02",
     title: "Choose Your Location",
-    text: "Select our Sarjapura or HSR Layout studio.",
+    text: "Visit our HSR Layout studio.",
   },
   {
     n: "03",

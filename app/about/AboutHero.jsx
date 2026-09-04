@@ -41,7 +41,7 @@ export default function AboutHero() {
 
         <p className="about-hero-subtitle">
           Great car care is about more than appearance. It is about protecting what you drive, preserving its finish and giving every detail the attention it deserves.
-At 3M Car Care Studio Bangalore, we bring professional car protection, detailing and styling solutions closer to car owners through our studios in Sarjapura and HSR Layout.
+At 3M Car Care Studio Bangalore, we bring professional car protection, detailing and styling solutions closer to car owners through our studio in HSR Layout.
         </p>
 
       

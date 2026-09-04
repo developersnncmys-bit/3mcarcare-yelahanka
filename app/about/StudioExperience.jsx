@@ -4,7 +4,7 @@ import "./StudioExperience.css";
 const highlights = [
   {
     tag: "Dedicated Work Areas",
-    text: "Our Sarjapura and HSR Layout studios are designed to support organised vehicle care, professional application and detail-focused workmanship. Dedicated work areas allow different treatments to be carried out with the attention they require.",
+    text: "Our HSR Layout studio is designed to support organised vehicle care, professional application and detail-focused workmanship. Dedicated work areas allow different treatments to be carried out with the attention they require.",
   },
   {
     tag: "Protection & Coatings",

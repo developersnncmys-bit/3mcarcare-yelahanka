@@ -46,7 +46,7 @@ export default function ServicesHero() {
           Every drive exposes your vehicle to sunlight, dust, road debris,
           stains and everyday wear. Give it professional care designed to
           protect its surfaces, maintain its appearance and enhance your
-          driving experience — at our Sarjapura and HSR Layout studios.
+          driving experience — at our HSR Layout studio.
         </p>
       </div>
     </section>

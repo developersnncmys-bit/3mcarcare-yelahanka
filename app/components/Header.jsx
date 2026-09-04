@@ -44,11 +44,6 @@ export default function Header() {
         <div className="navbar-locations">
           <div className="location-item">
             <FiMapPin className="location-icon" />
-            <span>SARJAPURA</span>
-          </div>
-
-          <div className="location-item">
-            <FiMapPin className="location-icon" />
             <span>HSR LAYOUT</span>
           </div>
         </div>

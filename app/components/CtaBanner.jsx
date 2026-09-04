@@ -9,7 +9,7 @@ export default function CtaBanner() {
       <div className="cta-banner-inner">
         <h2 className="cta-title">Your Car Deserves Professional Care</h2>
         <p className="cta-text">
-          Protect the paint. Refresh the interior. Enhance the finish. Personalise the look. At 3M Car Care Studio, find professional car protection, detailing and styling solutions for your vehicle at our Sarjapura and HSR Layout locations.
+          Protect the paint. Refresh the interior. Enhance the finish. Personalise the look. At 3M Car Care Studio, find professional car protection, detailing and styling solutions for your vehicle at our HSR Layout location.
         </p>
         <div className="cta-actions">
           <BookNowButton className="cta-btn cta-btn-primary">

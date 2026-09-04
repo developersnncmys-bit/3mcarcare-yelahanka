@@ -17,7 +17,7 @@ export const serviceContent = {
       titleAccent: "for Your Car in Bangalore",
       tagline: "Protect Your Car's Paint the Professional Way",
       subtitle:
-        "Professionally installed paint protection film keeps your vehicle's painted surfaces better protected from stone chips, minor scratches and everyday road exposure — with 3M paint protection film applied at our Sarjapur and HSR Layout studios.",
+        "Professionally installed paint protection film keeps your vehicle's painted surfaces better protected from stone chips, minor scratches and everyday road exposure — with 3M paint protection film applied at our HSR Layout studio.",
       breadcrumb: "Paint Protection Film",
     },
     intro: {
@@ -31,7 +31,7 @@ export const serviceContent = {
       },
       {
         title: "Where We Apply Paint Protection Film",
-        body: "A professional ppf for car installation typically covers high-impact zones such as the front bumper, bonnet, front fenders, side mirrors, door edges and door handle cavities. Some customers opt for full-body paint protection film for maximum coverage. When you choose 3M paint protection film at our Sarjapur or HSR Layout studio, our team walks you through the coverage areas and helps you pick a suitable ppf coating in bangalore package that fits your vehicle and usage.",
+        body: "A professional ppf for car installation typically covers high-impact zones such as the front bumper, bonnet, front fenders, side mirrors, door edges and door handle cavities. Some customers opt for full-body paint protection film for maximum coverage. When you choose 3M paint protection film at our HSR Layout studio, our team walks you through the coverage areas and helps you pick a suitable ppf coating in bangalore package that fits your vehicle and usage.",
       },
       {
         title: "The 3M Advantage",
@@ -39,7 +39,7 @@ export const serviceContent = {
       },
       {
         title: "Our Bangalore Studios",
-        body: "We offer 3M paint protection film installation at our Sarjapur and HSR Layout studios. For customers looking for paint protection film bangalore-wide, our locations are conveniently accessible for drivers across the city. Ppf coating in bangalore is one of our most requested services, and our trained team inspects your vehicle, prepares the painted surface and installs the paint protection film with attention to detail. Book a slot to discuss the right ppf for car package for your driving needs — whether you want a partial ppf for car job on high-impact panels or a complete paint protection film bangalore installation covering the full body.",
+        body: "We offer 3M paint protection film installation at our HSR Layout studio. For customers looking for paint protection film bangalore-wide, our locations are conveniently accessible for drivers across the city. Ppf coating in bangalore is one of our most requested services, and our trained team inspects your vehicle, prepares the painted surface and installs the paint protection film with attention to detail. Book a slot to discuss the right ppf for car package for your driving needs — whether you want a partial ppf for car job on high-impact panels or a complete paint protection film bangalore installation covering the full body.",
       },
     ],
     features: [
@@ -47,7 +47,7 @@ export const serviceContent = {
       "Self-healing on light surface scratches",
       "Preserves the original paint underneath",
       "Available in partial and full-body packages",
-      "Professionally installed at Sarjapur & HSR Layout",
+      "Professionally installed at HSR Layout",
     ],
     faqs: [
       {
@@ -60,7 +60,7 @@ export const serviceContent = {
       },
       {
         q: "How do I pick the right paint protection film bangalore studio?",
-        a: "Look for studios that use certified 3M paint protection film material and have trained installers. For customers evaluating paint protection film bangalore options, visit our Sarjapur or HSR Layout studio for a walkthrough of ppf for car packages.",
+        a: "Look for studios that use certified 3M paint protection film material and have trained installers. For customers evaluating paint protection film bangalore options, visit our HSR Layout studio for a walkthrough of ppf for car packages.",
       },
       {
         q: "What is the difference between PPF and ceramic coating?",
@@ -92,7 +92,7 @@ export const serviceContent = {
       titleAccent: "for a Deeper, Refined Finish",
       tagline: "Enhance Gloss. Simplify Maintenance.",
       subtitle:
-        "Professionally applied 3M graphene coating enhances your vehicle's painted surfaces with a smooth, premium appearance and makes routine exterior maintenance more convenient — at our Sarjapur and HSR Layout studios.",
+        "Professionally applied 3M graphene coating enhances your vehicle's painted surfaces with a smooth, premium appearance and makes routine exterior maintenance more convenient — at our HSR Layout studio.",
       breadcrumb: "Graphene Coating",
     },
     intro: {
@@ -114,7 +114,7 @@ export const serviceContent = {
       },
       {
         title: "Professional Application at Our Studios",
-        body: "The performance of graphene coating depends heavily on preparation and application. At our Sarjapur and HSR Layout studios, we follow a structured process: exterior wash, decontamination, paint correction where required, panel-by-panel application of 3M graphene coating, and controlled curing. Because graphene coating for cars is a technical service, we recommend booking a walkthrough with our team to plan the right level of prep before applying 3M graphene coating.",
+        body: "The performance of graphene coating depends heavily on preparation and application. At our HSR Layout studio, we follow a structured process: exterior wash, decontamination, paint correction where required, panel-by-panel application of 3M graphene coating, and controlled curing. Because graphene coating for cars is a technical service, we recommend booking a walkthrough with our team to plan the right level of prep before applying 3M graphene coating.",
       },
     ],
     features: [
@@ -156,7 +156,7 @@ export const serviceContent = {
     metaTitle:
       "3M Ceramic Coating for Cars in Bangalore | Ceramic Coating",
     metaDescription:
-      "3M ceramic coating for cars at Sarjapur & HSR Layout. Professional ceramic coating for a lasting gloss, hydrophobic finish and easier exterior maintenance.",
+      "3M ceramic coating for cars at HSR Layout. Professional ceramic coating for a lasting gloss, hydrophobic finish and easier exterior maintenance.",
     canonical: "https://www.3mcarcarestudio.com/services/ceramic-coating",
     image: "/images/ceramic-car-3m.png",
     category: "Coating",
@@ -166,7 +166,7 @@ export const serviceContent = {
       titleAccent: "for a Lasting, Glossy Finish",
       tagline: "Make the Gloss Last Longer",
       subtitle:
-        "Enhance your vehicle's painted surfaces with professionally applied 3M ceramic coating. Our 3M ceramic coating for cars delivers a premium gloss, hydrophobic behaviour and easier routine maintenance — at our Sarjapur and HSR Layout studios.",
+        "Enhance your vehicle's painted surfaces with professionally applied 3M ceramic coating. Our 3M ceramic coating for cars delivers a premium gloss, hydrophobic behaviour and easier routine maintenance — at our HSR Layout studio.",
       breadcrumb: "Ceramic Coating",
     },
     intro: {
@@ -230,7 +230,7 @@ export const serviceContent = {
     metaTitle:
       "3M Car Detailing & Interior Cleaning in Bangalore | Auto Interior",
     metaDescription:
-      "3M car detailing and car interior cleaning at Sarjapur & HSR Layout. Professional auto interior cleaning and 3M car care interior cleaning services for a fresh cabin.",
+      "3M car detailing and car interior cleaning at HSR Layout. Professional auto interior cleaning and 3M car care interior cleaning services for a fresh cabin.",
     canonical: "https://www.3mcarcarestudio.com/services/car-detailing",
     image:
       "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
@@ -263,7 +263,7 @@ export const serviceContent = {
       },
       {
         title: "When to Book Car Interior Cleaning",
-        body: "Most car owners benefit from professional auto interior cleaning every few months, depending on how frequently they use the vehicle. If you have kids, pets or long daily commutes, more frequent car interior cleaning is a good idea. Our 3M car care interior cleaning packages range from focused refreshes to complete deep-clean 3M car detailing sessions. Book a slot at our Sarjapur or HSR Layout studio to discuss what suits your car best.",
+        body: "Most car owners benefit from professional auto interior cleaning every few months, depending on how frequently they use the vehicle. If you have kids, pets or long daily commutes, more frequent car interior cleaning is a good idea. Our 3M car care interior cleaning packages range from focused refreshes to complete deep-clean 3M car detailing sessions. Book a slot at our HSR Layout studio to discuss what suits your car best.",
       },
     ],
     features: [
@@ -305,7 +305,7 @@ export const serviceContent = {
     metaTitle:
       "3M Sun Control Film for Car in Bangalore | Sun Films",
     metaDescription:
-      "3M sun control film for car at Sarjapur & HSR Layout. Explore premium sun films for heat rejection, UV protection and a cleaner cabin appearance.",
+      "3M sun control film for car at HSR Layout. Explore premium sun films for heat rejection, UV protection and a cleaner cabin appearance.",
     canonical: "https://www.3mcarcarestudio.com/services/sun-control-film",
     image: "/images/sun-control-film.webp",
     category: "Comfort",
@@ -315,7 +315,7 @@ export const serviceContent = {
       titleAccent: "in Bangalore",
       tagline: "Make Every Drive More Comfortable",
       subtitle:
-        "Professionally installed 3M sun control film for car applications helps manage heat and glare entering through the windows — with a clean, premium appearance. Available at our Sarjapur and HSR Layout studios.",
+        "Professionally installed 3M sun control film for car applications helps manage heat and glare entering through the windows — with a clean, premium appearance. Available at our HSR Layout studio.",
       breadcrumb: "Sun Control Film",
     },
     intro: {
@@ -333,7 +333,7 @@ export const serviceContent = {
       },
       {
         title: "Installation at Our Studios",
-        body: "Installing sun films correctly requires proper preparation, a clean workspace and trained hands. Our team measures each window, cuts the 3M sun control film for car specification you've chosen and installs it with care. Sun films that are installed poorly often show bubbles, edges lifting or uneven appearance — avoidable when 3M sun control film for car applications are handled by trained professionals. Book a slot at our Sarjapur or HSR Layout studio to plan your installation.",
+        body: "Installing sun films correctly requires proper preparation, a clean workspace and trained hands. Our team measures each window, cuts the 3M sun control film for car specification you've chosen and installs it with care. Sun films that are installed poorly often show bubbles, edges lifting or uneven appearance — avoidable when 3M sun control film for car applications are handled by trained professionals. Book a slot at our HSR Layout studio to plan your installation.",
       },
       {
         title: "Choosing the Right Sun Films",
@@ -366,7 +366,7 @@ export const serviceContent = {
       },
       {
         q: "Can old sun films be replaced with new ones?",
-        a: "Yes. Existing sun films can be removed and replaced with a fresh 3M sun control film for car installation. Our team handles removal, surface cleaning and reinstallation of new sun films at our Sarjapur and HSR Layout studios.",
+        a: "Yes. Existing sun films can be removed and replaced with a fresh 3M sun control film for car installation. Our team handles removal, surface cleaning and reinstallation of new sun films at our HSR Layout studio.",
       },
       {
         q: "How much do 3M sun films cost?",
@@ -379,7 +379,7 @@ export const serviceContent = {
     metaTitle:
       "3M Anti Corrosion Treatment | Anti Rust Coating for Cars in Bangalore",
     metaDescription:
-      "3M anti corrosion treatment and professional anti rust coating for cars at Sarjapur & HSR Layout. Underbody protection against water, moisture and road exposure.",
+      "3M anti corrosion treatment and professional anti rust coating for cars at HSR Layout. Underbody protection against water, moisture and road exposure.",
     canonical: "https://www.3mcarcarestudio.com/services/anti-corrosion",
     image: "/images/anti-corrosion.webp",
     category: "Protection",
@@ -389,7 +389,7 @@ export const serviceContent = {
       titleAccent: "for Your Vehicle",
       tagline: "Protect the Areas You Don't Always See",
       subtitle:
-        "3M anti corrosion treatment provides additional protection for your vehicle's underbody and vulnerable panels. Professional anti rust coating for cars — available at our Sarjapur and HSR Layout studios.",
+        "3M anti corrosion treatment provides additional protection for your vehicle's underbody and vulnerable panels. Professional anti rust coating for cars — available at our HSR Layout studio.",
       breadcrumb: "Anti-Corrosion Treatment",
     },
     intro: {
@@ -403,7 +403,7 @@ export const serviceContent = {
       },
       {
         title: "The 3M Anti Corrosion Treatment Process",
-        body: "3M anti corrosion treatment starts with a thorough underbody wash to remove existing dirt and grime. The vehicle is then dried, inspected and prepared for application. Our team applies the anti rust coating for cars evenly across the target areas, allowing it to cure properly before the vehicle is returned. Because 3M anti corrosion treatment involves working on the underside of the car, it's important that the service is done at a properly equipped studio — which is why we offer this service at our Sarjapur and HSR Layout locations.",
+        body: "3M anti corrosion treatment starts with a thorough underbody wash to remove existing dirt and grime. The vehicle is then dried, inspected and prepared for application. Our team applies the anti rust coating for cars evenly across the target areas, allowing it to cure properly before the vehicle is returned. Because 3M anti corrosion treatment involves working on the underside of the car, it's important that the service is done at a properly equipped studio — which is why we offer this service at our HSR Layout location.",
       },
       {
         title: "Who Should Consider Anti Rust Coating for Cars",
@@ -411,7 +411,7 @@ export const serviceContent = {
       },
       {
         title: "Book Anti Corrosion Treatment in Bangalore",
-        body: "If you're looking to book 3M anti corrosion treatment in Bangalore, our team at Sarjapur and HSR Layout can help. We inspect your vehicle, discuss the areas to be treated and provide a clear plan for the anti rust coating for cars service. Because 3M anti corrosion treatment is a preventive investment, it's a good idea to have a walkthrough with our team before committing — so you understand exactly what anti rust coating for cars covers.",
+        body: "If you're looking to book 3M anti corrosion treatment in Bangalore, our team at HSR Layout can help. We inspect your vehicle, discuss the areas to be treated and provide a clear plan for the anti rust coating for cars service. Because 3M anti corrosion treatment is a preventive investment, it's a good idea to have a walkthrough with our team before committing — so you understand exactly what anti rust coating for cars covers.",
       },
     ],
     features: [
@@ -453,7 +453,7 @@ export const serviceContent = {
     metaTitle:
       "3M Car Wraps in Bangalore | Automotive Wrap for Custom Styling",
     metaDescription:
-      "3M car wraps at Sarjapur & HSR Layout. Explore automotive wrap options in matte, gloss and specialty finishes for a personalised vehicle look.",
+      "3M car wraps at HSR Layout. Explore automotive wrap options in matte, gloss and specialty finishes for a personalised vehicle look.",
     canonical: "https://www.3mcarcarestudio.com/services/car-wraps",
     image: "/images/3m-car-wraps-custom-styles-bangalore.png",
     category: "Styling",
@@ -463,7 +463,7 @@ export const serviceContent = {
       titleAccent: "for a Personalised Look",
       tagline: "Give Your Car a New Personality",
       subtitle:
-        "3M car wraps offer a wide range of finishes for owners looking to personalise their vehicle. Explore automotive wrap options in matte, gloss and specialty finishes at our Sarjapur and HSR Layout studios.",
+        "3M car wraps offer a wide range of finishes for owners looking to personalise their vehicle. Explore automotive wrap options in matte, gloss and specialty finishes at our HSR Layout studio.",
       breadcrumb: "Car Wraps",
     },
     intro: {
@@ -527,7 +527,7 @@ export const serviceContent = {
     metaTitle:
       "3M Rodent Repellent Treatment in Bangalore | Paint Finish Care",
     metaDescription:
-      "3M rodent repellent treatment at Sarjapur & HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
+      "3M rodent repellent treatment at HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
     canonical:
       "https://www.3mcarcarestudio.com/services/road-triplet-treatment",
     image: "/images/ceramic-car-3m.png",
@@ -538,7 +538,7 @@ export const serviceContent = {
       titleAccent: "for a Cleaner, Smoother Finish",
       tagline: "Defend the Finish. Own the Road.",
       subtitle:
-        "3M rodent repellent treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our Sarjapur and HSR Layout studios.",
+        "3M rodent repellent treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our HSR Layout studio.",
       breadcrumb: "Road & Triplet Treatment",
     },
     intro: {
@@ -560,7 +560,7 @@ export const serviceContent = {
       },
       {
         title: "Book at Our Bangalore Studios",
-        body: "3M rodent repellent treatment is available at our Sarjapur and HSR Layout studios. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M rodent repellent treatment can realistically deliver on your car. Because 3M rodent repellent treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
+        body: "3M rodent repellent treatment is available at our HSR Layout studio. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M rodent repellent treatment can realistically deliver on your car. Because 3M rodent repellent treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
       },
     ],
     features: [
@@ -602,7 +602,7 @@ export const serviceContent = {
     metaTitle:
       "3M Car Interior Detailing in Bangalore | Cabin Deep Clean",
     metaDescription:
-      "3M car interior detailing at Sarjapur & HSR Layout. Deep cabin cleaning that removes dust, stains and odours while refreshing interior surfaces.",
+      "3M car interior detailing at HSR Layout. Deep cabin cleaning that removes dust, stains and odours while refreshing interior surfaces.",
     canonical:
       "https://www.3mcarcarestudio.com/services/car-interior-detailing",
     image:
@@ -614,7 +614,7 @@ export const serviceContent = {
       titleAccent: "for a Fresh, Clean Cabin",
       tagline: "Bring Back the Fresh-Car Feel",
       subtitle:
-        "3M car interior detailing gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our Sarjapur and HSR Layout studios.",
+        "3M car interior detailing gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our HSR Layout studio.",
       breadcrumb: "Car Interior Detailing",
     },
     intro: {
@@ -636,7 +636,7 @@ export const serviceContent = {
       },
       {
         title: "Book at Our Bangalore Studios",
-        body: "3M car interior detailing is available at our Sarjapur and HSR Layout studios. Our team walks you through the current cabin condition and suggests the right level of car interior detailing for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior detailing is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
+        body: "3M car interior detailing is available at our HSR Layout studio. Our team walks you through the current cabin condition and suggests the right level of car interior detailing for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior detailing is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
       },
     ],
     features: [
@@ -678,7 +678,7 @@ export const serviceContent = {
     metaTitle:
       "3M Nomad Mats for Cars in Bangalore | Custom-Fit Car Mats",
     metaDescription:
-      "3M Nomad Mats at Sarjapur & HSR Layout — practical everyday floor protection that traps dirt and debris while complementing a well-kept car interior.",
+      "3M Nomad Mats at HSR Layout — practical everyday floor protection that traps dirt and debris while complementing a well-kept car interior.",
     canonical: "https://www.3mcarcarestudio.com/services/car-mats",
     image: "/images/mats-car.png",
     category: "Interior",
@@ -688,7 +688,7 @@ export const serviceContent = {
       titleAccent: "for Everyday Interior Protection",
       tagline: "Practical Protection for Your Cabin Floor",
       subtitle:
-        "3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring — designed for everyday practical protection at our Sarjapur and HSR Layout studios.",
+        "3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring — designed for everyday practical protection at our HSR Layout studio.",
       breadcrumb: "Car Mats",
     },
     intro: {
@@ -710,7 +710,7 @@ export const serviceContent = {
       },
       {
         title: "Available at Our Bangalore Studios",
-        body: "3M Nomad Mats are available at our Sarjapur and HSR Layout studios. Our team can help you pick the right specification for your car and answer any questions on care and maintenance. If you're combining 3M Nomad Mats with other services — such as interior cleaning or detailing — we can coordinate the visit so everything is completed in a single appointment.",
+        body: "3M Nomad Mats are available at our HSR Layout studio. Our team can help you pick the right specification for your car and answer any questions on care and maintenance. If you're combining 3M Nomad Mats with other services — such as interior cleaning or detailing — we can coordinate the visit so everything is completed in a single appointment.",
       },
     ],
     features: [
@@ -723,7 +723,7 @@ export const serviceContent = {
     faqs: [
       {
         q: "Are 3M Nomad Mats suitable for all cars?",
-        a: "3M Nomad Mats are available in vehicle-specific sizing for a wide range of cars. Our team can help you confirm fit for your specific model at our Sarjapur or HSR Layout studio.",
+        a: "3M Nomad Mats are available in vehicle-specific sizing for a wide range of cars. Our team can help you confirm fit for your specific model at our HSR Layout studio.",
       },
       {
         q: "How do I clean 3M Nomad Mats?",

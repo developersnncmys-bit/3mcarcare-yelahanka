@@ -23,7 +23,7 @@ const concernOptions = [
   "Not sure — please recommend",
 ];
 
-const locationOptions = ["Sarjapura", "HSR Layout"];
+const locationOptions = ["HSR Layout"];
 
 export default function FindRightCare() {
   const [submitted, setSubmitted] = useState(false);

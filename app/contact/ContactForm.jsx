@@ -18,8 +18,6 @@ const serviceOptions = [
   "3M Car Mats",
 ];
 
-const studioOptions = ["Sarjapur", "HSR Layout"];
-
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
 
 export default function ContactForm() {
@@ -127,8 +125,13 @@ export default function ContactForm() {
               </label>
             </div>
 
+            <input type="hidden" name="studio" value="HSR Layout" />
+
             <div className="contact-form-row">
-              <label className="contact-form-field">
+              <label
+                className="contact-form-field"
+                style={{ gridColumn: "1 / -1" }}
+              >
                 <span>
                   Select Service<em>*</em>
                 </span>
@@ -137,21 +140,6 @@ export default function ContactForm() {
                     Choose a service
                   </option>
                   {serviceOptions.map((s) => (
-                    <option key={s} value={s}>
-                      {s}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label className="contact-form-field">
-                <span>
-                  Preferred Studio<em>*</em>
-                </span>
-                <select name="studio" required defaultValue="">
-                  <option value="" disabled>
-                    Choose a studio
-                  </option>
-                  {studioOptions.map((s) => (
                     <option key={s} value={s}>
                       {s}
                     </option>

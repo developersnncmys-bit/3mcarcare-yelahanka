@@ -11,7 +11,7 @@ const reviews = [
     quote:
       "Excellent service and attention to detail. The car looked clean, polished and professionally finished.",
     name: "Rahul K.",
-    meta: "Ceramic Coating · Sarjapura",
+    meta: "Ceramic Coating · HSR Layout",
     stars: 5,
   },
   {
@@ -25,7 +25,7 @@ const reviews = [
     quote:
       "Very satisfied with the detailing quality and overall service. The vehicle looks refreshed and well maintained.",
     name: "Arjun M.",
-    meta: "Complete Detailing · Sarjapura",
+    meta: "Complete Detailing · HSR Layout",
     stars: 5,
   },
 ];
@@ -62,8 +62,7 @@ export default function Testimonials() {
           </h2>
           <p className="testimonial-lede">
             Real feedback from customers who chose 3M Car Care Studio for
-            protection, detailing and styling at our Sarjapura and HSR Layout
-            studios.
+            protection, detailing and styling at our HSR Layout studio.
           </p>
 
           <div className="testimonial-controls">

@@ -95,17 +95,9 @@ export default function BookingForm() {
               </label>
             </div>
 
+            <input type="hidden" name="studio" value="HSR Layout" />
+
             <div className="form-row">
-              <label className="form-field">
-                <span>Select Location</span>
-                <select name="studio" required defaultValue="">
-                  <option value="" disabled>
-                    Choose a studio
-                  </option>
-                  <option value="Sarjapur">Sarjapur</option>
-                  <option value="HSR Layout">HSR Layout</option>
-                </select>
-              </label>
               <label className="form-field">
                 <span>Select Service</span>
                 <select name="service" required defaultValue="">
@@ -119,9 +111,6 @@ export default function BookingForm() {
                   ))}
                 </select>
               </label>
-            </div>
-
-            <div className="form-row">
               <label className="form-field">
                 <span>Vehicle Make &amp; Model</span>
                 <input
@@ -131,7 +120,10 @@ export default function BookingForm() {
                   placeholder="e.g. Hyundai Creta 2023"
                 />
               </label>
-              <label className="form-field">
+            </div>
+
+            <div className="form-row">
+              <label className="form-field" style={{ gridColumn: "1 / -1" }}>
                 <span>Preferred Date</span>
                 <input type="date" name="date" required />
               </label>

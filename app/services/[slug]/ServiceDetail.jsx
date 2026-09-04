@@ -15,7 +15,7 @@ import ServicesCta from "../ServicesCta";
 import "./ServiceDetail.css";
 
 const trustChips = [
-  { Icon: FiMapPin, label: "Sarjapur & HSR Layout" },
+  { Icon: FiMapPin, label: "HSR Layout" },
   { Icon: FiAward, label: "Certified 3M Products" },
   { Icon: FiTool, label: "Professional Installation" },
   { Icon: FiHeadphones, label: "Post-Service Support" },
@@ -183,8 +183,8 @@ export default function ServiceDetail({ service }) {
               <span className="svd-cta-title-accent">Reserve Your Slot</span>
             </h2>
             <p className="svd-cta-text">
-              Visit us at Sarjapur or HSR Layout, or send us an enquiry and our
-              team will get in touch to plan your visit.
+              Visit us at HSR Layout, or send us an enquiry and our team will
+              get in touch to plan your visit.
             </p>
           </div>
           <div className="svd-cta-actions">

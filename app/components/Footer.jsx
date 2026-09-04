@@ -44,7 +44,7 @@ export default function Footer() {
           </Link>
           <p className="footer-blurb">
             Professional car protection, detailing, interior care and automotive
-            styling solutions available at Sarjapura and HSR Layout.
+            styling solutions available at HSR Layout.
           </p>
           <ul className="footer-social">
             <li>
@@ -93,14 +93,8 @@ export default function Footer() {
         </div>
 
         <div className="footer-col">
-          <h4 className="footer-heading">OUR LOCATIONS</h4>
+          <h4 className="footer-heading">OUR LOCATION</h4>
           <ul className="footer-locations">
-            <li>
-              <FiMapPin className="footer-icon" />
-              <Link href="https://maps.app.goo.gl/nZnEVjUk9cr8n4Fw6" target="_blank" rel="noopener noreferrer">
-                Sarjapura
-              </Link>
-            </li>
             <li>
               <FiMapPin className="footer-icon" />
               <Link href="https://maps.app.goo.gl/mqtbsL6M7hdcKMky9" target="_blank" rel="noopener noreferrer">

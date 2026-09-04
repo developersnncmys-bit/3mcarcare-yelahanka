@@ -6,9 +6,9 @@ import StudiosVisit from "./StudiosVisit";
 import ContactFinalCta from "./ContactFinalCta";
 
 export const metadata = {
-  title: "Contact 3M Car Care Studio Bangalore | Sarjapur & HSR",
+  title: "Contact 3M Car Care Studio Bangalore | HSR Layout",
   description:
-    "Contact 3M Car Care Studio Bangalore for professional car care at Sarjapur & HSR Layout. Call, WhatsApp or book your car care service today.",
+    "Contact 3M Car Care Studio Bangalore for professional car care at HSR Layout. Call, WhatsApp or book your car care service today.",
   alternates: {
     canonical: "https://www.3mcarcarestudio.com/contact",
   },
@@ -29,7 +29,7 @@ const contactFaqs = [
   },
   {
     q: "Can I visit the studio before choosing a service?",
-    a: "Yes. You can visit 3M Car Care Studio Sarjapur or 3M Car Care Studio HSR Layout to discuss your requirements before booking.",
+    a: "Yes. You can visit 3M Car Care Studio HSR Layout to discuss your requirements before booking.",
   },
   {
     q: "How can I book a car care service?",

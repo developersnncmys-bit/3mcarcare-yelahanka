@@ -10,9 +10,9 @@ import OurPromise from "./OurPromise";
 import AboutCta from "./AboutCta";
 
 export const metadata = {
-  title: "About 3M Car Care Studio Bangalore | Sarjapura & HSR Layout",
+  title: "About 3M Car Care Studio Bangalore | HSR Layout",
   description:
-    "Know more about our professional car care approach, quality standards and premium detailing expertise at Sarjapura and HSR Layout, Bangalore.",
+    "Know more about our professional car care approach, quality standards and premium detailing expertise at HSR Layout, Bangalore.",
   alternates: {
     canonical: "https://www.3mcarcarestudio.com/about",
   },
@@ -33,7 +33,7 @@ const aboutFaqs = [
   },
   {
     q: "Can I visit the studio before deciding on a service?",
-    a: "Yes. You can visit our Sarjapura or HSR Layout studio, discuss your requirements and understand the available options before booking.",
+    a: "Yes. You can visit our HSR Layout studio, discuss your requirements and understand the available options before booking.",
   },
   {
     q: "Can you recommend a treatment based on my budget?",

@@ -28,7 +28,7 @@ export default function Hero() {
         <h1 className="hero-title">
           Premium <span className="hero-title-accent">3M Car Care Studio</span>
           <br />
-          in Sarjapura &amp; HSR Layout
+          in HSR Layout
         </h1>
 
         <p className="hero-subtitle">
@@ -36,7 +36,7 @@ export default function Hero() {
           <br />
           From advanced paint protection and premium coatings to interior
           detailing and automotive styling discover complete car care
-          solutions at our Sarjapura and HSR Layout studios.
+          solutions at our HSR Layout studio.
         </p>
 
         <div className="hero-ctas">

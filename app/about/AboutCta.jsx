@@ -29,9 +29,9 @@ export default function AboutCta() {
           </span>
         </h2>
         <p className="about-cta-text">
-          Visit us at Sarjapura or HSR Layout and discover a more thoughtful
-          approach to professional vehicle care — protection, appearance and
-          long-term upkeep.
+          Visit us at HSR Layout and discover a more thoughtful approach to
+          professional vehicle care — protection, appearance and long-term
+          upkeep.
         </p>
 
         <div className="about-cta-actions">

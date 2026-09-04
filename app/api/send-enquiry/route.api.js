@@ -9,8 +9,6 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const STUDIO_RECIPIENTS = {
-  sarjapur: "3mcarcare.sarjapur@gmail.com",
-  sarjapura: "3mcarcare.sarjapur@gmail.com",
   "hsr-layout": "3mcarcarehsrlayout@gmail.com",
   "hsr layout": "3mcarcarehsrlayout@gmail.com",
   hsr: "3mcarcarehsrlayout@gmail.com",
@@ -100,7 +98,7 @@ export async function POST(req) {
       );
     }
 
-    const studioLabel = to.includes("sarjapur") ? "Sarjapur" : "HSR Layout";
+    const studioLabel = "HSR Layout";
 
     const { GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
     if (!GMAIL_USER || !GMAIL_APP_PASSWORD) {

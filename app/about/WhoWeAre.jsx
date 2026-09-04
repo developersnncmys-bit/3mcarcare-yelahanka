@@ -46,7 +46,7 @@ export default function WhoWeAre() {
               We also provide solutions for interiors, windows, underbody protection and vehicle styling, allowing car owners to find the right care based on their vehicle, usage and expectations.
             </p>
             <p>
-              Whether you visit our Sarjapura or HSR Layout studio, our focus remains simple: Understand what your car needs and provide professional care with a quality-focused approach.
+              When you visit our HSR Layout studio, our focus remains simple: Understand what your car needs and provide professional care with a quality-focused approach.
             </p>
           </div>
 

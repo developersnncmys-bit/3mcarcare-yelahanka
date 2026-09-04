@@ -55,7 +55,7 @@ export default function BeforeAfter() {
           <h2 className="section-title">Professional Car Detailing Results</h2>
           <p className="ba-lede">
             From tired-looking surfaces to a
-            cleaner, sharper and more refined finish professional car care can make a visible difference. Experience professional 3M car detailing, paint protection, coating and interior care at 3M Car Care Studio in Sarjapura and HSR Layout.
+            cleaner, sharper and more refined finish professional car care can make a visible difference. Experience professional 3M car detailing, paint protection, coating and interior care at 3M Car Care Studio in HSR Layout.
           </p>
         </header>
 

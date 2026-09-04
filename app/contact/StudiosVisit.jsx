@@ -3,33 +3,6 @@ import "./StudiosVisit.css";
 
 const studios = [
   {
-    slug: "sarjapur",
-    name: "3M Car Care Studio Sarjapur",
-    intro:
-      "Visit our Sarjapur studio for professional car protection, detailing, coatings, interior care and styling solutions.",
-   address: (
-  <>
-    3M Car Care Studio, Sarjapur Road
-    <br />
-    Survey No. 48, Doddakannelli
-    <br />
-    Radha Reddy Layout Road
-    <br />
-    Opp. to Mana Seldon Apartment
-    <br />
-    Carmelaram Post, Sarjapur Road
-    <br />
-    Bangalore - 560035
-  </>
-),
-    phone: "+91 8951100010",
-    hours: "Mon – Sun · 9:00 AM – 8:00 PM",
-    mapSrc:
-      "https://maps.google.com/maps?q=3M%20Car%20Care%20Sarjapura%20Bangalore&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    directionsHref:
-      "https://www.google.com/maps/dir/?api=1&destination=3M%20Car%20Care%20Sarjapura%20Bangalore",
-  },
-  {
     slug: "hsr-layout",
     name: "3M Car Care Studio HSR Layout",
     intro:
@@ -62,13 +35,13 @@ export default function StudiosVisit() {
       <div className="studios-inner">
         <header className="section-head">
           <p className="section-eyebrow">
-            <span className="eyebrow-line" /> VISIT OUR STUDIOS{" "}
+            <span className="eyebrow-line" /> VISIT OUR STUDIO{" "}
             <span className="eyebrow-line" />
           </p>
-          <h2 className="section-title">Two Convenient Locations</h2>
+          <h2 className="section-title">Visit Our Studio</h2>
           <p className="studios-lede">
-            Choose the 3M Car Care Studio Bangalore location that is most
-            convenient for you.
+            Drop by 3M Car Care Studio HSR Layout for a walkthrough with our
+            team.
           </p>
         </header>
 

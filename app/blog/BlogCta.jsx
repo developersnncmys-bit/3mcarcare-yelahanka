@@ -28,8 +28,8 @@ export default function BlogCta() {
         </h2>
         <p className="blog-cta-text">
           Looking for professional car protection, detailing or styling? Visit
-          our Sarjapura or HSR Layout studio and let our team help you find
-          the right solution for your vehicle.
+          our HSR Layout studio and let our team help you find the right
+          solution for your vehicle.
         </p>
 
         <div className="blog-cta-actions">
