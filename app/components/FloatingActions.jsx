@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp, FaPhoneAlt } from "react-icons/fa";
 import { FiArrowUp } from "react-icons/fi";
 import "./FloatingActions.css";
 
@@ -28,6 +28,14 @@ export default function FloatingActions() {
       >
         <FiArrowUp />
       </button>
+
+      <a
+        href="tel:+918951100010"
+        className="fab fab-call"
+        aria-label="Call 3M Car Care Studio"
+      >
+        <FaPhoneAlt />
+      </a>
 
       <a
         href="https://wa.me/918951100010?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { FiArrowRight } from "react-icons/fi";
 import "./BookingForm.css";
@@ -27,6 +27,15 @@ export default function BookingForm() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [touched, setTouched] = useState({ name: false, phone: false });
+  const [minDate, setMinDate] = useState("");
+
+  useEffect(() => {
+    const d = new Date();
+    const yyyy = d.getFullYear();
+    const mm = String(d.getMonth() + 1).padStart(2, "0");
+    const dd = String(d.getDate()).padStart(2, "0");
+    setMinDate(`${yyyy}-${mm}-${dd}`);
+  }, []);
 
   const nameError =
     touched.name && name.trim().length < 2
@@ -178,7 +187,7 @@ export default function BookingForm() {
             <div className="form-row">
               <label className="form-field" style={{ gridColumn: "1 / -1" }}>
                 <span>Preferred Date</span>
-                <input type="date" name="date" required />
+                <input type="date" name="date" required min={minDate} />
               </label>
             </div>
 

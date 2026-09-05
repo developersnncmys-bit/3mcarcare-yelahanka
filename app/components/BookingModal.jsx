@@ -27,7 +27,16 @@ export default function BookingModal({ onClose }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [touched, setTouched] = useState({ name: false, phone: false });
+  const [minDate, setMinDate] = useState("");
   const firstFieldRef = useRef(null);
+
+  useEffect(() => {
+    const d = new Date();
+    const yyyy = d.getFullYear();
+    const mm = String(d.getMonth() + 1).padStart(2, "0");
+    const dd = String(d.getDate()).padStart(2, "0");
+    setMinDate(`${yyyy}-${mm}-${dd}`);
+  }, []);
   const dialogRef = useRef(null);
 
   const nameError =
@@ -215,7 +224,7 @@ export default function BookingModal({ onClose }) {
               style={{ gridColumn: "1 / -1" }}
             >
               <span>Preferred Date</span>
-              <input type="date" name="date" required />
+              <input type="date" name="date" required min={minDate} />
             </label>
           </div>
 

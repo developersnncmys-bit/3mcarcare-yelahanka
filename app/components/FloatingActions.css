@@ -41,6 +41,16 @@
   background: #1eb85a;
 }
 
+.fab-call {
+  background: var(--brand-red);
+  font-size: 20px;
+  animation: fab-pulse-red 2.2s ease-in-out infinite;
+}
+
+.fab-call:hover {
+  background: var(--brand-red-dark);
+}
+
 .fab-top {
   background: var(--brand-red);
   opacity: 0;
@@ -70,6 +80,18 @@
   }
 }
 
+@keyframes fab-pulse-red {
+  0%,
+  100% {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25),
+      0 0 0 0 rgba(227, 6, 19, 0.55);
+  }
+  50% {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25),
+      0 0 0 14px rgba(227, 6, 19, 0);
+  }
+}
+
 @media (max-width: 560px) {
   .floating-actions {
     right: 14px;
@@ -84,7 +106,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fab-whatsapp {
+  .fab-whatsapp,
+  .fab-call {
     animation: none;
   }
   .fab,
