@@ -132,14 +132,7 @@ export default function Footer() {
               Nakshatra Namaha Creations
             </a>
           </p>
-          <ul className="footer-legal">
-            <li>
-              <Link href="/privacy">Privacy Policy</Link>
-            </li>
-            <li>
-              <Link href="/terms">Terms &amp; Conditions</Link>
-            </li>
-          </ul>
+          
         </div>
       </div>
     </footer>

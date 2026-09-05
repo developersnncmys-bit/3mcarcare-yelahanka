@@ -1,17 +1,41 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { FiMapPin, FiPhone, FiArrowRight } from "react-icons/fi";
+import {
+  FiMapPin,
+  FiPhone,
+  FiArrowRight,
+  FiChevronDown,
+} from "react-icons/fi";
 import BookNowButton from "./BookNowButton";
 import "./Header.css";
+
+const serviceLinks = [
+  { label: "Paint Protection Film", href: "/services/paint-protection-film" },
+  { label: "Graphene Coating", href: "/services/graphene-coating" },
+  { label: "Ceramic Coating", href: "/services/ceramic-coating" },
+  { label: "Car Detailing", href: "/services/car-detailing" },
+  { label: "Sun Control Film", href: "/services/sun-control-film" },
+  { label: "Anti-Corrosion Treatment", href: "/services/anti-corrosion" },
+  { label: "Car Wraps", href: "/services/car-wraps" },
+  {
+    label: "Rodent Repellent Treatment",
+    href: "/services/road-triplet-treatment",
+  },
+  {
+    label: "Car Interior Detailing",
+    href: "/services/car-interior-detailing",
+  },
+  { label: "Car Mats", href: "/services/car-mats" },
+];
 
 const navLinks = [
   { label: "HOME", href: "/" },
   { label: "ABOUT US", href: "/about" },
-  { label: "SERVICES", href: "/services" },
+  { label: "SERVICES", href: "/services", children: serviceLinks },
   { label: "BLOG", href: "/blog" },
   { label: "CONTACT US", href: "/contact" },
 ];
@@ -25,7 +49,17 @@ function isActive(pathname, href) {
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [openSubmenu, setOpenSubmenu] = useState(null);
   const pathname = usePathname();
+
+  useEffect(() => {
+    if (!menuOpen) setOpenSubmenu(null);
+  }, [menuOpen]);
+
+  const closeAll = () => {
+    setMenuOpen(false);
+    setOpenSubmenu(null);
+  };
 
   return (
     <header className="navbar">
@@ -78,16 +112,63 @@ export default function Header() {
       <nav className={`navbar-menu ${menuOpen ? "active" : ""}`}>
         {navLinks.map((l) => {
           const active = isActive(pathname, l.href);
+          const hasChildren = Array.isArray(l.children) && l.children.length > 0;
+
+          if (!hasChildren) {
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={`nav-link ${active ? "active" : ""}`}
+                aria-current={active ? "page" : undefined}
+                onClick={closeAll}
+              >
+                {l.label}
+              </Link>
+            );
+          }
+
+          const isOpen = openSubmenu === l.href;
           return (
-            <Link
+            <div
               key={l.href}
-              href={l.href}
-              className={`nav-link ${active ? "active" : ""}`}
-              aria-current={active ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
+              className={`nav-item has-submenu ${isOpen ? "open" : ""}`}
             >
-              {l.label}
-            </Link>
+              <div className="nav-row">
+                <Link
+                  href={l.href}
+                  className={`nav-link ${active ? "active" : ""}`}
+                  aria-current={active ? "page" : undefined}
+                  onClick={closeAll}
+                >
+                  {l.label}
+                </Link>
+                <button
+                  type="button"
+                  className="nav-caret"
+                  aria-label={`Toggle ${l.label.toLowerCase()} submenu`}
+                  aria-expanded={isOpen}
+                  onClick={() =>
+                    setOpenSubmenu(isOpen ? null : l.href)
+                  }
+                >
+                  <FiChevronDown />
+                </button>
+              </div>
+              <div className="nav-submenu" role="menu">
+                {l.children.map((c) => (
+                  <Link
+                    key={c.href}
+                    href={c.href}
+                    className="nav-submenu-link"
+                    role="menuitem"
+                    onClick={closeAll}
+                  >
+                    {c.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
           );
         })}
       </nav>
