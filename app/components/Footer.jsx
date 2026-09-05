@@ -1,12 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
-import {
-  FaFacebookF,
-  FaInstagram,
-  FaWhatsapp,
-  FaYoutube,
-} from "react-icons/fa";
 import "./Footer.css";
 
 const quickLinks = [
@@ -46,28 +40,6 @@ export default function Footer() {
             Professional car protection, detailing, interior care and automotive
             styling solutions available at HSR Layout.
           </p>
-          <ul className="footer-social">
-            <li>
-              <a href="#" aria-label="Facebook">
-                <FaFacebookF />
-              </a>
-            </li>
-            <li>
-              <a href="#" aria-label="Instagram">
-                <FaInstagram />
-              </a>
-            </li>
-            <li>
-              <a href="#" aria-label="WhatsApp">
-                <FaWhatsapp />
-              </a>
-            </li>
-            <li>
-              <a href="#" aria-label="YouTube">
-                <FaYoutube />
-              </a>
-            </li>
-          </ul>
         </div>
 
         <div className="footer-col">
