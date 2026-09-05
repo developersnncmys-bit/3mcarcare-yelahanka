@@ -175,6 +175,18 @@
   box-shadow: 0 0 0 3px rgba(227, 6, 19, 0.18);
 }
 
+.booking-modal-field input[aria-invalid="true"] {
+  border-color: #ff5a4d;
+  box-shadow: 0 0 0 3px rgba(255, 90, 77, 0.18);
+}
+
+.booking-modal-field .field-error {
+  color: #ff5a4d;
+  font-size: 12px;
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
 .booking-modal-field select {
   background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23e30613' stroke-width='1.6' stroke-linecap='square'/%3E%3C/svg%3E");
   background-repeat: no-repeat;

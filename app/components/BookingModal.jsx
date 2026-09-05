@@ -24,8 +24,28 @@ export default function BookingModal({ onClose }) {
   const router = useRouter();
   const [status, setStatus] = useState("idle"); // idle | sending | error
   const [errorMsg, setErrorMsg] = useState("");
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [touched, setTouched] = useState({ name: false, phone: false });
   const firstFieldRef = useRef(null);
   const dialogRef = useRef(null);
+
+  const nameError =
+    touched.name && name.trim().length < 2
+      ? "Please enter your name (letters only)"
+      : "";
+  const phoneError =
+    touched.phone && !/^\d{10}$/.test(phone)
+      ? "Enter a valid 10-digit phone number"
+      : "";
+
+  const handleNameChange = (e) => {
+    setName(e.target.value.replace(/[^A-Za-z\s]/g, ""));
+  };
+
+  const handlePhoneChange = (e) => {
+    setPhone(e.target.value.replace(/\D/g, "").slice(0, 10));
+  };
 
   useEffect(() => {
     const onKey = (e) => {
@@ -50,6 +70,9 @@ export default function BookingModal({ onClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (status === "sending") return;
+
+    setTouched({ name: true, phone: true });
+    if (name.trim().length < 2 || !/^\d{10}$/.test(phone)) return;
 
     setStatus("sending");
     setErrorMsg("");
@@ -124,7 +147,17 @@ export default function BookingModal({ onClose }) {
                 name="name"
                 required
                 placeholder="Your full name"
+                value={name}
+                onChange={handleNameChange}
+                onBlur={() => setTouched((t) => ({ ...t, name: true }))}
+                autoComplete="name"
+                aria-invalid={Boolean(nameError)}
               />
+              {nameError && (
+                <small className="field-error" role="alert">
+                  {nameError}
+                </small>
+              )}
             </label>
             <label className="booking-modal-field">
               <span>Phone Number</span>
@@ -132,8 +165,20 @@ export default function BookingModal({ onClose }) {
                 type="tel"
                 name="phone"
                 required
-                placeholder="+91 98765 43210"
+                inputMode="numeric"
+                placeholder="10-digit mobile number"
+                value={phone}
+                onChange={handlePhoneChange}
+                onBlur={() => setTouched((t) => ({ ...t, phone: true }))}
+                autoComplete="tel"
+                maxLength={10}
+                aria-invalid={Boolean(phoneError)}
               />
+              {phoneError && (
+                <small className="field-error" role="alert">
+                  {phoneError}
+                </small>
+              )}
             </label>
           </div>
 

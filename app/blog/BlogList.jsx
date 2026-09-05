@@ -5,36 +5,37 @@ import "./BlogList.css";
 
 const posts = [
   {
-    slug: "is-paint-protection-film-worth-it",
-    category: "Paint Protection",
-    image: "/images/paint-protection-film.png",
-    title: "Is Paint Protection Film Worth It?",
+    slug: "prepare-car-long-weekend-road-trips-bangalore",
+    category: "Detailing",
+    image:
+      "/images/car-detailing-services-in-bengalur-complete-interior-and-exterior-guide.png",
+    title: "How to Prepare Your Car for Long Weekend Road Trips From Bangalore",
     excerpt:
-      "Learn how paint protection film helps protect your car's painted surfaces from stone chips, minor scratches and everyday road exposure.",
+      "Prepare your car for long weekend road trips from Bangalore with essential tips for detailing, paint protection, cabin care and visibility.",
   },
   {
-    slug: "ceramic-vs-graphene-coating",
+    slug: "3m-ceramic-coating-black-cars-benefits-maintenance",
     category: "Coatings",
     image: "/images/ceramic-car-3m.png",
-    title: "Ceramic vs Graphene Coating",
+    title: "3M Ceramic Coating for Black Cars: Benefits and Maintenance Tips",
     excerpt:
-      "Understand the difference between 3M ceramic coating and graphene coating and discover which option may suit your car and desired finish.",
+      "Learn the benefits of 3M ceramic coating for black cars and discover maintenance tips for gloss, paint protection and easier cleaning.",
   },
   {
-    slug: "how-often-should-you-detail-your-car",
-    category: "Detailing",
-    image: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
-    title: "How Often Should You Detail Your Car?",
+    slug: "sun-control-film-daily-office-commuters-bangalore",
+    category: "Sun Films",
+    image: "/images/sun-control-film.webp",
+    title: "Sun Control Film for Daily Office Commuters in Bangalore",
     excerpt:
-      "Learn when your vehicle may need professional 3M car detailing to keep the interior and exterior clean, fresh and well maintained.",
+      "Learn how 3M Sun Control Film can help Bangalore office commuters manage cabin heat, glare and UV exposure during daily drives.",
   },
   {
-    slug: "matte-or-glossy-car-wraps",
-    category: "Car Wraps",
-    image: "/images/3m-car-wraps-custom-styles-bangalore.png",
-    title: "Matte or Glossy Car Wraps?",
+    slug: "car-interior-cleaning-before-family-road-trip",
+    category: "Interior Cleaning",
+    image: "/images/3m-interior-germkleen-treatment-bangalore.png",
+    title: "Car Interior Cleaning Before a Family Road Trip: Complete Checklist",
     excerpt:
-      "Compare matte and glossy car wrap finishes and explore different ways to personalise the appearance of your vehicle.",
+      "Learn how to clean and prepare your car interior before a family road trip with tips for seats, carpets, mats, glass, boot and cabin care.",
   },
 ];
 
@@ -81,12 +82,6 @@ export default function BlogList() {
             </li>
           ))}
         </ul>
-
-        <div className="blog-list-cta">
-          <Link href="/blog/all" className="btn btn-outline">
-            VIEW ALL BLOGS <FiArrowRight />
-          </Link>
-        </div>
       </div>
     </section>
   );
