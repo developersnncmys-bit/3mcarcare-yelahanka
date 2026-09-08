@@ -32,11 +32,7 @@ export default function Hero() {
         </h1>
 
         <p className="hero-subtitle">
-          Professional Car Detailing, Protection &amp; Styling Solutions.
-          <br />
-          From advanced paint protection and premium coatings to interior
-          detailing and automotive styling discover complete car care
-          solutions at our HSR Layout studio.
+          Give your car the professional care it deserves with trusted 3M car protection, detailing and styling solutions. From Paint Protection Film and ceramic coatings to interior cleaning, sun control films and car wraps, we provide complete automotive care under one roof.
         </p>
 
         <div className="hero-ctas">

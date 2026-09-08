@@ -14,6 +14,10 @@
   margin-bottom: 40px;
 }
 
+.how-head .section-subtitle {
+  color: rgba(255, 255, 255, 0.72);
+}
+
 .how-title {
   font-size: 30px;
   font-weight: 900;

@@ -4,24 +4,24 @@
 export const serviceContent = {
   "paint-protection-film": {
     metaTitle:
-      "3M Paint Protection Film in Bangalore | PPF Coating for Car",
+      "3M Paint Protection Film in HSR layout | PPF Coating for Car",
     metaDescription:
-      "Get 3M paint protection film in Bangalore for lasting car paint protection. Explore PPF coating in Bangalore for scratch, stone-chip and road-debris protection.",
+      "Get 3M paint protection film in HSR layout for lasting car paint protection. Explore PPF coating in HSR layout for scratch, stone-chip and road-debris protection.",
     canonical:
-      "https://www.3mcarcarestudio.com/services/paint-protection-film",
+      "https://3mcarcarestudiohsr.com/services/paint-protection-film",
     image: "/images/paint-protection-film.png",
     category: "Protection",
     hero: {
       eyebrow: "PAINT PROTECTION FILM",
       titleLead: "3M Paint Protection Film",
-      titleAccent: "for Your Car in Bangalore",
+      titleAccent: "for Your Car in HSR Layout",
       tagline: "Protect Your Car's Paint the Professional Way",
       subtitle:
         "Professionally installed paint protection film keeps your vehicle's painted surfaces better protected from stone chips, minor scratches and everyday road exposure — with 3M paint protection film applied at our HSR Layout studio.",
       breadcrumb: "Paint Protection Film",
     },
     intro: {
-      title: "Reliable Paint Protection Film in Bangalore",
+      title: "Reliable Paint Protection Film in HSR layout",
       body: "Looking for a reliable paint protection film bangalore residents can trust for their vehicles? Our 3M paint protection film service focuses on preserving the painted surface of your car with a professionally installed, nearly invisible protective layer. Paint protection film — commonly known as PPF — creates a barrier against everyday exposure such as stone chips, minor scratches, insect residue and road contaminants. Ppf coating in bangalore is often chosen by car owners who want to keep their vehicle's paintwork looking fresh for longer. When customers evaluate paint protection film bangalore options, they usually prioritise material quality, installer experience and the overall finish — all areas where our 3M paint protection film service focuses, so you get a dependable ppf for car outcome.",
     },
     sections: [
@@ -38,7 +38,7 @@ export const serviceContent = {
         body: "3M is a globally recognised material science brand, and 3M paint protection film has become a preferred choice among premium car owners. Choosing paint protection film bangalore studios that specialise in 3M products often means better material consistency, professional installation techniques and a more reliable finish. Whether you want partial coverage or full-body ppf coating in bangalore, opting for 3M paint protection film gives your car a well-considered layer of protection.",
       },
       {
-        title: "Our Bangalore Studios",
+        title: "Our Studio",
         body: "We offer 3M paint protection film installation at our HSR Layout studio. For customers looking for paint protection film bangalore-wide, our locations are conveniently accessible for drivers across the city. Ppf coating in bangalore is one of our most requested services, and our trained team inspects your vehicle, prepares the painted surface and installs the paint protection film with attention to detail. Book a slot to discuss the right ppf for car package for your driving needs — whether you want a partial ppf for car job on high-impact panels or a complete paint protection film bangalore installation covering the full body.",
       },
     ],
@@ -79,10 +79,10 @@ export const serviceContent = {
 
   "graphene-coating": {
     metaTitle:
-      "3M Graphene Coating for Cars in Bangalore | Graphene Coating",
+      "3M Graphene Coating for Cars | Graphene Coating",
     metaDescription:
-      "3M graphene coating for cars at our Bangalore studios. Explore graphene coating for a deep gloss finish, easier maintenance and long-lasting exterior care.",
-    canonical: "https://www.3mcarcarestudio.com/services/graphene-coating",
+      "3M graphene coating for cars at our HSR Layout studio. Explore graphene coating for a deep gloss finish, easier maintenance and long-lasting exterior care.",
+    canonical: "https://3mcarcarestudiohsr.com/services/graphene-coating",
     image:
       "/images/graphene-coating-in-kanakapura-road-a-complete-car-care-guide.webp",
     category: "Coating",
@@ -154,10 +154,10 @@ export const serviceContent = {
 
   "ceramic-coating": {
     metaTitle:
-      "3M Ceramic Coating for Cars in Bangalore | Ceramic Coating",
+      "3M Ceramic Coating for Cars | Ceramic Coating",
     metaDescription:
       "3M ceramic coating for cars at HSR Layout. Professional ceramic coating for a lasting gloss, hydrophobic finish and easier exterior maintenance.",
-    canonical: "https://www.3mcarcarestudio.com/services/ceramic-coating",
+    canonical: "https://3mcarcarestudiohsr.com/services/ceramic-coating",
     image: "/images/ceramic-car-3m.png",
     category: "Coating",
     hero: {
@@ -228,10 +228,10 @@ export const serviceContent = {
 
   "car-detailing": {
     metaTitle:
-      "3M Car Detailing & Interior Cleaning in Bangalore | Auto Interior",
+      "3M Car Detailing & Interior Cleaning | Auto Interior",
     metaDescription:
       "3M car detailing and car interior cleaning at HSR Layout. Professional auto interior cleaning and 3M car care interior cleaning services for a fresh cabin.",
-    canonical: "https://www.3mcarcarestudio.com/services/car-detailing",
+    canonical: "https://3mcarcarestudiohsr.com/services/car-detailing",
     image:
       "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
     category: "Detailing",
@@ -303,16 +303,16 @@ export const serviceContent = {
 
   "sun-control-film": {
     metaTitle:
-      "3M Sun Control Film for Car in Bangalore | Sun Films",
+      "3M Sun Control Film for Car | Sun Films",
     metaDescription:
       "3M sun control film for car at HSR Layout. Explore premium sun films for heat rejection, UV protection and a cleaner cabin appearance.",
-    canonical: "https://www.3mcarcarestudio.com/services/sun-control-film",
+    canonical: "https://3mcarcarestudiohsr.com/services/sun-control-film",
     image: "/images/sun-control-film.webp",
     category: "Comfort",
     hero: {
       eyebrow: "SUN CONTROL FILM",
       titleLead: "3M Sun Control Film for Car",
-      titleAccent: "in Bangalore",
+      titleAccent: "in HSR Layout",
       tagline: "Make Every Drive More Comfortable",
       subtitle:
         "Professionally installed 3M sun control film for car applications helps manage heat and glare entering through the windows — with a clean, premium appearance. Available at our HSR Layout studio.",
@@ -377,10 +377,10 @@ export const serviceContent = {
 
   "anti-corrosion": {
     metaTitle:
-      "3M Anti Corrosion Treatment | Anti Rust Coating for Cars in Bangalore",
+      "3M Anti Corrosion Treatment | Anti Rust Coating for Cars",
     metaDescription:
       "3M anti corrosion treatment and professional anti rust coating for cars at HSR Layout. Underbody protection against water, moisture and road exposure.",
-    canonical: "https://www.3mcarcarestudio.com/services/anti-corrosion",
+    canonical: "https://3mcarcarestudiohsr.com/services/anti-corrosion",
     image: "/images/anti-corrosion.webp",
     category: "Protection",
     hero: {
@@ -410,7 +410,7 @@ export const serviceContent = {
         body: "Anti rust coating for cars is worth considering for almost any owner who plans to keep the vehicle for several years. If you drive in coastal areas, monsoon-affected regions or on roads with frequent waterlogging, 3M anti corrosion treatment becomes even more relevant. Owners of new vehicles often opt for anti rust coating for cars early, so the underbody is protected from day one. 3M anti corrosion treatment can also be applied later, though earlier application generally gives better long-term results.",
       },
       {
-        title: "Book Anti Corrosion Treatment in Bangalore",
+        title: "Book Anti Corrosion Treatment in HSR layout",
         body: "If you're looking to book 3M anti corrosion treatment in Bangalore, our team at HSR Layout can help. We inspect your vehicle, discuss the areas to be treated and provide a clear plan for the anti rust coating for cars service. Because 3M anti corrosion treatment is a preventive investment, it's a good idea to have a walkthrough with our team before committing — so you understand exactly what anti rust coating for cars covers.",
       },
     ],
@@ -451,10 +451,10 @@ export const serviceContent = {
 
   "car-wraps": {
     metaTitle:
-      "3M Car Wraps in Bangalore | Automotive Wrap for Custom Styling",
+      "3M Car Wraps | Automotive Wrap for Custom Styling",
     metaDescription:
       "3M car wraps at HSR Layout. Explore automotive wrap options in matte, gloss and specialty finishes for a personalised vehicle look.",
-    canonical: "https://www.3mcarcarestudio.com/services/car-wraps",
+    canonical: "https://3mcarcarestudiohsr.com/services/car-wraps",
     image: "/images/3m-car-wraps-custom-styles-bangalore.png",
     category: "Styling",
     hero: {
@@ -523,120 +523,120 @@ export const serviceContent = {
     ],
   },
 
-  "road-triplet-treatment": {
+  "rodent-repellent-treatment": {
     metaTitle:
-      "3M Rodent Repellent Treatment in Bangalore | Paint Finish Care",
+      "3M Rodent Repellent Treatment | Protect Parked Cars",
     metaDescription:
-      "3M rodent repellent treatment at HSR Layout. Protect your car's paint from road grime, tar and stains while enhancing gloss and finish.",
+      "3M rodent repellent treatment at HSR Layout. Preventive protection that helps deter rodents from nesting in or damaging your car's wiring and cabin.",
     canonical:
-      "https://www.3mcarcarestudio.com/services/road-triplet-treatment",
+      "https://3mcarcarestudiohsr.com/services/rodent-repellent-treatment",
     image: "/images/ceramic-car-3m.png",
     category: "Treatment",
     hero: {
-      eyebrow: "ROAD & TRIPLET TREATMENT",
+      eyebrow: "RODENT REPELLENT TREATMENT",
       titleLead: "3M Rodent Repellent Treatment",
-      titleAccent: "for a Cleaner, Smoother Finish",
-      tagline: "Defend the Finish. Own the Road.",
+      titleAccent: "for Cars Parked Long Hours",
+      tagline: "Keep Rodents Away from Your Car",
       subtitle:
-        "3M rodent repellent treatment protects your car's exterior from road grime, tar, stains and environmental contaminants — enhancing gloss and keeping the paint looking fresh for longer at our HSR Layout studio.",
-      breadcrumb: "Road & Triplet Treatment",
+        "3M rodent repellent treatment is a preventive service designed to help deter rodents from your parked vehicle — reducing the risk of damage to wiring, insulation and cabin components at our HSR Layout studio.",
+      breadcrumb: "Rodent Repellent Treatment",
     },
     intro: {
       title: "Professional 3M Rodent Repellent Treatment",
-      body: "Everyday driving exposes your vehicle's paint to road grime, tar, industrial fallout and environmental contaminants that dull the finish over time. Our 3M rodent repellent treatment is designed as a three-stage exterior care service that cleans, corrects and enhances the painted surface. 3M rodent repellent treatment is chosen by car owners who want more than a routine wash — it's a structured process that restores clarity, adds gloss and helps the paint stay cleaner between washes. When you book 3M rodent repellent treatment at a professional studio, you're investing in the long-term appearance of your car.",
+      body: "Cars that spend long hours in basements, driveways or covered parking are exposed to a common but overlooked risk — rodents. Rats and mice are drawn to the warmth of the engine bay and the shelter of enclosed cabins, and can chew through wiring harnesses, insulation and soft interior components in a matter of days. Our 3M rodent repellent treatment is a preventive service designed to help deter rodents from settling in your vehicle. 3M rodent repellent treatment applies a specialised deterrent to key areas of the vehicle where rodents typically enter and nest, giving car owners an added layer of confidence when the car is parked for extended periods. When you book 3M rodent repellent treatment at a professional studio, you're taking a practical step to reduce the risk of expensive rodent-related repairs.",
     },
     sections: [
       {
-        title: "What 3M Rodent Repellent Treatment Includes",
-        body: "3M rodent repellent treatment is a three-step exterior process focused on deep cleaning, mild paint correction and finish enhancement. The service starts with a thorough decontamination wash that removes embedded road grime, tar and iron particles. Next, our team applies the triplet compound to reduce swirl marks and light surface imperfections. Finally, 3M rodent repellent treatment finishes with a protective enhancer that boosts gloss and helps the paint repel contaminants. Each step in the 3M rodent repellent treatment process is designed to work with the next, so the vehicle leaves the studio with a noticeably cleaner, smoother finish.",
+        title: "What 3M Rodent Repellent Treatment Involves",
+        body: "3M rodent repellent treatment is a targeted application of a specialised deterrent across the engine bay, wiring harness zones and other areas of the vehicle that rodents tend to explore. The service starts with an inspection to identify high-risk areas — around the firewall, under the bonnet, along cable runs and near the cabin filter housing. Our team then applies the 3M rodent repellent treatment carefully so it stays effective without interfering with your vehicle's regular operation. Every 3M rodent repellent treatment session is planned around your specific car's layout, so coverage is thorough where it matters most.",
       },
       {
         title: "Why Choose 3M Rodent Repellent Treatment",
-        body: "3M rodent repellent treatment is a strong option for owners who feel their car's paint has lost its shine but aren't ready for a full ceramic or graphene coating. 3M rodent repellent treatment refreshes the exterior and gives the paint a well-cared-for appearance without the longer commitment of a coating package. Many customers use 3M rodent repellent treatment between coating cycles, or as a mid-life refresh for older vehicles. Because 3M rodent repellent treatment uses trusted 3M materials, results are consistent across a wide range of vehicles.",
+        body: "3M rodent repellent treatment is a strong option for car owners who park in basements, apartment stilts, farmhouses or any location where rodent activity is a known concern. Repair bills from chewed wiring can run into tens of thousands of rupees, and diagnosing intermittent electrical faults caused by rodent damage can take multiple workshop visits. 3M rodent repellent treatment is a fraction of that cost and works as a preventive measure. Because 3M rodent repellent treatment uses trusted 3M materials, results are consistent across a wide range of vehicles.",
       },
       {
         title: "Who Should Consider This Treatment",
-        body: "3M rodent repellent treatment is well suited to daily-driven cars, vehicles parked outdoors and cars that regularly encounter dusty or high-traffic routes. If your car's paint feels rough to the touch, looks dull under sunlight or shows light swirl marks from washing, 3M rodent repellent treatment can meaningfully improve the surface. 3M rodent repellent treatment is also a good pre-coating preparation step for owners planning ceramic or graphene coating later — a clean, corrected surface helps any subsequent coating perform better.",
+        body: "3M rodent repellent treatment is well suited to vehicles that are regularly parked for extended periods, cars kept in older buildings or basements, second cars that don't move daily, and vehicles in areas where rodent activity has been reported. If you've noticed nesting material under the bonnet, gnaw marks on wiring, or a musty smell in the cabin, 3M rodent repellent treatment is worth considering as a preventive step. Many owners also opt for 3M rodent repellent treatment before leaving the vehicle unused during travel or the monsoon season.",
       },
       {
-        title: "Book at Our Bangalore Studios",
-        body: "3M rodent repellent treatment is available at our HSR Layout studio. Our team inspects your vehicle, discusses the current paint condition and walks you through what 3M rodent repellent treatment can realistically deliver on your car. Because 3M rodent repellent treatment is a multi-stage service, we recommend planning ahead so we can allocate the right time slot for your vehicle.",
+        title: "Book at Our HSR Layout Studio",
+        body: "3M rodent repellent treatment is available at our HSR Layout studio. Our team inspects your vehicle, discusses your parking pattern and walks you through what 3M rodent repellent treatment can realistically deliver for your car. Because 3M rodent repellent treatment focuses on prevention, we recommend booking a slot before rodent activity becomes a visible problem.",
       },
     ],
     features: [
-      "Three-stage exterior treatment",
-      "Removes road grime, tar and light contaminants",
-      "Reduces swirl marks and surface imperfections",
-      "Enhances gloss and finish",
+      "Targeted application in high-risk areas",
+      "Preventive deterrent for parked vehicles",
+      "Helps reduce risk of wiring damage",
+      "Suitable for basement and long-park scenarios",
       "Trusted 3M materials for consistent results",
     ],
     faqs: [
       {
-        q: "How is 3M rodent repellent treatment different from a normal wash?",
-        a: "A normal wash removes surface dust and dirt, but 3M rodent repellent treatment goes further with decontamination, mild correction and a protective enhancer. 3M rodent repellent treatment is a studio-grade service, not a routine wash.",
+        q: "How does 3M rodent repellent treatment work?",
+        a: "3M rodent repellent treatment applies a specialised deterrent to areas of the vehicle that rodents typically enter and nest — such as the engine bay and wiring zones. The deterrent helps make these areas less attractive to rodents, reducing the likelihood of them settling in your car.",
       },
       {
         q: "How long does 3M rodent repellent treatment last?",
-        a: "The visible results of 3M rodent repellent treatment last for weeks to a few months, depending on driving conditions and wash habits. For longer-lasting protection, many owners follow up 3M rodent repellent treatment with a ceramic or graphene coating.",
+        a: "The protective effect of 3M rodent repellent treatment typically lasts several months, depending on parking conditions and exposure to rain or washes. Many customers reapply 3M rodent repellent treatment periodically, especially before extended parking periods.",
       },
       {
-        q: "Is 3M rodent repellent treatment safe for all car colours?",
-        a: "Yes. 3M rodent repellent treatment is designed to work across a wide range of paint colours and finishes. Our team inspects the vehicle first and adjusts the process where required.",
+        q: "Is 3M rodent repellent treatment safe for the vehicle?",
+        a: "Yes. 3M rodent repellent treatment is designed to be safe for the vehicle's components when professionally applied. Our team is trained to apply the treatment in the right areas without interfering with engine bay operation.",
       },
       {
-        q: "Can 3M rodent repellent treatment fix deep scratches?",
-        a: "3M rodent repellent treatment addresses light swirl marks and surface imperfections but is not a substitute for deeper paint correction or repainting. For deep scratches, our team can recommend the right next step after inspecting your car.",
+        q: "Will 3M rodent repellent treatment fix existing rodent damage?",
+        a: "3M rodent repellent treatment is a preventive service — it helps deter future rodent activity but does not repair existing damage. If your car already has chewed wiring or nesting material, we recommend having those addressed first and then applying 3M rodent repellent treatment as a preventive step.",
       },
       {
         q: "How long does a 3M rodent repellent treatment session take?",
-        a: "A typical 3M rodent repellent treatment session takes several hours, depending on vehicle size and paint condition. Our team confirms a realistic timeline for your 3M rodent repellent treatment before starting.",
+        a: "A typical 3M rodent repellent treatment session takes a couple of hours, depending on the vehicle. Our team confirms a realistic timeline before starting the 3M rodent repellent treatment.",
       },
       {
-        q: "Should I get 3M rodent repellent treatment before a ceramic coating?",
-        a: "Yes, 3M rodent repellent treatment is often used as a preparation step before ceramic or graphene coating. A clean, corrected surface helps any subsequent coating bond and perform better.",
+        q: "Should I get 3M rodent repellent treatment if I use my car daily?",
+        a: "Even daily-driven cars can benefit from 3M rodent repellent treatment if they are parked overnight in areas with known rodent activity. Rodents typically enter parked vehicles during the night, so daily use alone does not guarantee protection.",
       },
     ],
   },
 
-  "car-interior-detailing": {
+  "car-interior-cleaning": {
     metaTitle:
-      "3M Car Interior Detailing in Bangalore | Cabin Deep Clean",
+      "3M Car Interior Cleaning | Cabin Deep Clean",
     metaDescription:
-      "3M car interior detailing at HSR Layout. Deep cabin cleaning that removes dust, stains and odours while refreshing interior surfaces.",
+      "3M car interior cleaning at HSR Layout. Deep cabin cleaning that removes dust, stains and odours while refreshing interior surfaces.",
     canonical:
-      "https://www.3mcarcarestudio.com/services/car-interior-detailing",
+      "https://3mcarcarestudiohsr.com/services/car-interior-cleaning",
     image:
       "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
-    category: "Detailing",
+    category: "Cleaning",
     hero: {
-      eyebrow: "CAR INTERIOR DETAILING",
-      titleLead: "3M Car Interior Detailing",
+      eyebrow: "CAR INTERIOR CLEANING",
+      titleLead: "3M Car Interior Cleaning",
       titleAccent: "for a Fresh, Clean Cabin",
-      tagline: "Bring Back the Fresh-Car Feel",
+      tagline: "Refresh the Cabin You Sit In Every Day",
       subtitle:
-        "3M car interior detailing gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our HSR Layout studio.",
-      breadcrumb: "Car Interior Detailing",
+        "3M car interior cleaning gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our HSR Layout studio.",
+      breadcrumb: "Car Interior Cleaning",
     },
     intro: {
-      title: "Deep 3M Car Interior Detailing",
-      body: "The cabin is the part of your car you spend the most time in — yet it's often the first place to show signs of daily use. Our 3M car interior detailing service is a focused deep-clean of the cabin, covering seats, dashboard, panels, roof lining, floor and hard-to-reach areas. Car interior detailing goes well beyond a routine vacuum — it treats the interior as an environment that deserves the same care as the exterior. 3M car interior detailing uses appropriate cleaning products for each surface type, so fabric, leather, plastic and vinyl are all cleaned without damage. Whether your car sees heavy family use or long daily commutes, 3M car interior detailing helps restore the fresh, well-kept feel you had when the vehicle was new.",
+      title: "Deep 3M Car Interior Cleaning",
+      body: "The cabin is the part of your car you spend the most time in — yet it's often the first place to show signs of daily use. Our 3M car interior cleaning service is a focused deep-clean of the cabin, covering seats, dashboard, panels, roof lining, floor and hard-to-reach areas. Car interior cleaning goes well beyond a routine vacuum — it treats the interior as an environment that deserves the same care as the exterior. 3M car interior cleaning uses appropriate cleaning products for each surface type, so fabric, leather, plastic and vinyl are all cleaned without damage. Whether your car sees heavy family use or long daily commutes, 3M car interior cleaning helps restore the fresh, well-kept feel you had when the vehicle was new.",
     },
     sections: [
       {
-        title: "What 3M Car Interior Detailing Covers",
-        body: "3M car interior detailing starts with removing loose items and thorough vacuuming — under seats, between seat rails and inside every storage pocket. Car interior detailing then moves to surface cleaning: dashboard, centre console, door panels, steering wheel, gear shifter and switchgear. Fabric seats are shampooed where required, leather seats are cleaned with appropriate conditioner, and mats are cleaned separately. 3M car interior detailing also includes attention to the roof lining, pillars and floor carpet, so the cabin gets a complete refresh rather than a surface wipe.",
+        title: "What 3M Car Interior Cleaning Covers",
+        body: "3M car interior cleaning starts with removing loose items and thorough vacuuming — under seats, between seat rails and inside every storage pocket. Car interior cleaning then moves to surface cleaning: dashboard, centre console, door panels, steering wheel, gear shifter and switchgear. Fabric seats are shampooed where required, leather seats are cleaned with appropriate conditioner, and mats are cleaned separately. 3M car interior cleaning also includes attention to the roof lining, pillars and floor carpet, so the cabin gets a complete refresh rather than a surface wipe.",
       },
       {
         title: "Odour Management and Cabin Refresh",
-        body: "Over time, cabins can develop lingering odours from food spills, damp mats, pets or long hours of use. Our 3M car interior detailing process addresses these at source — by cleaning the affected surfaces rather than masking the smell. Car interior detailing includes attention to fabric surfaces, floor carpet and other areas that trap odours. After a 3M car interior detailing session, the cabin feels noticeably fresher and cleaner. For owners with kids or pets, regular car interior detailing is one of the best ways to maintain cabin hygiene.",
+        body: "Over time, cabins can develop lingering odours from food spills, damp mats, pets or long hours of use. Our 3M car interior cleaning process addresses these at source — by cleaning the affected surfaces rather than masking the smell. Car interior cleaning includes attention to fabric surfaces, floor carpet and other areas that trap odours. After a 3M car interior cleaning session, the cabin feels noticeably fresher and cleaner. For owners with kids or pets, regular car interior cleaning is one of the best ways to maintain cabin hygiene.",
       },
       {
-        title: "Why Professional Car Interior Detailing",
-        body: "There's a meaningful difference between a DIY vacuum session and a full 3M car interior detailing at a studio. Professional car interior detailing uses studio-grade equipment, appropriate cleaning agents for each surface and a structured process so nothing is missed. 3M car interior detailing is also faster and more thorough than trying to clean the cabin yourself. If you value your time and want a consistently clean cabin, professional car interior detailing is worth building into your regular car care routine.",
+        title: "Why Professional Car Interior Cleaning",
+        body: "There's a meaningful difference between a DIY vacuum session and a full 3M car interior cleaning at a studio. Professional car interior cleaning uses studio-grade equipment, appropriate cleaning agents for each surface and a structured process so nothing is missed. 3M car interior cleaning is also faster and more thorough than trying to clean the cabin yourself. If you value your time and want a consistently clean cabin, professional car interior cleaning is worth building into your regular car care routine.",
       },
       {
-        title: "Book at Our Bangalore Studios",
-        body: "3M car interior detailing is available at our HSR Layout studio. Our team walks you through the current cabin condition and suggests the right level of car interior detailing for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior detailing is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
+        title: "Book at Our HSR Layout Studio",
+        body: "3M car interior cleaning is available at our HSR Layout studio. Our team walks you through the current cabin condition and suggests the right level of car interior cleaning for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior cleaning is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
       },
     ],
     features: [
@@ -648,38 +648,38 @@ export const serviceContent = {
     ],
     faqs: [
       {
-        q: "How often should I book 3M car interior detailing?",
-        a: "For most drivers, professional car interior detailing every few months is a good baseline. Owners with kids, pets or long daily commutes often benefit from more frequent 3M car interior detailing sessions.",
+        q: "How often should I book 3M car interior cleaning?",
+        a: "For most drivers, professional car interior cleaning every few months is a good baseline. Owners with kids, pets or long daily commutes often benefit from more frequent 3M car interior cleaning sessions.",
       },
       {
-        q: "What does a full 3M car interior detailing session include?",
-        a: "A full 3M car interior detailing session includes deep vacuuming, surface cleaning, seat care, mat cleaning, dashboard and console cleaning, and attention to the roof lining and floor carpet. Car interior detailing is tailored to the condition of your vehicle.",
+        q: "What does a full 3M car interior cleaning session include?",
+        a: "A full 3M car interior cleaning session includes deep vacuuming, surface cleaning, seat care, mat cleaning, dashboard and console cleaning, and attention to the roof lining and floor carpet. Car interior cleaning is tailored to the condition of your vehicle.",
       },
       {
-        q: "Can 3M car interior detailing remove pet fur and odour?",
-        a: "Yes. Car interior detailing for pet owners includes extra attention to fur removal and odour management. Our 3M car interior detailing team can tailor the process for pet-related concerns during your visit.",
+        q: "Can 3M car interior cleaning remove pet fur and odour?",
+        a: "Yes. Car interior cleaning for pet owners includes extra attention to fur removal and odour management. Our 3M car interior cleaning team can tailor the process for pet-related concerns during your visit.",
       },
       {
-        q: "Is 3M car interior detailing safe for leather seats?",
-        a: "Yes. 3M car interior detailing uses appropriate cleaning products and conditioners for leather surfaces, so the seats are cleaned without damaging the finish. Our team confirms the correct approach based on your interior.",
+        q: "Is 3M car interior cleaning safe for leather seats?",
+        a: "Yes. 3M car interior cleaning uses appropriate cleaning products and conditioners for leather surfaces, so the seats are cleaned without damaging the finish. Our team confirms the correct approach based on your interior.",
       },
       {
-        q: "How long does a 3M car interior detailing session take?",
-        a: "A full 3M car interior detailing session typically takes several hours, depending on the size and condition of the cabin. Our team shares a realistic timeline before starting the car interior detailing work.",
+        q: "How long does a 3M car interior cleaning session take?",
+        a: "A full 3M car interior cleaning session typically takes several hours, depending on the size and condition of the cabin. Our team shares a realistic timeline before starting the car interior cleaning work.",
       },
       {
-        q: "Can you remove stains from car seats during interior detailing?",
-        a: "Our 3M car interior detailing service includes stain treatment on fabric and leather seats. Some deep-set or old stains may not fully lift, but our team will share what to expect before starting the car interior detailing process.",
+        q: "Can you remove stains from car seats during interior cleaning?",
+        a: "Our 3M car interior cleaning service includes stain treatment on fabric and leather seats. Some deep-set or old stains may not fully lift, but our team will share what to expect before starting the car interior cleaning process.",
       },
     ],
   },
 
   "car-mats": {
     metaTitle:
-      "3M Nomad Mats for Cars in Bangalore | Custom-Fit Car Mats",
+      "3M Nomad Mats for Cars | Custom-Fit Car Mats",
     metaDescription:
       "3M Nomad Mats at HSR Layout — practical everyday floor protection that traps dirt and debris while complementing a well-kept car interior.",
-    canonical: "https://www.3mcarcarestudio.com/services/car-mats",
+    canonical: "https://3mcarcarestudiohsr.com/services/car-mats",
     image: "/images/mats-car.png",
     category: "Interior",
     hero: {
@@ -709,7 +709,7 @@ export const serviceContent = {
         body: "One of the reasons 3M Nomad Mats are popular is how easy they are to clean. Most everyday dirt can be shaken out, vacuumed or rinsed off, depending on the level of buildup. This is particularly useful for daily-use vehicles where the cabin floor sees regular traffic. Combining 3M Nomad Mats with periodic professional interior cleaning gives you a consistently clean, well-cared-for cabin.",
       },
       {
-        title: "Available at Our Bangalore Studios",
+        title: "Available at Our HSR layout Studio",
         body: "3M Nomad Mats are available at our HSR Layout studio. Our team can help you pick the right specification for your car and answer any questions on care and maintenance. If you're combining 3M Nomad Mats with other services — such as interior cleaning or detailing — we can coordinate the visit so everything is completed in a single appointment.",
       },
     ],
@@ -718,7 +718,7 @@ export const serviceContent = {
       "Vehicle-specific sizing",
       "Easy to shake out and clean",
       "Complements interior cleaning services",
-      "Available at both Bangalore studios",
+      "Available at HSR Layout",
     ],
     faqs: [
       {

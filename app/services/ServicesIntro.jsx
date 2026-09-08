@@ -16,15 +16,10 @@ export default function ServicesIntro() {
 
         <div className="services-intro-body">
           <p>
-            Your car deserves more than routine cleaning. Our range of{" "}
-            <strong>3M Car Care Services</strong> brings together protection,
-            detailing, comfort and styling solutions to help maintain the
-            areas of your vehicle that matter most.
+            Your car deserves more than routine cleaning. Professional 3M Car Care Services in HSR Layout brings together protection, maintenance, detailing and styling solutions under one roof.
           </p>
           <p>
-            Whether you have a new car you want to protect or an everyday
-            vehicle that needs professional attention, choose from solutions
-            designed around your car and your priorities.
+            Whether you have a new car that needs protection or an everyday vehicle that needs professional attention, our services are designed to help maintain its appearance, comfort and condition.
           </p>
         </div>
       </div>

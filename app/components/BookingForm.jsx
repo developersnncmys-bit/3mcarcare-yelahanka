@@ -7,12 +7,12 @@ import "./BookingForm.css";
 
 const serviceOptions = [
   "3M Paint Protection Film",
-  "3M Sun Control Film",
   "3M Graphene Shield Coating",
   "3M Ceramic Coating",
+  "3M Sun Control Film",
   "3M Rodent Repellent Treatment",
-  "3M Car Interior Detailing",
   "3M Car Detailing",
+  "3M car interior cleaning",
   "3M Anti-Corrosion Treatment",
   "3M Car Wraps",
   "3M Car Mats",
@@ -101,9 +101,7 @@ export default function BookingForm() {
           </p>
           <h2 className="section-title">Tell Us What Your Car Needs</h2>
           <p className="booking-lede">
-            Looking for PPF, coating, detailing, sun films, interior care or car
-            styling? Send us your requirements and our team will help you choose
-            a suitable solution.
+            Looking for the right protection, detailing or styling solution? Share your vehicle details with us and our team will help you identify the most suitable service.
           </p>
         </header>
 

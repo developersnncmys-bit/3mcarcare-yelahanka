@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { FiChevronRight } from "react-icons/fi";
+import { FiChevronRight, FiArrowRight } from "react-icons/fi";
+import BookNowButton from "../components/BookNowButton";
 import "./AboutHero.css";
 
 export default function AboutHero() {
@@ -34,17 +35,25 @@ export default function AboutHero() {
           </p>
         </div>
         <h1 className="about-hero-title">
-          About <span className="about-hero-title-accent">3M Car Care Studio</span> Bangalore
+          Best <span className="about-hero-title-accent">3M Car Care Studio</span> in HSR Layout 
         </h1>
 
         <p className="about-hero-tagline">Driven by Care. Defined by Detail.</p>
 
         <p className="about-hero-subtitle">
-          Great car care is about more than appearance. It is about protecting what you drive, preserving its finish and giving every detail the attention it deserves.
-At 3M Car Care Studio Bangalore, we bring professional car protection, detailing and styling solutions closer to car owners through our studio in HSR Layout.
+          Great car care is about more than making a vehicle look good. It is about protecting the finish, maintaining the interior and keeping your car ready for everyday driving.
         </p>
+        <p className="about-hero-subtitle">At Best 3M Car Care Studio in HSR Layout, we provide professional protection, detailing and styling solutions for car owners looking for quality vehicle care in Bangalore.</p>
+        <p className="about-hero-subtitle">Our HSR Layout studio combines professional products, careful preparation and detail-focused workmanship.</p>
 
-      
+        <div className="about-hero-ctas">
+          <BookNowButton className="btn btn-primary">
+            BOOK YOUR SLOT <FiArrowRight />
+          </BookNowButton>
+          <Link href="/services" className="btn btn-ghost">
+            EXPLORE SERVICES <FiArrowRight />
+          </Link>
+        </div>
       </div>
     </section>
   );

@@ -23,11 +23,11 @@ const serviceLinks = [
   { label: "Car Wraps", href: "/services/car-wraps" },
   {
     label: "Rodent Repellent Treatment",
-    href: "/services/road-triplet-treatment",
+    href: "/services/rodent-repellent-treatment",
   },
   {
-    label: "Car Interior Detailing",
-    href: "/services/car-interior-detailing",
+    label: "Car Interior Cleaning",
+    href: "/services/car-interior-cleaning",
   },
   { label: "Car Mats", href: "/services/car-mats" },
 ];

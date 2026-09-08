@@ -5,7 +5,7 @@ import "./Packages.css";
 const packages = [
   {
     name: "Essential Care",
-    blurb: "Ideal for regular vehicle maintenance and refreshing.",
+    blurb: "A practical option for regular vehicle maintenance.",
     features: [
       "Exterior Care",
       "Interior Cleaning",
@@ -16,10 +16,10 @@ const packages = [
   },
   {
     name: "Premium Care",
-    blurb: "Designed for customers looking for enhanced appearance and protection.",
+    blurb: "A complete option for owners looking for enhanced appearance and protection.",
     features: [
-      "Exterior Detailing",
-      "Interior Detailing",
+      "Exterior Cleaning",
+      "Interior Cleaning",
       "Paint Care",
       "Premium Protection Options",
     ],
@@ -27,7 +27,7 @@ const packages = [
   },
   {
     name: "Complete Car Care",
-    blurb: "A comprehensive solution for interior, exterior, protection and styling.",
+    blurb: "A comprehensive solution combining protection, maintenance and styling.",
     features: [
       "Complete Detailing",
       "Paint Protection Options",
@@ -48,7 +48,10 @@ export default function Packages() {
             <span className="eyebrow-line" /> CAR CARE PACKAGES{" "}
             <span className="eyebrow-line" />
           </p>
-          <h2 className="section-title">Choose the Right Package for You</h2>
+          <h2 className="section-title">Choose the Right Car Care Package</h2>
+          <p className="section-subtitle">
+            Not sure which services your vehicle needs? Choose a package based on your car's current condition and your protection requirements.
+          </p>
         </header>
 
         <div className="package-grid">

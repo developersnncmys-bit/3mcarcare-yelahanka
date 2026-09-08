@@ -29,10 +29,9 @@ export default function AboutCta() {
           </span>
         </h2>
         <p className="about-cta-text">
-          Visit us at HSR Layout and discover a more thoughtful approach to
-          professional vehicle care — protection, appearance and long-term
-          upkeep.
+          Your vehicle deserves more than a quick clean. It needs the right protection, maintenance and attention based on how you use it.
         </p>
+        <p className="about-cta-text">Visit our HSR Layout studio for professional 3M car care services in Bangalore, including protection, coatings, detailing, interior care and styling.</p>
 
         <div className="about-cta-actions">
           <Link href="/services" className="btn btn-primary">

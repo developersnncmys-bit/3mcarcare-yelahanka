@@ -10,17 +10,17 @@ const pillars = [
   {
     Icon: FaAward,
     title: "Quality",
-    text: "Consistent workmanship and appropriate product selection — every time, every vehicle.",
+    text: "Professional products and quality-focused workmanship.",
   },
   {
     Icon: FaHandHoldingHeart,
     title: "Care",
-    text: "Professional handling, transparent communication and respect for what you drive.",
+    text: "Careful handling of your vehicle throughout the service.",
   },
   {
     Icon: FaBullseye,
     title: "Precision",
-    text: "Attention to the details that customers notice — from preparation to final finish.",
+    text: "Attention to detail from preparation to final inspection.",
   },
 ];
 
@@ -40,11 +40,9 @@ export default function OurPromise() {
           <h2 className="promise-title">Your Car Matters to Us</h2>
 
           <p className="promise-body">
-            At 3M Car Care Studio Bangalore, our promise is straightforward: treat every vehicle with professional attention and respect.
+            We believe professional car care should be built around quality, care and precision.
           </p>
-          <p className="promise-body">We believe trust is built through consistent workmanship, appropriate product selection, transparent communication and attention to the details customers care about.</p>
-
-          <p className="promise-body">Whether your priority is protection, appearance, comfort or personalisation, our goal is to help you make an informed choice for your vehicle.</p>
+          <p className="promise-body">At Best 3M Car Care Studio in HSR Layout, we focus on suitable service recommendations, careful workmanship and transparent communication.</p>
         </div>
 
         <ul className="promise-pillars">
@@ -54,7 +52,7 @@ export default function OurPromise() {
                 <Icon />
               </span>
               <h3 className="promise-pillar-title">{title}</h3>
-              {/* <p className="promise-pillar-text">{text}</p> */}
+              <p className="promise-pillar-text">{text}</p>
             </li>
           ))}
         </ul>

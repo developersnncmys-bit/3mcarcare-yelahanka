@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FiMapPin, FiPhone, FiArrowRight } from "react-icons/fi";
+import { FiMapPin, FiPhone, FiClock, FiArrowRight } from "react-icons/fi";
 import "./Locations.css";
 
 const locations = [
@@ -24,6 +24,7 @@ const locations = [
   </>
 ),
     phone: "+91 9167049834",
+    hours: "Monday – Sunday | 9:00 AM – 8:00 PM",
     mapsLink:
       "https://maps.app.goo.gl/mqtbsL6M7hdcKMky9",
     mapEmbed:
@@ -37,11 +38,14 @@ export default function Locations() {
       <div className="locations-inner">
         <header className="section-head">
           <p className="section-eyebrow">
-            <span className="eyebrow-line" /> VISIT OUR CAR CARE STUDIOS{" "}
+            <span className="eyebrow-line" /> VISIT OUR CAR CARE STUDIO{" "}
             <span className="eyebrow-line" />
           </p>
 
-          <h2 className="section-title">Visit Our Studio</h2>
+          <h2 className="section-title">Visit Our 3M Car Care Studio in HSR Layout</h2>
+          <p className="section-subtitle">
+            Located in 7th Sector, HSR Layout, our studio provides a convenient destination for professional vehicle protection, detailing and styling services.
+          </p>
         </header>
 
         <div className="location-grid">
@@ -80,16 +84,31 @@ export default function Locations() {
                     <FiPhone className="location-meta-icon" />
                     <span>{l.phone}</span>
                   </li>
+                  <li>
+                    <FiClock className="location-meta-icon" />
+                    <span>
+                      <strong className="location-meta-label">Business Hours:</strong>{" "}
+                      {l.hours}
+                    </span>
+                  </li>
                 </ul>
 
-                <a
-                  href={l.mapsLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="location-btn"
-                >
-                  GET DIRECTIONS <FiArrowRight />
-                </a>
+                <div className="location-ctas">
+                  <a
+                    href={l.mapsLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="location-btn"
+                  >
+                    GET DIRECTIONS <FiArrowRight />
+                  </a>
+                  <a
+                    href={`tel:${l.phone.replace(/\s+/g, "")}`}
+                    className="location-btn location-btn-outline"
+                  >
+                    <FiPhone /> CALL US
+                  </a>
+                </div>
               </div>
             </article>
           ))}
@@ -106,6 +125,10 @@ export default function Locations() {
             />
           </div>
         </div>
+
+        <p className="location-footnote">
+          Whether you need paint protection, coating, detailing, interior care or automotive styling, our team can help you select the right solution.
+        </p>
       </div>
     </section>
   );

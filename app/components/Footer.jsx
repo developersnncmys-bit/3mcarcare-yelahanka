@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
+import { FaInstagram } from "react-icons/fa";
 import "./Footer.css";
 
 const quickLinks = [
@@ -13,10 +14,12 @@ const quickLinks = [
 
 const popularServices = [
   { label: "Paint Protection Film", href: "/services/paint-protection-film" },
+   { label: "Graphene Shield Coating", href: "/services/graphene-coating" },
+   { label: "Ceramic Coating", href: "/services/ceramic-coating" },
   { label: "Sun Control Film", href: "/services/sun-control-film" },
-  { label: "Graphene Coating", href: "/services/graphene-coating" },
-  { label: "Ceramic Coating", href: "/services/ceramic-coating" },
+  { label: "Rodent Repellent Treatment", href: "/services/rodent-repellent-treatment" },
   { label: "Car Detailing", href: "/services/car-detailing" },
+  { label: "Car Interior Cleaning", href: "/services/car-interior-cleaning" },
   { label: "Anti-Corrosion Treatment", href: "/services/anti-corrosion" },
   { label: "Car Wraps", href: "/services/car-wraps" },
   { label: "Car Mats", href: "/services/car-mats" },
@@ -37,9 +40,20 @@ export default function Footer() {
             />
           </Link>
           <p className="footer-blurb">
-            Professional car protection, detailing, interior care and automotive
-            styling solutions available at HSR Layout.
+            Professional car protection, detailing, interior care and automotive styling solutions for your vehicle.
           </p>
+          <ul className="footer-social">
+            <li>
+              <a
+                href="https://www.instagram.com/3mcarcarehsrlayout?igsi=MXBzNjJ1a2xlc29pYQ=="
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaInstagram />
+              </a>
+            </li>
+          </ul>
         </div>
 
         <div className="footer-col">
@@ -70,7 +84,7 @@ export default function Footer() {
             <li>
               <FiMapPin className="footer-icon" />
               <Link href="https://maps.app.goo.gl/mqtbsL6M7hdcKMky9" target="_blank" rel="noopener noreferrer">
-                HSR Layout
+                HSR Layout, Bengaluru
               </Link>
             </li>
           </ul>

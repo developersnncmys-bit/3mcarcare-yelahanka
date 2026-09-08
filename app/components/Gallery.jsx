@@ -12,7 +12,7 @@ const shots = [
   {
     src: "/images/car-detailing-in-kanakapura-road-complete-interior-and-exterior-guide.webp",
     alt: "Complete car detailing — interior & exterior, Kanakapura Road",
-    caption: "Complete Detailing",
+    caption: "3M Paint Protection Film",
   },
   {
     src: "/images/sun-control-film-for-cars-in-bengaluru-complete-protection-guide.png",
@@ -22,17 +22,17 @@ const shots = [
   {
     src: "/images/3m-interior-germkleen-treatment-bangalore.png",
     alt: "3M interior GermKleen treatment, Bangalore",
-    caption: "Interior GermKleen",
+    caption: "3M Car Interior Cleaning",
   },
   {
     src: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
     alt: "Complete interior & exterior detailing, Nagasandra",
-    caption: "Exterior Detailing",
+    caption: "3M Car Detailing",
   },
   {
     src: "/images/sun-control-film-for-cars-in-kanakapura-road-complete-protection-guide.webp",
     alt: "Sun control film for cars, Kanakapura Road",
-    caption: "Sun Films & Protection",
+    caption: "3M Ceramic & Graphene Coating",
   },
 ];
 
@@ -47,8 +47,7 @@ export default function Gallery() {
           </p>
           <h2 className="section-title">Real Cars. Real Transformations.</h2>
           <p className="gallery-lede">
-            Explore completed vehicle transformations featuring detailing, coating, protection and styling work carried out at our studios.
-From 3M ceramic coating and 3M Graphene Shield Coating to 3M car wraps, see how professional treatment can transform the look and finish of your vehicle.
+            See the difference professional car care can make. Our work covers vehicle protection, detailing, interior care, comfort and automotive styling.
           </p>
         </header>
 

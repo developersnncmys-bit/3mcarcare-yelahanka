@@ -104,9 +104,61 @@
   line-height: 1.65;
 }
 
+.philosophy-services {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px dashed #eaeaea;
+}
+
+.philosophy-services-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--brand-red);
+  margin-bottom: 8px;
+}
+
+.philosophy-services-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.philosophy-services-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.philosophy-services-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  background: var(--brand-red);
+  border-radius: 50%;
+}
+
+.philosophy-footnote {
+  text-align: center;
+  max-width: 780px;
+  margin: 34px auto 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
 .philosophy-tagline {
   text-align: center;
-  margin-top: 44px;
+  margin-top: 26px;
   padding-top: 30px;
   border-top: 1px solid #eaeaea;
   color: var(--ink);

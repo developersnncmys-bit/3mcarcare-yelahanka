@@ -16,16 +16,16 @@ const reviews = [
   },
   {
     quote:
-      "A smooth experience from consultation to delivery. The team explained the available protection options clearly.",
+      "Very professional team and good attention to the small details. The overall finish of the car was excellent.",
     name: "Priya S.",
-    meta: "Paint Protection Film · HSR Layout",
+    meta: "Car Detailing · HSR Layout",
     stars: 5,
   },
   {
     quote:
-      "Very satisfied with the detailing quality and overall service. The vehicle looks refreshed and well maintained.",
+      "Good experience from booking to delivery. The team explained the service clearly and completed the work professionally.",
     name: "Arjun M.",
-    meta: "Complete Detailing · HSR Layout",
+    meta: "Paint Protection · HSR Layout",
     stars: 5,
   },
 ];
@@ -60,11 +60,7 @@ export default function Testimonials() {
           <h2 className="testimonial-title">
             Trusted Car Care <span className="accent">Experiences</span>
           </h2>
-          <p className="testimonial-lede">
-            Real feedback from customers who chose 3M Car Care Studio for
-            protection, detailing and styling at our HSR Layout studio.
-          </p>
-
+          
           <div className="testimonial-controls">
             <button
               className="testimonial-nav"

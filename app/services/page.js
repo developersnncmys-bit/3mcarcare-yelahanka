@@ -7,34 +7,34 @@ import FindRightCare from "./FindRightCare";
 import ServicesCta from "./ServicesCta";
 
 export const metadata = {
-  title: "3M Car Care Services in Bangalore | HSR Layout",
+  title: "Professional 3M Car Care Services in HSR Layout",
   description:
-    "Explore 3M car care services for PPF, ceramic and graphene coating, detailing, sun films, anti-rust care, wraps and mats in Bangalore.",
+    "Explore professional 3M car care services in HSR Layout including PPF, graphene coating, ceramic coating, detailing, sun control film, wraps and more.",
   alternates: {
-    canonical: "https://www.3mcarcarestudio.com/services",
+    canonical: "https://3mcarcarestudiohsr.com/services",
   },
 };
 
 const servicesFaqs = [
   {
     q: "Which car protection is best for a new car?",
-    a: "It depends on what you want to protect. 3M paint protection film focuses on physical paint protection, while coatings are suitable for customers looking for gloss and surface care.",
+    a: "The right option depends on your protection goals. 3M Paint Protection Film focuses on physical paint protection, while coatings focus more on surface care, gloss and easier maintenance.",
   },
   {
     q: "What is the difference between PPF and ceramic coating?",
-    a: "Paint protection film provides a physical protective layer over painted surfaces, while 3M ceramic coating for cars focuses on enhancing gloss and adding surface protection.",
+    a: "PPF provides a physical protective layer over painted surfaces and helps reduce the impact of road debris and minor scratches. Ceramic coating provides a protective surface layer with gloss and hydrophobic properties.",
   },
   {
     q: "How do I choose between graphene and ceramic coating?",
-    a: "Both are premium exterior treatments. Graphene coating for cars and ceramic coating have different characteristics, so the right option depends on your vehicle, usage and desired finish.",
+    a: "Both can enhance the appearance and protection of your vehicle's exterior. Our team can recommend an option based on your vehicle, usage, desired finish and maintenance preferences.",
   },
   {
     q: "Do you provide complete interior car cleaning?",
-    a: "Yes. Our auto interior cleaning and 3M car care interior cleaning solutions focus on refreshing frequently used cabin surfaces and improving overall interior cleanliness.",
+    a: "Yes. 3M Car Interior Cleaning focuses on cleaning and refreshing interior surfaces, helping restore a cleaner and more comfortable cabin.",
   },
   {
     q: "Which services help protect my car inside and outside?",
-    a: "Our 3M Car Care Services include exterior protection, coatings, detailing, window solutions, underbody treatments, styling and interior protection options.",
+    a: "Professional 3M Car Care Services in HSR Layout include solutions for exterior protection, interior care, comfort and styling. Depending on your requirements, options can include PPF, coatings, detailing, interior cleaning, sun control film and car mats.",
   },
 ];
 

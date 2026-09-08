@@ -5,6 +5,8 @@ import {
   FaSearchPlus,
   FaCouch,
   FaClock,
+  FaUser,
+  FaAward,
 } from "react-icons/fa";
 import "./WhyChoose.css";
 
@@ -12,27 +14,32 @@ const reasons = [
   {
     Icon: FaTools,
     title: "Professional Application",
-    text: "Our team follows a systematic approach to preparation and application to achieve a clean and professional finish.",
+    text: "Our services are carried out using professional methods with careful preparation and application.",
   },
   {
     Icon: FaCarSide,
     title: "Complete Car Care",
-    text: "From 3M paint protection film and coatings to detailing, mats, wraps and sun films — multiple vehicle care solutions in one place.",
+    text: "From paint protection and coatings to detailing, interior care and styling, you can find multiple solutions under one roof.",
   },
   {
     Icon: FaSearchPlus,
     title: "Attention to Detail",
-    text: "Every vehicle receives focused attention based on its surfaces, condition and the service selected.",
+    text: "We focus on proper preparation, careful workmanship and a thorough final inspection.",
   },
   {
     Icon: FaCouch,
     title: "Interior & Exterior Solutions",
-    text: "Refresh the cabin with auto interior cleaning while protecting and enhancing exterior surfaces with professional treatments.",
+    text: "Maintain both the appearance and comfort of your vehicle with dedicated interior and exterior services.",
   },
   {
-    Icon: FaClock,
-    title: "On-Time Delivery",
-    text: "We value your time. Our efficient service process ensures your vehicle is ready within the committed delivery timeline.",
+    Icon: FaUser,
+    title: "Customer-Focused Service",
+    text: "We understand your requirements before recommending a suitable service for your vehicle.",
+  },
+  {
+    Icon: FaAward,
+    title: "Quality Car Care",
+    text: "Our approach is centred around consistent workmanship, professional processes and quality-focused vehicle care.",
   },
 ];
 
@@ -60,8 +67,7 @@ export default function WhyChoose() {
             <span className="why-title-red">3M Car Care Studio</span>?
           </h2>
           <p className="why-lede">
-            Premium Car Care Solutions professional protection, detailing,
-            interior care and vehicle styling for every requirement.
+            Choosing the right car care studio matters when you are investing in vehicle protection and appearance. We combine professional processes, trained technicians and attention to detail to deliver dependable car care solutions.
           </p>
         </header>
 

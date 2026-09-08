@@ -20,10 +20,10 @@ export default function MissionVision() {
             </span>
             <h3 className="mv-card-title">Our Mission</h3>
             <p>
-              Our mission is to make professional car care a more dependable and satisfying experience. At 3M Car Care Studio Bangalore, we aim to combine quality products, careful preparation and professional application to help customers protect and maintain the vehicles they value.
+              Our mission is to make professional car care reliable, convenient and customer-focused.
             </p>
             <p>
-              From auto interior cleaning and 3M car care interior cleaning to exterior protection and detailing, every service is approached with the same focus on care, precision and workmanship.
+              We combine quality products, proper preparation and professional application to help protect and maintain every vehicle.
             </p>
           </article>
 
@@ -33,10 +33,10 @@ export default function MissionVision() {
             </span>
             <h3 className="mv-card-title">Our Vision</h3>
             <p>
-              Our vision is to build lasting relationships with car owners by becoming a trusted destination for professional vehicle care in Bangalore.
+              We aim to become a trusted destination for professional vehicle care in Bangalore.
             </p>
             <p>
-              We want every customer to feel confident about where their car is being cared for, how it is being handled and what they can expect from the selected treatment.
+              Our focus is on consistent workmanship, clear communication and customer satisfaction.
             </p>
           </article>
         </div>

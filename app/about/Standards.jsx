@@ -11,27 +11,27 @@ const standards = [
   {
     Icon: FaClipboardCheck,
     title: "Careful Preparation",
-    text: "Every treatment begins with appropriate preparation. The vehicle and relevant surfaces are assessed before work begins so the selected treatment can be carried out correctly.",
+    text: "We inspect the vehicle and prepare the required surfaces before beginning the service.",
   },
   {
     Icon: FaTools,
     title: "Professional Application",
-    text: "Whether it is a coating, sun films, an automotive wrap or anti rust coating for cars, careful application plays an important role in achieving a clean and professional finish.",
+    text: "Our team follows proper application methods to achieve a clean and consistent finish.",
   },
   {
     Icon: FaSearchPlus,
     title: "Detail-Focused Work",
-    text: "Small details can have a big impact on the finished result. Our approach focuses on the areas that require attention rather than simply rushing through the service.",
+    text: "We pay attention to small details that can make a noticeable difference to the final result.",
   },
   {
     Icon: FaComments,
     title: "Clear Communication",
-    text: "We believe customers should understand the care being recommended for their vehicle. Our team helps explain suitable options before proceeding with the selected service.",
+    text: "We explain the recommended service, process and care requirements before starting the work.",
   },
   {
     Icon: FaCheckDouble,
     title: "Final Quality Check",
-    text: "Before handover, the completed work is reviewed so the vehicle leaves our studio with the level of finish and care expected from a professional car-care experience.",
+    text: "Every vehicle is checked after completion before it is handed back to the customer.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function Standards() {
           </p>
           <h2 className="standards-title">The Standard Behind Every Detail</h2>
           <p className="standards-lede">
-            Professional results begin long before the final finish. At 3M Car Care Studio Bangalore, we follow a detail-focused approach to vehicle care, from understanding the car and preparing its surfaces to professional application and the final inspection.
+            At Best 3M Car Care Studio in HSR Layout, quality starts before the actual treatment.
           </p>
         </header>
 

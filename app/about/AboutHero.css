@@ -119,6 +119,13 @@
   max-width: 720px;
 }
 
+.about-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
 @media (max-width: 900px) {
   .about-hero {
     padding: 60px 22px 70px;

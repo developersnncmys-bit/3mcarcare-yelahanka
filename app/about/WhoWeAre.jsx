@@ -1,7 +1,20 @@
 import Link from "next/link";
 import Image from "next/image";
-import { FiArrowRight } from "react-icons/fi";
+import { FiArrowRight, FiCheck } from "react-icons/fi";
 import "./WhoWeAre.css";
+
+const whoServices = [
+  { label: "3M Paint Protection Film", slug: "paint-protection-film" },
+  { label: "3M Graphene Coating", slug: "graphene-coating" },
+  { label: "3M Ceramic Coating", slug: "ceramic-coating" },
+  { label: "3M Sun Control Film", slug: "sun-control-film" },
+  { label: "3M Rodent Repellent Treatment", slug: "rodent-repellent-treatment" },
+  { label: "3M Car Detailing", slug: "car-detailing" },
+  { label: "3M Car Interior Cleaning", slug: "car-interior-cleaning" },
+  { label: "3M Anti-Corrosion Treatment", slug: "anti-corrosion" },
+  { label: "3M Car Wraps", slug: "car-wraps" },
+  { label: "3M Car Mats", slug: "car-mats" },
+];
 
 export default function WhoWeAre() {
   return (
@@ -34,19 +47,28 @@ export default function WhoWeAre() {
 
           <div className="who-body">
             <p>
-              Every car has its own story, from the excitement of bringing home a new vehicle to the countless everyday journeys that follow. Our role is to help you keep it protected, comfortable and looking its best along the way.
+             Every car has different requirements based on its condition, usage and owner's expectations.
             </p>
             <p>
-              At 3M Car Care Studio Bangalore, our approach combines professional application, careful workmanship and attention to the details that make a visible difference.
+              At Best 3M Car Care Studio in HSR Layout, we understand these requirements before recommending a suitable service.
             </p>
-            <p>
-              Our expertise covers complete vehicle care, including 3M paint protection film, paint protection film, 3M Graphene Shield Coating, graphene coating for cars, 3M ceramic coating, 3M ceramic coating for cars and professional 3M car detailing.
+          </div>
+
+          <div className="who-services">
+            <p className="who-services-eyebrow">
+              <span className="eyebrow-line" /> OUR CAR CARE SERVICES
             </p>
-            <p>
-              We also provide solutions for interiors, windows, underbody protection and vehicle styling, allowing car owners to find the right care based on their vehicle, usage and expectations.
-            </p>
-            <p>
-              When you visit our HSR Layout studio, our focus remains simple: Understand what your car needs and provide professional care with a quality-focused approach.
+            <ul className="who-services-list">
+              {whoServices.map(({ label, slug }) => (
+                <li key={slug}>
+                  <Link href={`/services/${slug}`}>
+                    <FiCheck aria-hidden /> {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="who-services-note">
+              From paint protection and coatings to interior care and styling, we offer complete 3M car care services in Bangalore.
             </p>
           </div>
 

@@ -2,10 +2,12 @@ import Image from "next/image";
 import "./People.css";
 
 const traits = [
-  "Detail-oriented across every service",
-  "Careful vehicle handling & preparation",
-  "Clear, honest communication with customers",
-  "Focused attention throughout the service",
+  "Detail-focused workmanship",
+  "Careful vehicle handling",
+  "Proper surface preparation",
+  "Professional application",
+  "Clear customer communication",
+  "Final quality inspection"
 ];
 
 export default function People() {
@@ -23,19 +25,16 @@ export default function People() {
 
           <div className="people-body">
             <p>
-              Behind every well-maintained vehicle is a team that understands the importance of preparation, application and finishing.
+              Good results depend on proper preparation, skilled application and careful finishing.
             </p>
             <p>
-              The professionals at 3M Car Care Studio Bangalore work with a detail-oriented approach across different areas of vehicle care. Whether handling paint surfaces, interiors, coatings, sun films, car wraps or protective treatments, the focus is on carrying out each job with care.
-            </p>
-            <p>
-              Our team also understands that customers are trusting us with something they value. That is why professional vehicle handling, clear communication and attention throughout the service experience remain an important part of how we work.
-            </p>
-            <p>
-              It is not simply about completing a treatment. It is about making sure every car receives the attention it deserves.
+              Our team handles paint protection, coatings, detailing, interiors, sun control films, vehicle styling and protective treatments with attention to detail.
             </p>
           </div>
 
+          <p className="people-traits-heading">
+            <span className="eyebrow-line" /> OUR TEAM APPROACH
+          </p>
           <ul className="people-traits">
             {traits.map((t) => (
               <li key={t}>
@@ -46,6 +45,10 @@ export default function People() {
               </li>
             ))}
           </ul>
+
+          <p className="people-note">
+            At Best 3M Car Care Studio in HSR Layout, we focus on completing every service with care rather than rushing through the process.
+          </p>
         </div>
 
         <div className="people-media">

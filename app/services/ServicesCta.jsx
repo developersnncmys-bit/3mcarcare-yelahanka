@@ -27,13 +27,10 @@ export default function ServicesCta() {
           <span className="services-cta-title-accent">Styling Starts Here</span>
         </h2>
         <p className="services-cta-text">
-          Whether you want to protect a new car, restore the finish of your
-          current vehicle, improve cabin comfort or give your car a completely
-          different look, find the right solution with 3M Car Care Services.
-          From coatings and PPF to detailing, wraps, sun films and mats — our
-          team can help you choose professional care based on your
-          vehicle&rsquo;s needs.
+          Whether you want to protect a new car, refresh your current vehicle, improve cabin comfort or give your car a different look, Professional 3M Car Care Services in HSR Layout gives you access to solutions for different vehicle-care requirements.
         </p>
+        <p className="services-cta-text">From PPF and coatings to detailing, wraps, sun films and mats, our team can help you identify suitable professional car care for your vehicle.</p>
+      <p className="services-cta-text">Visit our HSR Layout studio and discuss your requirements with our team</p>
 
         <div className="services-cta-actions">
           <BookNowButton className="btn btn-primary">

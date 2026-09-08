@@ -44,18 +44,13 @@ export default function FindRightCare() {
 
           <div className="find-care-body">
             <p>
-              A new car, an everyday commuter and an older vehicle may require
-              very different types of care. Our team can help you understand
-              which 3M Car Care Services suit your vehicle based on its
-              condition, usage and your priorities.
+              A new car, an everyday commuter and an older vehicle can have very different care requirements.
             </p>
             <p>
-              You may be looking for paint protection film for a new car,
-              graphene coating for a premium finish, ceramic coating for
-              exterior care, or auto interior cleaning to refresh the cabin.
-              Tell us what concerns you most about your car, and our team can
-              guide you towards a suitable solution.
+              At Professional 3M Car Care Services in HSR Layout, we consider your vehicle's condition, usage and priorities before suggesting suitable options.
             </p>
+            <p>You may need paint protection film for a new car, graphene coating for a premium finish, ceramic coating for exterior care or auto interior cleaning to refresh your cabin.</p>
+            <p>Tell us what concerns you most, and our team can guide you towards an appropriate solution.</p>
           </div>
         </div>
 

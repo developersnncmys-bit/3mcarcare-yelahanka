@@ -14,15 +14,6 @@ const services = [
     features: ["Scratch resistant", "Stone-chip barrier", "Preserves paint finish"],
   },
   {
-    slug: "sun-control-film",
-    category: "Comfort",
-    title: "3M Sun Control Film",
-    tagline: "Make Every Drive More Comfortable",
-    image: "/images/sun-control-film.webp",
-    body: "Improve cabin comfort with professionally installed 3M sun control film for car applications. Our solutions are designed to help manage heat entering through vehicle windows while maintaining a clean appearance. Explore premium sun films suited to your vehicle and everyday driving requirements.",
-    features: ["Heat rejection", "UV protection", "Cleaner appearance"],
-  },
-  {
     slug: "graphene-coating",
     category: "Coating",
     title: "3M Graphene Shield Coating",
@@ -41,13 +32,22 @@ const services = [
     features: ["Premium gloss", "Surface protection", "Hydrophobic finish"],
   },
   {
-    slug: "road-triplet-treatment",
+    slug: "sun-control-film",
+    category: "Comfort",
+    title: "3M Sun Control Film",
+    tagline: "Make Every Drive More Comfortable",
+    image: "/images/sun-control-film.webp",
+    body: "Improve cabin comfort with professionally installed 3M sun control film for car applications. Our solutions are designed to help manage heat entering through vehicle windows while maintaining a clean appearance. Explore premium sun films suited to your vehicle and everyday driving requirements.",
+    features: ["Heat rejection", "UV protection", "Cleaner appearance"],
+  },
+  {
+    slug: "rodent-repellent-treatment",
     category: "Treatment",
     title: "3M Rodent Repellent Treatment",
-    tagline: "Defend the Finish. Own the Road.",
+    tagline: "Keep Rodents Away from Your Car",
     image: "/images/ceramic-car-3m.png",
-    body: "3M Rodent Repellent Treatment helps protect your car’s exterior from road grime, tar, stains, and environmental contaminants while enhancing its overall finish. It keeps the paint cleaner, smoother, and looking fresh for longer.",
-    features: ["Deep Surface Protection", "Enhanced Gloss", "Long-Lasting Protection"],
+    body: "Protect your vehicle from potential rodent-related damage with professional 3M Rodent Repellent Treatment. It is a useful preventive solution, particularly for vehicles regularly parked for extended periods, helping deter rodents from nesting or chewing on wiring and cabin components.",
+    features: ["Preventive protection", "Safe application", "Ideal for parked vehicles"],
   },
   {
     slug: "car-detailing",
@@ -57,6 +57,15 @@ const services = [
     image: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
     body: "Daily use can leave behind dust, stains, grime and signs of wear both inside and outside your vehicle. Professional 3M car detailing gives focused attention to your car's interior and exterior surfaces. Our auto interior cleaning and 3M car care interior cleaning solutions help refresh frequently used cabin areas and restore a cleaner, better-maintained feel.",
     features: ["Interior refresh", "Exterior clean-up", "Showroom finish"],
+  },
+  {
+    slug: "car-interior-cleaning",
+    category: "Cleaning",
+    title: "3M Car Interior Cleaning",
+    tagline: "Refresh the Cabin You Sit In Every Day",
+    image: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
+    body: "Refresh your cabin with professional 3M Car Interior Cleaning. We focus on cleaning interior surfaces, removing accumulated dirt and improving the overall cleanliness and appearance of your car's interior — seats, dashboard, panels, roof lining and floor carpet.",
+    features: ["Deep cabin clean", "Surface-specific care", "Odour management"],
   },
   {
     slug: "anti-corrosion",
@@ -85,21 +94,20 @@ const services = [
     body: "Dust, mud and everyday dirt often enter your car through footwear. 3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring. Designed for practical everyday protection, they help keep the cabin cleaner while complementing a well-maintained interior.",
     features: ["Traps dirt", "Easy to clean", "Custom-fit range"],
   },
-  {
-    slug: "car-interior-detailing",
-    category: "Detailing",
-    title: "3M Car Interior Detailing",
-    tagline: "Bring Back the Fresh-Car Feel",
-    image: "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
-    body: "3M Car Interior Detailing gives your car’s cabin a deep, professional clean—removing dust, stains, and unwanted odours while refreshing and protecting interior surfaces. Our interior detailing services help restore a cleaner, better-maintained feel to your vehicle’s interior.",
-    features: ["Interior refresh", "Exterior clean-up", "Showroom finish"],
-  },
 ];
 
 export default function ServicesList() {
   return (
     <section className="services-list">
       <div className="services-list-inner">
+        <header className="services-list-head">
+          <p className="section-eyebrow">
+            <span className="eyebrow-line" /> OUR 10 CAR CARE SERVICES{" "}
+            <span className="eyebrow-line" />
+          </p>
+          <h2 className="section-title">Complete 3M Car Care in HSR Layout</h2>
+        </header>
+
         {services.map(({ slug, category, title, tagline, image, body, features }, i) => (
           <article
             key={slug}

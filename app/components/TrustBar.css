@@ -18,7 +18,7 @@
 .trust-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   align-items: stretch;
 }
 

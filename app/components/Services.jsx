@@ -8,6 +8,8 @@ import {
   FaOilCan,
   FaPalette,
   FaThLarge,
+  FaBug,
+  FaBroom,
 } from "react-icons/fa";
 import { FiArrowRight } from "react-icons/fi";
 import "./Services.css";
@@ -17,50 +19,63 @@ const services = [
     Icon: FaShieldAlt,
     title: "3M Paint Protection Film",
     slug: "paint-protection-film",
-    text: "Preserve your vehicle's painted surfaces with 3M Paint Protection Film, an added layer against everyday scratches, stone chips and road debris.",
-  },
-  {
-    Icon: FaSun,
-    title: "3M Sun Control Film",
-    slug: "sun-control-film",
-    text: "Improve driving comfort with 3M Sun Control Film. Enhance cabin comfort while maintaining a clean, premium appearance.",
+    text: "Protect your vehicle's paint from everyday road conditions with professional 3M Paint Protection Film. It helps protect vulnerable painted surfaces from minor scratches, stone chips and other common road-related damage.",
   },
   {
     Icon: FaAtom,
     title: "3M Graphene Shield Coating",
     slug: "graphene-coating",
-    text: "Give your vehicle a refined finish. Our graphene coating enhances gloss and makes maintaining your exterior easier.",
+    text: "Enhance your vehicle's finish with 3M Graphene Shield Coating. It provides a glossy appearance and helps make the exterior easier to maintain while adding an additional layer of protection.",
   },
   {
     Icon: FaGem,
     title: "3M Ceramic Coating",
     slug: "ceramic-coating",
-    text: "Professionally applied ceramic coating provides a premium finish and helps maintain painted surfaces with easier routine care.",
+    text: "Give your vehicle a long-lasting glossy finish with professional 3M Ceramic Coating. The coating helps protect the paint from environmental contaminants and makes regular cleaning easier.",
+  },
+  {
+    Icon: FaSun,
+    title: "3M Sun Control Film",
+    slug: "sun-control-film",
+    text: "Improve cabin comfort with 3M Sun Control Film. It helps reduce heat and glare while providing a more comfortable driving experience and supporting protection from harmful UV exposure.",
+  },
+  {
+    Icon: FaBug,
+    title: "3M Rodent Repellent Treatment",
+    slug: "rodent-repellent-treatment",
+    text: "Protect your vehicle from potential rodent-related damage with professional 3M Rodent Repellent Treatment. It is a useful preventive solution, particularly for vehicles regularly parked for extended periods.",
   },
   {
     Icon: FaSprayCan,
     title: "3M Car Detailing",
     slug: "car-detailing",
-    text: "Restore the fresh, well-maintained appearance of your vehicle exterior surfaces, interiors and the often-overlooked details.",
+    text: "Restore your vehicle's appearance with professional car detailing. Our detailing process focuses on cleaning, maintaining and enhancing both the exterior and overall appearance of your vehicle.",
+  },
+  {
+    Icon: FaBroom,
+    title: "3M Car Interior Cleaning",
+    slug: "car-interior-cleaning",
+    text: "Refresh your cabin with professional interior cleaning. We focus on cleaning interior surfaces, removing accumulated dirt and improving the overall cleanliness and appearance of your car's interior.",
   },
   {
     Icon: FaOilCan,
     title: "3M Anti-Corrosion Treatment",
     slug: "anti-corrosion",
-    text: "Professional anti-rust coating for cars provides additional protection to areas exposed to moisture, dirt and challenging road conditions.",
+    text: "Help protect important vehicle components from corrosion with professional anti-corrosion treatment. It is especially useful for vehicles exposed to moisture, road conditions and demanding driving environments.",
   },
   {
     Icon: FaPalette,
     title: "3M Car Wraps",
     slug: "car-wraps",
-    text: "Transform or personalise your vehicle with professionally installed 3M car wraps matte, glossy and specialty finishes.",
+    text: "Transform your vehicle's appearance with professionally installed 3M Car Wraps. Choose a new look while adding an additional protective layer to selected exterior surfaces.",
   },
   {
     Icon: FaThLarge,
     title: "3M Car Mats",
     slug: "car-mats",
-    text: "Keep your flooring cleaner and better protected with 3M Nomad Mats practical everyday use, traps dirt and debris.",
+    text: "Upgrade your vehicle's interior protection with quality 3M Car Mats. Designed for everyday use, they help protect the vehicle floor from dirt, dust, spills and regular wear.",
   },
+  
 ];
 
 export default function Services() {
@@ -73,8 +88,11 @@ export default function Services() {
             <span className="eyebrow-line" />
           </p>
           <h2 className="section-title">
-            Everything Your Car Needs, Under One Roof
+            Complete Car Care Solutions Under One Roof
           </h2>
+          <p className="section-subtitle">
+            At Premium 3M Car Care Studio in HSR Layout, we offer professional solutions for vehicle protection, appearance, comfort and maintenance.
+          </p>
         </header>
 
         <ul className="service-grid">

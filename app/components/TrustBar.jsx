@@ -11,9 +11,7 @@ import "./TrustBar.css";
 const items = [
   { Icon: FaAward, label: "Premium 3M Solutions" },
   { Icon: FaUserGraduate, label: "Trained Professionals" },
-  { Icon: FaSearchPlus, label: "Attention to Detail" },
-  { Icon: FaGem, label: "Quality Car Care" },
-  { Icon: FaClock, label: "On-Time Delivery" },
+  { Icon: FaGem, label: "Quality Workmanship" },
   { Icon: FaCarSide, label: "Complete Car Care" },
 ];
 

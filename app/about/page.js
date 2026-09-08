@@ -10,34 +10,34 @@ import OurPromise from "./OurPromise";
 import AboutCta from "./AboutCta";
 
 export const metadata = {
-  title: "About 3M Car Care Studio Bangalore | HSR Layout",
+  title: "Best 3M Car Care Studio in HSR Layout",
   description:
-    "Know more about our professional car care approach, quality standards and premium detailing expertise at HSR Layout, Bangalore.",
+    "Discover the Best 3M Car Care Studio in HSR Layout for PPF, coatings, detailing, interior care, sun films, wraps and more.",
   alternates: {
-    canonical: "https://www.3mcarcarestudio.com/about",
+    canonical: "https://3mcarcarestudiohsr.com/about",
   },
 };
 
 const aboutFaqs = [
   {
-    q: "How do I know which car care treatment is right for my car?",
-    a: "Our team assesses your vehicle, usage and requirements before recommending a suitable protection, detailing or styling solution.",
+    q: "How do I know which car care service is right for my car?",
+    a: "Our team considers your vehicle's condition, usage, requirements and budget before suggesting a suitable service.",
   },
   {
-    q: "Should I get PPF or ceramic coating for a new car?",
-    a: "It depends on your priority. 3M paint protection film focuses on physical paint protection, while 3M ceramic coating enhances gloss and surface protection.",
+    q: "Should I choose 3M Paint Protection Film or 3M Ceramic Coating for a new car?",
+    a: "3M Paint Protection Film provides physical protection against common surface damage, while 3M Ceramic Coating helps enhance gloss and surface protection. The right option depends on your requirements.",
   },
   {
-    q: "How long will my car care service take?",
-    a: "Service time depends on the treatment and vehicle condition. Our team will provide an estimated completion time before the work begins.",
+    q: "What does 3M Car Detailing include?",
+    a: "3M Car Detailing focuses on cleaning and improving the appearance of your vehicle. The exact treatment depends on the vehicle's condition and selected detailing service.",
   },
   {
-    q: "Can I visit the studio before deciding on a service?",
-    a: "Yes. You can visit our HSR Layout studio, discuss your requirements and understand the available options before booking.",
+    q: "Do you provide interior car care services?",
+    a: "Yes. Our 3M Car Interior Cleaning service focuses on cleaning and maintaining the vehicle's interior for a cleaner and more comfortable cabin.",
   },
   {
-    q: "Can you recommend a treatment based on my budget?",
-    a: "Yes. Tell us your car, concerns and budget, and our team can help you choose a suitable car-care solution.",
+    q: "Can I visit the HSR Layout studio before booking?",
+    a: "Yes. You can visit our studio, discuss your vehicle's requirements and understand the available options before booking your service.",
   },
 ];
 

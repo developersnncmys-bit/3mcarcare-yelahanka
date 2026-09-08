@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { Poppins, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
@@ -20,11 +21,14 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "3M Car Care Studio HSR Layout | Premium Car Care",
+  title: "Premium 3M Car Care Studio in HSR Layout",
   description:
-    "Visit 3M Car Care Studio in HSR Layout for PPF, ceramic and graphene coating, detailing, sun films, car wraps and interior care.",
+    "Premium 3M Car Care Studio in HSR Layout offering PPF, coatings, detailing, sun films, wraps, interior care and more. Book your slot today.",
   alternates: {
-    canonical: "https://www.3mcarcarestudio.com/",
+    canonical: "https://3mcarcarestudiohsr.com/",
+  },
+  verification: {
+    google: "q_LvkAW86kdbrAz06HcGYe2GuNAmP6T7r1N7FJfBwLw",
   },
 };
 
@@ -35,6 +39,19 @@ export default function RootLayout({ children }) {
       className={`${poppins.variable} ${plusJakartaSans.variable}`}
     >
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-MSQSN3CH7T"
+          strategy="afterInteractive"
+        />
+        <Script id="gtag-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-MSQSN3CH7T');
+            gtag('config', 'AW-18437430095');
+          `}
+        </Script>
         <BookingModalProvider>
           <Header />
           <main>{children}</main>

@@ -5,17 +5,30 @@ const pillars = [
   {
     Icon: FaShieldAlt,
     title: "Protect",
-    text: "Help safeguard important vehicle surfaces from everyday exposure with solutions such as paint protection film, 3M paint protection film, sun control film for car and 3M sun control film for car.",
+    text: "Protect your vehicle from everyday exposure and surface damage.",
+    services: ["3M Paint Protection Film", "3M Sun Control Film"],
   },
   {
     Icon: FaLeaf,
     title: "Preserve",
-    text: "Maintain the condition and appearance of your vehicle through professional 3M car detailing, auto interior cleaning, 3M car care interior cleaning and 3M anti corrosion treatment. Our anti rust coating for cars solutions are designed for areas that need additional protection from challenging road and environmental conditions.",
+    text: "Maintain the condition, cleanliness and comfort of your vehicle.",
+    services: [
+      "3M Car Detailing",
+      "3M Car Interior Cleaning",
+      "3M Rodent Repellent Treatment",
+      "3M Anti-Corrosion Treatment",
+    ],
   },
   {
     Icon: FaMagic,
     title: "Enhance",
-    text: "Bring out more of your vehicle's finish and personality with 3M Graphene Shield Coating, graphene coating for cars, 3M ceramic coating and 3M ceramic coating for cars. For owners looking for a visual transformation, 3M car wraps and a professionally applied automotive wrap offer additional styling possibilities.",
+    text: "Improve your vehicle's finish and personalise its appearance.",
+    services: [
+      "3M Graphene Coating",
+      "3M Ceramic Coating",
+      "3M Car Wraps",
+      "3M Car Mats",
+    ],
   },
 ];
 
@@ -30,12 +43,12 @@ export default function Philosophy() {
           </p>
           <h2 className="section-title">Every Detail Has a Purpose</h2>
           <p className="philosophy-lede">
-            At 3M Car Care Studio Bangalore, we believe the right car care starts by understanding what needs to be protected, preserved or enhanced. Instead of treating every vehicle the same, we focus on its condition, usage and the result the owner wants to achieve.
+            Our approach to car care is based on three simple goals: Protect, Preserve and Enhance.
           </p>
         </header>
 
         <ol className="philosophy-grid">
-          {pillars.map(({ Icon, title, text }, i) => (
+          {pillars.map(({ Icon, title, text, services }, i) => (
             <li key={title} className="philosophy-card">
               <span className="philosophy-num">
                 {String(i + 1).padStart(2, "0")}
@@ -45,9 +58,22 @@ export default function Philosophy() {
               </span>
               <h3 className="philosophy-card-title">{title}</h3>
               <p className="philosophy-card-text">{text}</p>
+
+              <div className="philosophy-services">
+                <p className="philosophy-services-label">Services include:</p>
+                <ul className="philosophy-services-list">
+                  {services.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </div>
             </li>
           ))}
         </ol>
+
+        <p className="philosophy-footnote">
+          At Best 3M Car Care Studio in HSR Layout, every recommendation is based on what your vehicle actually needs.
+        </p>
 
         <p className="philosophy-tagline">
           Protect what matters. Preserve what you value.{" "}

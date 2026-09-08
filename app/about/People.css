@@ -36,6 +36,17 @@
   margin-bottom: 26px;
 }
 
+.people-traits-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--brand-red);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
 .people-traits {
   list-style: none;
   display: grid;
@@ -50,6 +61,13 @@
   color: var(--ink);
   font-size: 14px;
   line-height: 1.4;
+}
+
+.people-note {
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
 }
 
 .people-check {

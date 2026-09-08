@@ -7,23 +7,23 @@ import "./Faq.css";
 const defaultFaqs = [
   {
     q: "What services does 3M Car Care Studio offer?",
-    a: "3M Car Care Studio offers PPF, ceramic and graphene coatings, car detailing, sun films, car wraps, anti-corrosion treatment and car mats.",
+    a: "We provide 3M Paint Protection Film, Graphene Coating, Ceramic Coating, Sun Control Film, Rodent Repellent Treatment, Car Detailing, Interior Cleaning, Anti-Corrosion Treatment, Car Wraps and Car Mats.",
   },
   {
-    q: "Is 3M Paint Protection Film good for new cars?",
-    a: "Yes. 3M paint protection film helps protect your car's painted surfaces from minor scratches, stone chips and everyday road wear.",
+    q: "Is 3M Paint Protection Film suitable for new cars?",
+    a: "Yes. Paint Protection Film is particularly useful for new vehicles because it helps protect vulnerable painted surfaces from stone chips, minor scratches and everyday road-related damage.",
   },
   {
-    q: "What is the benefit of 3M Ceramic Coating for cars?",
-    a: "3M ceramic coating for cars enhances paint gloss, adds surface protection and makes routine exterior maintenance easier.",
+    q: "What are the benefits of 3M Ceramic Coating?",
+    a: "3M Ceramic Coating enhances the vehicle's gloss while adding a protective layer over the paint. It can also make the exterior easier to clean and maintain.",
   },
   {
-    q: "What does 3M Car Detailing include?",
-    a: "3M car detailing provides professional interior and exterior care to help restore your car's cleanliness, shine and overall appearance.",
+    q: "What does professional car detailing include?",
+    a: "Car detailing focuses on thoroughly cleaning and improving the vehicle's interior and exterior. Depending on the selected service, it can include exterior cleaning, paint care, interior cleaning and finishing.",
   },
   {
-    q: "Do you provide car wraps and sun control films?",
-    a: "Yes. We offer 3M car wraps, automotive wrap options and 3M sun control film for car solutions for vehicle styling and driving comfort.",
+    q: "How do I book a car care service in HSR Layout?",
+    a: "You can contact our team by phone or WhatsApp, or submit the enquiry form on our website. Share your vehicle details and preferred service, and our team will help you schedule an appointment.",
   },
 ];
 
