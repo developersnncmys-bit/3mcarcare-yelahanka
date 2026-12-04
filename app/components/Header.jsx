@@ -17,18 +17,21 @@ const serviceLinks = [
   { label: "Paint Protection Film", href: "/services/paint-protection-film" },
   { label: "Graphene Coating", href: "/services/graphene-coating" },
   { label: "Ceramic Coating", href: "/services/ceramic-coating" },
-  { label: "Car Detailing", href: "/services/car-detailing" },
   { label: "Sun Control Film", href: "/services/sun-control-film" },
-  { label: "Anti-Corrosion Treatment", href: "/services/anti-corrosion" },
-  { label: "Car Wraps", href: "/services/car-wraps" },
   {
     label: "Rodent Repellent Treatment",
     href: "/services/rodent-repellent-treatment",
   },
+  { label: "Car Detailing", href: "/services/car-detailing" },
   {
     label: "Car Interior Cleaning",
     href: "/services/car-interior-cleaning",
   },
+  
+  { label: "Anti-Corrosion Treatment", href: "/services/anti-corrosion" },
+  { label: "Car Wraps", href: "/services/car-wraps" },
+  
+  
   { label: "Car Mats", href: "/services/car-mats" },
 ];
 
@@ -78,7 +81,7 @@ export default function Header() {
         <div className="navbar-locations">
           <div className="location-item">
             <FiMapPin className="location-icon" />
-            <span>HSR LAYOUT</span>
+            <span>YELAHANKA</span>
           </div>
         </div>
 

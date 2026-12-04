@@ -42,7 +42,7 @@ export default function OurPromise() {
           <p className="promise-body">
             We believe professional car care should be built around quality, care and precision.
           </p>
-          <p className="promise-body">At Best 3M Car Care Studio in HSR Layout, we focus on suitable service recommendations, careful workmanship and transparent communication.</p>
+          <p className="promise-body">At Best 3M Car Care Studio in Yelahanka, we focus on suitable service recommendations, careful workmanship and transparent communication.</p>
         </div>
 
         <ul className="promise-pillars">

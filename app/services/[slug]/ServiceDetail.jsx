@@ -15,7 +15,7 @@ import ServicesCta from "../ServicesCta";
 import "./ServiceDetail.css";
 
 const trustChips = [
-  { Icon: FiMapPin, label: "HSR Layout" },
+  { Icon: FiMapPin, label: "Yelahanka Studio" },
   { Icon: FiAward, label: "Certified 3M Products" },
   { Icon: FiTool, label: "Professional Installation" },
   { Icon: FiHeadphones, label: "Post-Service Support" },
@@ -41,6 +41,11 @@ export default function ServiceDetail({ service }) {
           <div className="svd-hero-vignette" />
         </div>
 
+        <span className="svd-hero-corner svd-hero-corner-tl" aria-hidden="true" />
+        <span className="svd-hero-corner svd-hero-corner-tr" aria-hidden="true" />
+        <span className="svd-hero-corner svd-hero-corner-bl" aria-hidden="true" />
+        <span className="svd-hero-corner svd-hero-corner-br" aria-hidden="true" />
+
         <div className="svd-hero-inner">
           <nav aria-label="Breadcrumb" className="svd-breadcrumb">
             <Link href="/">Home</Link>
@@ -50,10 +55,14 @@ export default function ServiceDetail({ service }) {
             <span>{hero.breadcrumb}</span>
           </nav>
 
-          <p className="svd-hero-eyebrow">
-            <span className="svd-eyebrow-bar" />
-            {hero.eyebrow}
-          </p>
+          <div className="svd-hero-badges">
+            <span className="svd-hero-cat">{category}</span>
+            <span className="svd-hero-dot" aria-hidden="true" />
+            <p className="svd-hero-eyebrow">
+              <span className="svd-eyebrow-bar" />
+              {hero.eyebrow}
+            </p>
+          </div>
 
           <h1 className="svd-hero-title">
             {hero.titleLead}{" "}
@@ -79,7 +88,7 @@ export default function ServiceDetail({ service }) {
         </div>
       </section>
 
-      {/* ============== TRUST STRIP ============== */}
+      {/* ============== FLOATING TRUST STRIP ============== */}
       <aside className="svd-trust" aria-label="Why choose our service">
         <div className="svd-trust-inner">
           <ul className="svd-trust-list">
@@ -100,7 +109,8 @@ export default function ServiceDetail({ service }) {
         <div className="svd-intro-inner">
           <div className="svd-intro-left">
             <p className="svd-intro-label">
-              <span className="svd-intro-label-text">OVERVIEW</span>
+              <span className="svd-intro-label-bar" />
+              OVERVIEW
             </p>
             <h2 className="svd-intro-title">{intro.title}</h2>
             <span className="svd-cat-pill">{category}</span>
@@ -113,6 +123,7 @@ export default function ServiceDetail({ service }) {
 
       {/* ============== SERVICE SHOWCASE ============== */}
       <section className="svd-showcase">
+        <div className="svd-showcase-bg" aria-hidden="true" />
         <div className="svd-showcase-inner">
           <header className="svd-showcase-head">
             <p className="svd-showcase-eyebrow">
@@ -134,17 +145,29 @@ export default function ServiceDetail({ service }) {
           <div className="svd-showcase-grid">
             {sections.map((s, index) => (
               <article key={s.title} className="svd-showcase-card">
-                <span className="svd-showcase-card-num">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
+                <div className="svd-showcase-card-head">
+                  <span className="svd-showcase-card-num">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span
+                    className="svd-showcase-card-rule"
+                    aria-hidden="true"
+                  />
+                  <span className="svd-showcase-card-count">
+                    /{String(sections.length).padStart(2, "0")}
+                  </span>
+                </div>
                 <h3 className="svd-showcase-card-title">{s.title}</h3>
                 <p className="svd-showcase-card-text">{s.body}</p>
+                <span
+                  className="svd-showcase-card-tick"
+                  aria-hidden="true"
+                />
               </article>
             ))}
           </div>
         </div>
       </section>
-
 
       {/* ============== FEATURES ============== */}
       {features && features.length > 0 && (
@@ -154,7 +177,10 @@ export default function ServiceDetail({ service }) {
               <p className="svd-features-eyebrow">
                 <span className="svd-eyebrow-bar" /> KEY FEATURES
               </p>
-              <h2 className="svd-features-title">What&rsquo;s Included</h2>
+              <h2 className="svd-features-title">
+                What&rsquo;s{" "}
+                <span className="svd-features-title-accent">Included</span>
+              </h2>
             </header>
 
             <ul className="svd-feature-grid">
@@ -183,7 +209,7 @@ export default function ServiceDetail({ service }) {
               <span className="svd-cta-title-accent">Reserve Your Slot</span>
             </h2>
             <p className="svd-cta-text">
-              Visit us at HSR Layout, or send us an enquiry and our team will
+              Visit us at Yelahanka, or send us an enquiry and our team will
               get in touch to plan your visit.
             </p>
           </div>

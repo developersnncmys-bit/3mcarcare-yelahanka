@@ -50,7 +50,7 @@ export default function WhoWeAre() {
              Every car has different requirements based on its condition, usage and owner's expectations.
             </p>
             <p>
-              At Best 3M Car Care Studio in HSR Layout, we understand these requirements before recommending a suitable service.
+              At Best 3M Car Care Studio in Yelahanka, we understand these requirements before recommending a suitable service.
             </p>
           </div>
 

@@ -1,21 +1,21 @@
 .philosophy {
   position: relative;
-  background: #ffffff;
+  background: #fafaf7;
   padding: 90px 40px;
-  overflow: hidden;
+  overflow: clip;
 }
 
-.philosophy::before {
-  content: "";
+/* Subtle corner accent */
+.philosophy-bg {
   position: absolute;
-  top: -160px;
-  right: -160px;
-  width: 380px;
-  height: 380px;
+  top: -120px;
+  right: -140px;
+  width: 400px;
+  height: 400px;
   background: radial-gradient(
     circle,
-    rgba(227, 6, 19, 0.06) 0%,
-    rgba(227, 6, 19, 0) 70%
+    rgba(227, 6, 19, 0.07) 0%,
+    transparent 65%
   );
   pointer-events: none;
 }
@@ -26,145 +26,238 @@
   margin: 0 auto;
 }
 
+/* ---------- HEAD ---------- */
+.philosophy-head {
+  text-align: center;
+  margin-bottom: 44px;
+  max-width: 740px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.philosophy-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+  color: var(--brand-red);
+  margin-bottom: 14px;
+}
+
+.philosophy-eyebrow-bar {
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: var(--brand-red);
+}
+
+.philosophy-title {
+  font-family: var(--font-heading), var(--font-body), Arial, sans-serif;
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.4px;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.philosophy-title-accent {
+  color: var(--brand-red);
+}
+
 .philosophy-lede {
-  max-width: 720px;
-  margin: 16px auto 0;
   color: var(--muted);
   font-size: 15px;
   line-height: 1.7;
 }
 
+.philosophy-lede strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ---------- GRID ---------- */
 .philosophy-grid {
   list-style: none;
-  margin-top: 42px;
+  padding: 0;
+  margin: 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  gap: 20px;
 }
 
 .philosophy-card {
   position: relative;
   background: #ffffff;
-  padding: 34px 28px 30px;
-  border: 1px solid #eaeaea;
-  transition: transform 0.25s ease, border-color 0.25s ease,
-    box-shadow 0.25s ease;
+  padding: 32px 30px 30px;
+  border: 1px solid #ececec;
+  border-radius: 16px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
   overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Red top-edge accent that animates in on hover */
+.philosophy-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(
+    90deg,
+    var(--brand-red) 0%,
+    var(--brand-red-dark) 100%
+  );
+  transition: width 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 2;
 }
 
 .philosophy-card:hover {
   transform: translateY(-5px);
-  border-color: var(--brand-red);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  border-color: rgba(227, 6, 19, 0.3);
+  box-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.2);
 }
 
-.philosophy-num {
-  position: absolute;
-  top: 18px;
-  right: 24px;
-  font-family: var(--font-heading), sans-serif;
-  font-size: 56px;
+.philosophy-card:hover::before {
+  width: 100%;
+}
+
+/* Top row: tag + tilted icon tile */
+.philosophy-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 4px;
+}
+
+.philosophy-card-tag {
+  font-size: 10.5px;
   font-weight: 800;
-  color: #f4f4f4;
-  line-height: 1;
-  letter-spacing: -2px;
-  transition: color 0.25s ease;
-  pointer-events: none;
-}
-
-.philosophy-card:hover .philosophy-num {
-  color: rgba(227, 6, 19, 0.1);
-}
-
-.philosophy-icon {
-  width: 54px;
-  height: 54px;
-  border-radius: 12px;
-  background: rgba(227, 6, 19, 0.1);
+  letter-spacing: 2px;
+  text-transform: uppercase;
   color: var(--brand-red);
+  padding: 5px 12px;
+  background: rgba(227, 6, 19, 0.08);
+  border-radius: 999px;
+}
+
+/* Tilted rounded square icon tile */
+.philosophy-card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--brand-red);
+  color: #ffffff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 24px;
+  font-size: 20px;
+  transform: rotate(-8deg);
+  box-shadow: 0 10px 22px -8px rgba(227, 6, 19, 0.5);
+  transition: transform 0.35s ease;
+}
+
+.philosophy-card:hover .philosophy-card-icon {
+  transform: rotate(0deg) scale(1.05);
 }
 
 .philosophy-card-title {
-  font-size: 22px;
-  font-weight: 800;
+  font-family: var(--font-heading), var(--font-body), Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 900;
   color: var(--ink);
-  letter-spacing: -0.2px;
+  letter-spacing: -0.4px;
+  margin-top: 4px;
 }
 
 .philosophy-card-text {
   color: var(--muted);
   font-size: 14px;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
+/* Services block */
 .philosophy-services {
   margin-top: auto;
-  padding-top: 14px;
-  border-top: 1px dashed #eaeaea;
+  padding-top: 20px;
 }
 
 .philosophy-services-label {
-  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10.5px;
   font-weight: 800;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.8px;
   text-transform: uppercase;
-  color: var(--brand-red);
-  margin-bottom: 8px;
+  color: var(--ink);
+  margin-bottom: 14px;
 }
 
+.philosophy-services-bar {
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  background: var(--brand-red);
+}
+
+/* Services as compact pill chips */
 .philosophy-services-list {
   list-style: none;
   padding: 0;
   margin: 0;
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .philosophy-services-list li {
-  position: relative;
-  padding-left: 14px;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--ink-soft);
+  padding: 6px 12px;
+  background: #fafaf7;
+  border: 1px solid #ececec;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.1px;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
-.philosophy-services-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 8px;
-  width: 6px;
-  height: 6px;
-  background: var(--brand-red);
-  border-radius: 50%;
+.philosophy-services-list li:hover {
+  background: rgba(227, 6, 19, 0.08);
+  border-color: rgba(227, 6, 19, 0.3);
+  color: var(--brand-red);
+}
+
+/* ---------- OUTRO ---------- */
+.philosophy-outro {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid #ececec;
+  text-align: center;
 }
 
 .philosophy-footnote {
-  text-align: center;
-  max-width: 780px;
-  margin: 34px auto 0;
+  max-width: 720px;
+  margin: 0 auto 14px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 14.5px;
   line-height: 1.7;
 }
 
 .philosophy-tagline {
-  text-align: center;
-  margin-top: 26px;
-  padding-top: 30px;
-  border-top: 1px solid #eaeaea;
+  font-family: var(--font-heading), var(--font-body), Arial, sans-serif;
   color: var(--ink);
-  font-size: 16px;
-  font-weight: 600;
-  font-family: var(--font-heading), sans-serif;
+  font-size: 17px;
+  font-weight: 700;
   letter-spacing: -0.2px;
 }
 
@@ -172,14 +265,37 @@
   color: var(--brand-red);
 }
 
-@media (max-width: 900px) {
-  .philosophy {
-    padding: 60px 22px;
-  }
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
   .philosophy-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .philosophy {
+    padding: 64px 22px;
+  }
+  .philosophy-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 560px) {
+  .philosophy {
+    padding: 50px 18px;
+  }
+  .philosophy-title {
+    font-size: 22px;
+  }
+  .philosophy-card {
+    padding: 26px 22px 24px;
+  }
+  .philosophy-card-title {
+    font-size: 22px;
   }
   .philosophy-tagline {
-    font-size: 14px;
+    font-size: 15px;
   }
 }

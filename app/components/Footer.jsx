@@ -84,7 +84,7 @@ export default function Footer() {
             <li>
               <FiMapPin className="footer-icon" />
               <Link href="https://maps.app.goo.gl/mqtbsL6M7hdcKMky9" target="_blank" rel="noopener noreferrer">
-                HSR Layout, Bengaluru
+                Yelahanka, Bengaluru
               </Link>
             </li>
           </ul>

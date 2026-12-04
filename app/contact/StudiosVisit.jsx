@@ -4,18 +4,18 @@ import "./StudiosVisit.css";
 const studios = [
   {
     slug: "hsr-layout",
-    name: "3M Car Care Studio HSR Layout",
+    name: "3M Car Care Studio Yelahanka",
     intro:
-      "Looking for professional car care in HSR Layout? Visit our studio and speak with our team about the right protection, detailing or styling solution for your vehicle.",
+      "Looking for professional car care in Yelahanka? Visit our studio and speak with our team about the right protection, detailing or styling solution for your vehicle.",
     address: (
   <>
-    3M Car Care Studio, HSR Layout
+    3M Car Care Studio, Yelahanka
     <br />
     7th Sector, Besides State Bank of Hyderabad
     <br />
     No. 991 & 992, 5th Main Rd
     <br />
-    7th Sector, HSR Layout
+    7th Sector, Yelahanka
     <br />
     Bengaluru, Karnataka - 560102
   </>
@@ -40,7 +40,7 @@ export default function StudiosVisit() {
           </p>
           <h2 className="section-title">Visit Our Studio</h2>
           <p className="studios-lede">
-            Drop by 3M Car Care Studio HSR Layout for a walkthrough with our
+            Drop by 3M Car Care Studio Yelahanka for a walkthrough with our
             team.
           </p>
         </header>

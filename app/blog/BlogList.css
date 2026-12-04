@@ -20,7 +20,7 @@
   list-style: none;
   margin-top: 44px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 30px;
 }
 
@@ -76,6 +76,21 @@
   flex-direction: column;
   gap: 12px;
   flex-grow: 1;
+}
+
+.blog-card-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand-red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.blog-card-date svg {
+  font-size: 13px;
 }
 
 .blog-card-title {

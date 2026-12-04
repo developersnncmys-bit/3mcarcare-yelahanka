@@ -1,15 +1,14 @@
 import Faq from "../components/Faq";
 import ServicesHero from "./ServicesHero";
-import ServicesIntro from "./ServicesIntro";
 import ServicesList from "./ServicesList";
 import ChooseByNeed from "./ChooseByNeed";
 import FindRightCare from "./FindRightCare";
 import ServicesCta from "./ServicesCta";
 
 export const metadata = {
-  title: "Professional 3M Car Care Services in HSR Layout",
+  title: "Professional 3M Car Care Services in Yelahanka",
   description:
-    "Explore professional 3M car care services in HSR Layout including PPF, graphene coating, ceramic coating, detailing, sun control film, wraps and more.",
+    "Explore professional 3M car care services in Yelahanka including PPF, graphene coating, ceramic coating, detailing, sun control film, wraps and more.",
   alternates: {
     canonical: "https://3mcarcarestudiohsr.com/services",
   },
@@ -34,7 +33,7 @@ const servicesFaqs = [
   },
   {
     q: "Which services help protect my car inside and outside?",
-    a: "Professional 3M Car Care Services in HSR Layout include solutions for exterior protection, interior care, comfort and styling. Depending on your requirements, options can include PPF, coatings, detailing, interior cleaning, sun control film and car mats.",
+    a: "Professional 3M Car Care Services in Yelahanka include solutions for exterior protection, interior care, comfort and styling. Depending on your requirements, options can include PPF, coatings, detailing, interior cleaning, sun control film and car mats.",
   },
 ];
 
@@ -42,7 +41,6 @@ export default function ServicesPage() {
   return (
     <>
       <ServicesHero />
-      <ServicesIntro />
       <ServicesList />
       <ChooseByNeed />
       <FindRightCare />

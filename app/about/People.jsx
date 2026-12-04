@@ -47,7 +47,7 @@ export default function People() {
           </ul>
 
           <p className="people-note">
-            At Best 3M Car Care Studio in HSR Layout, we focus on completing every service with care rather than rushing through the process.
+            At Best 3M Car Care Studio in Yelahanka, we focus on completing every service with care rather than rushing through the process.
           </p>
         </div>
 

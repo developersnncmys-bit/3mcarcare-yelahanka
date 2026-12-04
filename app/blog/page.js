@@ -8,7 +8,7 @@ export const metadata = {
   description:
     "Explore car care tips on PPF, ceramic coating, detailing, car wraps and vehicle maintenance from 3M Car Care Studio in Bangalore.",
   alternates: {
-    canonical: "https://www.3mcarcarestudio.com/blog",
+    canonical: "https://3mcarcarestudiohsr.com/blog",
   },
 };
 
@@ -30,7 +30,7 @@ const blogFaqs = [
     a: "The ideal frequency depends on how often you drive, where the vehicle is parked and its overall condition. Regular cleaning combined with periodic professional car detailing can help maintain the vehicle.",
   },
   {
-    q: "What 3M car care services are available at HSR Layout?",
+    q: "What 3M car care services are available at Yelahanka?",
     a: "Services include 3M Paint Protection Film, 3M Graphene Coating, 3M Ceramic Coating, 3M Sun Control Film, 3M Rodent Repellent Treatment, 3M Car Detailing, 3M Car Interior Cleaning, 3M Anti-Corrosion Treatment, 3M Car Wraps and 3M Car Mats.",
   },
 ];

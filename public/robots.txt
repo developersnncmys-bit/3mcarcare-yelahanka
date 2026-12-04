@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://3mcarcarestudiohsr.com/sitemap.xml
+Host: https://3mcarcarestudiohsr.com

@@ -6,10 +6,10 @@ import StudiosVisit from "./StudiosVisit";
 import ContactFinalCta from "./ContactFinalCta";
 
 export const metadata = {
-  title: "Contact 3M Car Care Studio HSR Layout",
+  title: "Contact 3M Car Care Studio Yelahanka",
 
   description:
-    "Contact 3M Car Care Studio HSR Layout for professional car care. Call, WhatsApp or book your car care service today.",
+    "Contact 3M Car Care Studio Yelahanka for professional car care. Call, WhatsApp or book your car care service today.",
   alternates: {
     canonical: "https://3mcarcarestudiohsr.com/contact",
   },
@@ -17,7 +17,7 @@ export const metadata = {
 
 const contactFaqs = [
   {
-    q: "Do I need an appointment before visiting 3M Car Care Studio HSR Layout?",
+    q: "Do I need an appointment before visiting 3M Car Care Studio Yelahanka?",
     a: "An appointment is recommended. Call or WhatsApp us at +91 8951100010 to book your slot.",
   },
   {
@@ -30,10 +30,10 @@ const contactFaqs = [
   },
   {
     q: "Can I visit the studio before choosing a service?",
-    a: "Yes. Visit our 3M Car Care Studio HSR Layout in 7th Sector, Bengaluru, to discuss your car care requirements with our team.",
+    a: "Yes. Visit our 3M Car Care Studio Yelahanka in 7th Sector, Bengaluru, to discuss your car care requirements with our team.",
   },
   {
-    q: "How can I book a car care service in HSR Layout?",
+    q: "How can I book a car care service in Yelahanka?",
     a: "Call or WhatsApp +91 8951100010 or submit the enquiry form on this page to book your preferred service.",
   },
   {

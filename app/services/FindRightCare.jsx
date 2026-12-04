@@ -23,7 +23,7 @@ const concernOptions = [
   "Not sure — please recommend",
 ];
 
-const locationOptions = ["HSR Layout"];
+const locationOptions = ["Yelahanka"];
 
 export default function FindRightCare() {
   const [submitted, setSubmitted] = useState(false);
@@ -47,7 +47,7 @@ export default function FindRightCare() {
               A new car, an everyday commuter and an older vehicle can have very different care requirements.
             </p>
             <p>
-              At Professional 3M Car Care Services in HSR Layout, we consider your vehicle's condition, usage and priorities before suggesting suitable options.
+              At Professional 3M Car Care Services in Yelahanka, we consider your vehicle's condition, usage and priorities before suggesting suitable options.
             </p>
             <p>You may need paint protection film for a new car, graphene coating for a premium finish, ceramic coating for exterior care or auto interior cleaning to refresh your cabin.</p>
             <p>Tell us what concerns you most, and our team can guide you towards an appropriate solution.</p>

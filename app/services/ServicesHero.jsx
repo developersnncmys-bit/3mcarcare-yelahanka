@@ -35,7 +35,7 @@ export default function ServicesHero() {
         <h1 className="services-hero-title">
           Professional{" "}
           <span className="services-hero-title-accent">3M Car Care<br/> Services</span>{" "}
-          in HSR Layout
+          in Yelahanka
         </h1>
 
         <p className="services-hero-tagline">
@@ -46,7 +46,7 @@ export default function ServicesHero() {
           Every drive exposes your vehicle to sunlight, dust, road debris, stains and everyday wear.
         </p>
         <p className="services-hero-subtitle">
-          At Professional 3M Car Care Services in HSR Layout, we provide professional vehicle protection, detailing, comfort and styling solutions designed around your car's needs.
+          At Professional 3M Car Care Services in Yelahanka, we provide professional vehicle protection, detailing, comfort and styling solutions designed around your car's needs.
         </p>
         <p className="services-hero-subtitle">From paint protection film and coatings to interior cleaning, sun control film and car wraps, our team helps you choose suitable care for your vehicle.</p>
       </div>

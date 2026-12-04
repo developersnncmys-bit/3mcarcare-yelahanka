@@ -22,7 +22,7 @@ const defaultFaqs = [
     a: "Car detailing focuses on thoroughly cleaning and improving the vehicle's interior and exterior. Depending on the selected service, it can include exterior cleaning, paint care, interior cleaning and finishing.",
   },
   {
-    q: "How do I book a car care service in HSR Layout?",
+    q: "How do I book a car care service in Yelahanka?",
     a: "You can contact our team by phone or WhatsApp, or submit the enquiry form on our website. Share your vehicle details and preferred service, and our team will help you schedule an appointment.",
   },
 ];

@@ -1,117 +1,186 @@
+"use client";
+
+import { useRef, useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import {
-  FaShieldAlt,
-  FaSun,
-  FaAtom,
-  FaGem,
-  FaSprayCan,
-  FaOilCan,
-  FaPalette,
-  FaThLarge,
-  FaBug,
-  FaBroom,
-} from "react-icons/fa";
-import { FiArrowRight } from "react-icons/fi";
+import Image from "next/image";
+import { FiArrowRight, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import "./Services.css";
 
 const services = [
   {
-    Icon: FaShieldAlt,
+    shortLabel: "PPF",
     title: "3M Paint Protection Film",
     slug: "paint-protection-film",
-    text: "Protect your vehicle's paint from everyday road conditions with professional 3M Paint Protection Film. It helps protect vulnerable painted surfaces from minor scratches, stone chips and other common road-related damage.",
+    image: "/images/paint-protection-film.png",
   },
   {
-    Icon: FaAtom,
+    shortLabel: "Graphene Coating",
     title: "3M Graphene Shield Coating",
     slug: "graphene-coating",
-    text: "Enhance your vehicle's finish with 3M Graphene Shield Coating. It provides a glossy appearance and helps make the exterior easier to maintain while adding an additional layer of protection.",
+    image:
+      "/images/graphene-coating-in-kanakapura-road-a-complete-car-care-guide.webp",
   },
   {
-    Icon: FaGem,
+    shortLabel: "Ceramic Coating",
     title: "3M Ceramic Coating",
     slug: "ceramic-coating",
-    text: "Give your vehicle a long-lasting glossy finish with professional 3M Ceramic Coating. The coating helps protect the paint from environmental contaminants and makes regular cleaning easier.",
+    image: "/images/ceramic-car-3m.png",
   },
   {
-    Icon: FaSun,
+    shortLabel: "Sun Control",
     title: "3M Sun Control Film",
     slug: "sun-control-film",
-    text: "Improve cabin comfort with 3M Sun Control Film. It helps reduce heat and glare while providing a more comfortable driving experience and supporting protection from harmful UV exposure.",
+    image: "/images/sun-control-film.webp",
   },
   {
-    Icon: FaBug,
+    shortLabel: "Rodent Repellent",
     title: "3M Rodent Repellent Treatment",
     slug: "rodent-repellent-treatment",
-    text: "Protect your vehicle from potential rodent-related damage with professional 3M Rodent Repellent Treatment. It is a useful preventive solution, particularly for vehicles regularly parked for extended periods.",
+    image: "/images/car-rodent-repellent-treatment.png",
   },
   {
-    Icon: FaSprayCan,
+    shortLabel: "Car Detailing",
     title: "3M Car Detailing",
     slug: "car-detailing",
-    text: "Restore your vehicle's appearance with professional car detailing. Our detailing process focuses on cleaning, maintaining and enhancing both the exterior and overall appearance of your vehicle.",
+    image: "/images/car-detailing-in-hsr-layout.png",
   },
   {
-    Icon: FaBroom,
+    shortLabel: "Interior Cleaning",
     title: "3M Car Interior Cleaning",
     slug: "car-interior-cleaning",
-    text: "Refresh your cabin with professional interior cleaning. We focus on cleaning interior surfaces, removing accumulated dirt and improving the overall cleanliness and appearance of your car's interior.",
+    image: "/images/3m-interior-germkleen-treatment-bangalore.png",
   },
   {
-    Icon: FaOilCan,
+    shortLabel: "Anti-Corrosion",
     title: "3M Anti-Corrosion Treatment",
     slug: "anti-corrosion",
-    text: "Help protect important vehicle components from corrosion with professional anti-corrosion treatment. It is especially useful for vehicles exposed to moisture, road conditions and demanding driving environments.",
+    image: "/images/anti-corrosion.webp",
   },
   {
-    Icon: FaPalette,
+    shortLabel: "Car Wraps",
     title: "3M Car Wraps",
     slug: "car-wraps",
-    text: "Transform your vehicle's appearance with professionally installed 3M Car Wraps. Choose a new look while adding an additional protective layer to selected exterior surfaces.",
+    image: "/images/3m-car-wraps-custom-styles-bangalore.png",
   },
   {
-    Icon: FaThLarge,
+    shortLabel: "Car Mats",
     title: "3M Car Mats",
     slug: "car-mats",
-    text: "Upgrade your vehicle's interior protection with quality 3M Car Mats. Designed for everyday use, they help protect the vehicle floor from dirt, dust, spills and regular wear.",
+    image: "/images/car-mats.png",
   },
-  
 ];
 
 export default function Services() {
+  const trackRef = useRef(null);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const updateEdges = useCallback(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    setAtStart(el.scrollLeft <= 4);
+    setAtEnd(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+  }, []);
+
+  useEffect(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    updateEdges();
+    el.addEventListener("scroll", updateEdges, { passive: true });
+    window.addEventListener("resize", updateEdges);
+    return () => {
+      el.removeEventListener("scroll", updateEdges);
+      window.removeEventListener("resize", updateEdges);
+    };
+  }, [updateEdges]);
+
+  const scrollBy = (dir) => {
+    const el = trackRef.current;
+    if (!el) return;
+    const card = el.querySelector(".service-card");
+    const step = card ? card.offsetWidth + 20 : el.clientWidth * 0.8;
+    el.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
+
   return (
     <section className="services" id="services">
       <div className="services-inner">
-        <header className="section-head">
-          <p className="section-eyebrow">
-            <span className="eyebrow-line" /> OUR CAR CARE SERVICES{" "}
+        <header className="section-head services-head">
+          <p className="section-eyebrow services-eyebrow">
+            <span className="eyebrow-line" /> OUR SERVICES{" "}
             <span className="eyebrow-line" />
           </p>
-          <h2 className="section-title">
+          <h2 className="section-title services-title">
             Complete Car Care Solutions Under One Roof
           </h2>
-          <p className="section-subtitle">
-            At Premium 3M Car Care Studio in HSR Layout, we offer professional solutions for vehicle protection, appearance, comfort and maintenance.
+          <p className="section-subtitle services-subtitle">
+            Professional protection, appearance, comfort and maintenance — all
+            at Premium 3M Car Care Studio in Yelahanka.
           </p>
         </header>
 
-        <ul className="service-grid">
-          {services.map(({ Icon, title, text, slug }) => (
-            <li key={slug} className="service-item">
-              <span className="service-icon" aria-hidden>
-                <Icon />
-              </span>
-              <h3 className="service-title">{title}</h3>
-              <p className="service-text">{text}</p>
-              <Link href={`/services/${slug}`} className="service-link">
-                Know More <FiArrowRight />
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="services-carousel">
+          <button
+            type="button"
+            className="services-nav services-nav-prev"
+            onClick={() => scrollBy(-1)}
+            disabled={atStart}
+            aria-label="Previous services"
+          >
+            <FiChevronLeft />
+          </button>
+
+          <ul className="services-track" ref={trackRef}>
+            {services.map((s, i) => (
+              <li key={s.slug} className="service-card">
+                <Link
+                  href={`/services/${s.slug}`}
+                  className="service-card-link"
+                  aria-label={s.title}
+                >
+                  <div className="service-card-inner">
+                    <div className="service-card-media">
+                      <Image
+                        src={s.image}
+                        alt={s.title}
+                        fill
+                        sizes="(max-width: 640px) 70vw, (max-width: 1024px) 40vw, 240px"
+                        className="service-card-img"
+                      />
+                    </div>
+                    <div className="service-card-overlay" aria-hidden="true" />
+
+                    <div className="service-card-number" aria-hidden="true">
+                      <span>{String(i + 1).padStart(2, "0")}</span>
+                    </div>
+
+                    <div className="service-card-foot">
+                      <div className="service-card-foot-strip">
+                        <h3>{s.shortLabel}</h3>
+                      </div>
+                      <span className="service-card-cta">
+                        Know More <FiArrowRight />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <button
+            type="button"
+            className="services-nav services-nav-next"
+            onClick={() => scrollBy(1)}
+            disabled={atEnd}
+            aria-label="Next services"
+          >
+            <FiChevronRight />
+          </button>
+        </div>
 
         <div className="services-cta">
-          <Link href="/services" className="btn btn-outline">
+          <Link href="/services" className="btn btn-outline services-cta-btn">
             VIEW ALL SERVICES <FiArrowRight />
           </Link>
         </div>

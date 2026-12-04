@@ -11,7 +11,7 @@ export default function CtaBanner() {
         <p className="cta-text">
           Protect the paint. Refresh the interior. Improve driving comfort. Enhance the finish. Personalise your vehicle with professional 3M car care solutions.
         </p>
-        <p className="cta-text">Choose Premium 3M Car Care Studio in HSR Layout for professional protection, detailing and automotive styling.</p>
+        <p className="cta-text">Choose Premium 3M Car Care Studio in Yelahanka for professional protection, detailing and automotive styling.</p>
         <div className="cta-actions">
           <BookNowButton className="cta-btn cta-btn-primary">
             BOOK AN APPOINTMENT <FiArrowRight />

@@ -46,7 +46,7 @@ export default function Standards() {
           </p>
           <h2 className="standards-title">The Standard Behind Every Detail</h2>
           <p className="standards-lede">
-            At Best 3M Car Care Studio in HSR Layout, quality starts before the actual treatment.
+            At Best 3M Car Care Studio in Yelahanka, quality starts before the actual treatment.
           </p>
         </header>
 

@@ -28,7 +28,7 @@ export default function BlogCta() {
         </h2>
         <p className="blog-cta-text">
           Looking for professional car protection, detailing or styling? Visit
-          our HSR Layout studio and let our team help you find the right
+          our Yelahanka studio and let our team help you find the right
           solution for your vehicle.
         </p>
 

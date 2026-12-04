@@ -21,9 +21,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "Premium 3M Car Care Studio in HSR Layout",
+  title: "Premium 3M Car Care Studio in Yelahanka",
   description:
-    "Premium 3M Car Care Studio in HSR Layout offering PPF, coatings, detailing, sun films, wraps, interior care and more. Book your slot today.",
+    "Premium 3M Car Care Studio in Yelahanka offering PPF, coatings, detailing, sun films, wraps, interior care and more. Book your slot today.",
   alternates: {
     canonical: "https://3mcarcarestudiohsr.com/",
   },
@@ -50,6 +50,17 @@ export default function RootLayout({ children }) {
             gtag('js', new Date());
             gtag('config', 'G-MSQSN3CH7T');
             gtag('config', 'AW-18437430095');
+          `}
+        </Script>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-T594J3XF"
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
           `}
         </Script>
         <BookingModalProvider>

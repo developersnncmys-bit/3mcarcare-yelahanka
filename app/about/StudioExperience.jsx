@@ -44,7 +44,7 @@ export default function StudioExperience() {
           </h2>
 
           <p className="studio-exp-lede">
-           Our HSR Layout studio provides an organised environment for professional vehicle care.
+           Our Yelahanka studio provides an organised environment for professional vehicle care.
           </p>
           
 

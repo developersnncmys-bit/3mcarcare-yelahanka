@@ -28,7 +28,7 @@ export default function BlogHero() {
 
           <p className="blog-hero-eyebrow">
             <span className="eyebrow-bar" />
-            BLOG
+            LATEST BLOGS
           </p>
         </div>
 

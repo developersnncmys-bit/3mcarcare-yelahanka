@@ -7,7 +7,16 @@ import BlogCta from "../BlogCta";
 import "./BlogDetail.css";
 
 export default function BlogDetail({ post }) {
-  const { hero, image, category, primaryKeyword, intro, sections, faqs } = post;
+  const {
+    hero,
+    image,
+    category,
+    primaryKeyword,
+    date,
+    intro,
+    sections,
+    faqs,
+  } = post;
 
   return (
     <>
@@ -50,6 +59,7 @@ export default function BlogDetail({ post }) {
             {primaryKeyword && (
               <span className="bd-keyword">{primaryKeyword}</span>
             )}
+            {date && <span className="bd-date">{date}</span>}
           </div>
         </div>
       </section>
@@ -67,8 +77,59 @@ export default function BlogDetail({ post }) {
           {sections.map((s) => (
             <section key={s.heading} className="bd-section">
               <h2 className="bd-h2">{s.heading}</h2>
-              {s.paragraphs.map((p, i) => (
-                <p key={i} className="bd-body">
+              {s.paragraphs?.map((p, i) => (
+                <p key={`p-${i}`} className="bd-body">
+                  {p}
+                </p>
+              ))}
+              {s.list && (
+                <ul className="bd-list">
+                  {s.list.map((item, i) => (
+                    <li key={`l-${i}`}>{item}</li>
+                  ))}
+                </ul>
+              )}
+              {s.table && (
+                <div className="bd-table-wrap">
+                  <table className="bd-table">
+                    <thead>
+                      <tr>
+                        {s.table.headers.map((h, i) => (
+                          <th key={`th-${i}`}>{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {s.table.rows.map((row, r) => (
+                        <tr key={`tr-${r}`}>
+                          {row.map((cell, c) => (
+                            <td key={`td-${r}-${c}`}>{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {s.subsections?.map((sub) => (
+                <div key={sub.heading} className="bd-subsection">
+                  <h3 className="bd-h3">{sub.heading}</h3>
+                  {sub.paragraphs?.map((p, i) => (
+                    <p key={`sp-${i}`} className="bd-body">
+                      {p}
+                    </p>
+                  ))}
+                  {sub.list && (
+                    <ul className="bd-list">
+                      {sub.list.map((item, i) => (
+                        <li key={`sl-${i}`}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+              {s.trailingParagraphs?.map((p, i) => (
+                <p key={`tp-${i}`} className="bd-body">
                   {p}
                 </p>
               ))}
@@ -85,7 +146,7 @@ export default function BlogDetail({ post }) {
                 Talk to Our Team About Your Car
               </h3>
               <p className="bd-inline-cta-text">
-                Visit our HSR Layout studio or send an enquiry — we&rsquo;ll
+                Visit our Yelahanka studio or send an enquiry — we&rsquo;ll
                 help you pick the right solution for your vehicle.
               </p>
             </div>

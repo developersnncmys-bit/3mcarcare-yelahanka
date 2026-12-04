@@ -1,35 +1,78 @@
 import Link from "next/link";
-import { FiArrowRight } from "react-icons/fi";
+import Image from "next/image";
+import { FiArrowRight, FiCheckCircle } from "react-icons/fi";
 import "./Intro.css";
 
 export default function Intro() {
   return (
     <section className="intro">
+      <div className="intro-bg-accent" aria-hidden="true" />
       <div className="intro-inner">
-        <header className="section-head">
-          <p className="section-eyebrow">
-            <span className="eyebrow-line" /> ABOUT US{" "}
-            <span className="eyebrow-line" />
-          </p>
-          <h2 className="section-title">Professional Car Care Your Vehicle Deserves</h2>
-        </header>
+        <div className="intro-media">
+          <div className="intro-media-frame">
+            <Image
+              src="/images/ppf-vs-ceramic-coating-in-hsr-layout.png"
+              alt="Inside Premium 3M Car Care Studio in Yelahanka"
+              fill
+              sizes="(max-width: 900px) 100vw, 45vw"
+              className="intro-media-img"
+            />
+            <span className="intro-corner intro-corner-tl" aria-hidden="true" />
+            <span className="intro-corner intro-corner-br" aria-hidden="true" />
+          </div>
 
-        <div className="intro-copy">
-          <p>
-           At Premium 3M Car Care Studio in HSR Layout, we focus on protecting, maintaining and enhancing your vehicle with professional automotive care solutions.
-          </p>
-          <p>
-            Our HSR Layout studio provides a complete range of 3M car care services designed for modern vehicles. Whether you want to protect your new car's paint, improve its appearance, refresh the interior or enhance driving comfort, our trained professionals deliver careful and detail-focused workmanship.
-          </p>
-          <p>
-            From 3M Paint Protection Film and Graphene Coating to ceramic coating, sun control film, car detailing, interior cleaning, anti-corrosion treatment, car wraps and car mats, we help you choose the right solution based on your vehicle and requirements.
-          </p>
+          <div className="intro-badge">
+            <span className="intro-badge-value">10+</span>
+            <span className="intro-badge-label">
+              Years of
+              <br />
+              Expertise
+            </span>
+          </div>
+
+          <div className="intro-floating-card">
+            <FiCheckCircle className="intro-floating-icon" />
+            <div>
+              <strong>Authorised 3M Studio</strong>
+              <span>Yelahanka, Bengaluru</span>
+            </div>
+          </div>
         </div>
 
-        <div className="intro-cta">
-          <Link href="/about" className="btn btn-outline">
-            LEARN MORE ABOUT US <FiArrowRight />
-          </Link>
+        <div className="intro-content">
+          <header className="intro-head">
+            <p className="section-eyebrow">
+              <span className="eyebrow-line" /> ABOUT US
+            </p>
+            <h2 className="section-title">
+              Professional Car Care{" "}
+              <span className="intro-title-accent">Your Vehicle Deserves</span>
+            </h2>
+          </header>
+
+          <p className="intro-lead">
+            At Premium 3M Car Care Studio in Yelahanka, we focus on protecting,
+            maintaining and enhancing your vehicle with professional automotive
+            care designed for modern cars.
+          </p>
+
+          <p className="intro-body">
+            Our Yelahanka studio provides a complete range of 3M car care
+            services — from Paint Protection Film and Graphene Coating to
+            ceramic coating, sun control film, detailing, interior cleaning,
+            anti-corrosion treatment, wraps and mats. Our trained professionals
+            deliver careful, detail-focused workmanship so your vehicle looks
+            and performs its best, every single day.
+          </p>
+
+          <div className="intro-cta">
+            <Link href="/about" className="btn btn-primary">
+              LEARN MORE ABOUT US <FiArrowRight />
+            </Link>
+            <Link href="/services" className="intro-link">
+              Explore Services <FiArrowRight />
+            </Link>
+          </div>
         </div>
       </div>
     </section>

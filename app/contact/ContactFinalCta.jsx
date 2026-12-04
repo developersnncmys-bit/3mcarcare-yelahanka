@@ -30,7 +30,7 @@ export default function ContactFinalCta() {
         <p className="contact-final-text">
           Whether it&rsquo;s protection, detailing or styling, our team is
           ready to help you choose the right care for your vehicle. Visit 3M
-          Car Care Studio Bangalore at HSR Layout.
+          Car Care Studio Bangalore at Yelahanka.
         </p>
 
         <div className="contact-final-actions">

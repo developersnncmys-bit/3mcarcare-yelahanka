@@ -27,10 +27,10 @@ export default function ServicesCta() {
           <span className="services-cta-title-accent">Styling Starts Here</span>
         </h2>
         <p className="services-cta-text">
-          Whether you want to protect a new car, refresh your current vehicle, improve cabin comfort or give your car a different look, Professional 3M Car Care Services in HSR Layout gives you access to solutions for different vehicle-care requirements.
+          Whether you want to protect a new car, refresh your current vehicle, improve cabin comfort or give your car a different look, Professional 3M Car Care Services in Yelahanka gives you access to solutions for different vehicle-care requirements.
         </p>
         <p className="services-cta-text">From PPF and coatings to detailing, wraps, sun films and mats, our team can help you identify suitable professional car care for your vehicle.</p>
-      <p className="services-cta-text">Visit our HSR Layout studio and discuss your requirements with our team</p>
+      <p className="services-cta-text">Visit our Yelahanka studio and discuss your requirements with our team</p>
 
         <div className="services-cta-actions">
           <BookNowButton className="btn btn-primary">
@@ -47,7 +47,7 @@ export default function ServicesCta() {
         </div>
 
         <p className="services-cta-locations">
-          Visit us at <strong>HSR Layout</strong>
+          Visit us at <strong>Yelahanka</strong>
         </p>
       </div>
     </section>

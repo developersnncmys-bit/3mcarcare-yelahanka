@@ -35,7 +35,7 @@ export default function AboutHero() {
           </p>
         </div>
         <h1 className="about-hero-title">
-          Best <span className="about-hero-title-accent">3M Car Care Studio</span> in HSR Layout 
+          Best <span className="about-hero-title-accent">3M Car Care Studio</span> in Yelahanka 
         </h1>
 
         <p className="about-hero-tagline">Driven by Care. Defined by Detail.</p>
@@ -43,8 +43,8 @@ export default function AboutHero() {
         <p className="about-hero-subtitle">
           Great car care is about more than making a vehicle look good. It is about protecting the finish, maintaining the interior and keeping your car ready for everyday driving.
         </p>
-        <p className="about-hero-subtitle">At Best 3M Car Care Studio in HSR Layout, we provide professional protection, detailing and styling solutions for car owners looking for quality vehicle care in Bangalore.</p>
-        <p className="about-hero-subtitle">Our HSR Layout studio combines professional products, careful preparation and detail-focused workmanship.</p>
+        <p className="about-hero-subtitle">At Best 3M Car Care Studio in Yelahanka, we provide professional protection, detailing and styling solutions for car owners looking for quality vehicle care in Bangalore.</p>
+        <p className="about-hero-subtitle">Our Yelahanka studio combines professional products, careful preparation and detail-focused workmanship.</p>
 
         <div className="about-hero-ctas">
           <BookNowButton className="btn btn-primary">

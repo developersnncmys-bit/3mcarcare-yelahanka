@@ -9,7 +9,7 @@ export default function Hero() {
     <section className="hero">
       <div className="hero-bg">
         <Image
-          src="/images/hero-banner.png"
+          src="/images/banner-img.png"
           alt="Premium 3M car care studio"
           fill
           priority
@@ -28,7 +28,7 @@ export default function Hero() {
         <h1 className="hero-title">
           Premium <span className="hero-title-accent">3M Car Care Studio</span>
           <br />
-          in HSR Layout
+          in Yelahanka
         </h1>
 
         <p className="hero-subtitle">

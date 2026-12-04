@@ -31,7 +31,7 @@ export default function AboutCta() {
         <p className="about-cta-text">
           Your vehicle deserves more than a quick clean. It needs the right protection, maintenance and attention based on how you use it.
         </p>
-        <p className="about-cta-text">Visit our HSR Layout studio for professional 3M car care services in Bangalore, including protection, coatings, detailing, interior care and styling.</p>
+        <p className="about-cta-text">Visit our Yelahanka studio for professional 3M car care services in Bangalore, including protection, coatings, detailing, interior care and styling.</p>
 
         <div className="about-cta-actions">
           <Link href="/services" className="btn btn-primary">

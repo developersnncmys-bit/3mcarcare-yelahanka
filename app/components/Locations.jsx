@@ -5,20 +5,20 @@ import "./Locations.css";
 const locations = [
   {
     slug: "hsr-layout",
-    city: "HSR Layout",
+    city: "Yelahanka",
     image:
       "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
     intro:
-      "Visit our HSR Layout studio for professional exterior and interior car care. Choose from PPF, coatings, 3M car care interior cleaning, 3M anti corrosion treatment, car wraps, mats and other premium vehicle care solutions.",
+      "Visit our Yelahanka studio for professional exterior and interior car care. Choose from PPF, coatings, 3M car care interior cleaning, 3M anti corrosion treatment, car wraps, mats and other premium vehicle care solutions.",
     address: (
   <>
-    3M Car Care Studio, HSR Layout
+    3M Car Care Studio, Yelahanka
     <br />
     7th Sector, Besides State Bank of Hyderabad
     <br />
     No. 991 & 992, 5th Main Rd
     <br />
-    7th Sector, HSR Layout
+    7th Sector, Yelahanka
     <br />
     Bengaluru, Karnataka - 560102
   </>
@@ -42,9 +42,9 @@ export default function Locations() {
             <span className="eyebrow-line" />
           </p>
 
-          <h2 className="section-title">Visit Our 3M Car Care Studio in HSR Layout</h2>
+          <h2 className="section-title">Visit Our 3M Car Care Studio in Yelahanka</h2>
           <p className="section-subtitle">
-            Located in 7th Sector, HSR Layout, our studio provides a convenient destination for professional vehicle protection, detailing and styling services.
+            Located in 7th Sector, Yelahanka, our studio provides a convenient destination for professional vehicle protection, detailing and styling services.
           </p>
         </header>
 

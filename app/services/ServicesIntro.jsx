@@ -16,7 +16,7 @@ export default function ServicesIntro() {
 
         <div className="services-intro-body">
           <p>
-            Your car deserves more than routine cleaning. Professional 3M Car Care Services in HSR Layout brings together protection, maintenance, detailing and styling solutions under one roof.
+            Your car deserves more than routine cleaning. Professional 3M Car Care Services in Yelahanka brings together protection, maintenance, detailing and styling solutions under one roof.
           </p>
           <p>
             Whether you have a new car that needs protection or an everyday vehicle that needs professional attention, our services are designed to help maintain its appearance, comfort and condition.

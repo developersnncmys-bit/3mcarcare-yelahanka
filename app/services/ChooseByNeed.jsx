@@ -68,7 +68,7 @@ export default function ChooseByNeed() {
           <p className="need-lede">
             YYou don't need to know the name of every treatment before visiting us.
           </p>
-          <p className="need-lede">Professional 3M Car Care Services in HSR Layout makes it easier to start with your requirement and explore suitable options with our team.</p>
+          <p className="need-lede">Professional 3M Car Care Services in Yelahanka makes it easier to start with your requirement and explore suitable options with our team.</p>
         </header>
 
         <ul className="need-grid">

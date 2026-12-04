@@ -4,12 +4,14 @@ import "./Philosophy.css";
 const pillars = [
   {
     Icon: FaShieldAlt,
+    tag: "Step 01",
     title: "Protect",
     text: "Protect your vehicle from everyday exposure and surface damage.",
     services: ["3M Paint Protection Film", "3M Sun Control Film"],
   },
   {
     Icon: FaLeaf,
+    tag: "Step 02",
     title: "Preserve",
     text: "Maintain the condition, cleanliness and comfort of your vehicle.",
     services: [
@@ -21,6 +23,7 @@ const pillars = [
   },
   {
     Icon: FaMagic,
+    tag: "Step 03",
     title: "Enhance",
     text: "Improve your vehicle's finish and personalise its appearance.",
     services: [
@@ -35,32 +38,43 @@ const pillars = [
 export default function Philosophy() {
   return (
     <section className="philosophy">
+      <div className="philosophy-bg" aria-hidden="true" />
+
       <div className="philosophy-inner">
-        <header className="section-head">
-          <p className="section-eyebrow">
-            <span className="eyebrow-line" /> OUR CAR CARE PHILOSOPHY{" "}
-            <span className="eyebrow-line" />
+        <header className="philosophy-head">
+          <p className="philosophy-eyebrow">
+            <span className="philosophy-eyebrow-bar" />
+            OUR CAR CARE PHILOSOPHY
           </p>
-          <h2 className="section-title">Every Detail Has a Purpose</h2>
+          <h2 className="philosophy-title">
+            Every detail has{" "}
+            <span className="philosophy-title-accent">a purpose.</span>
+          </h2>
           <p className="philosophy-lede">
-            Our approach to car care is based on three simple goals: Protect, Preserve and Enhance.
+            Our approach to car care is based on three simple goals —{" "}
+            <strong>Protect</strong>, <strong>Preserve</strong> and{" "}
+            <strong>Enhance</strong>.
           </p>
         </header>
 
         <ol className="philosophy-grid">
-          {pillars.map(({ Icon, title, text, services }, i) => (
+          {pillars.map(({ Icon, tag, title, text, services }) => (
             <li key={title} className="philosophy-card">
-              <span className="philosophy-num">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="philosophy-icon" aria-hidden>
-                <Icon />
-              </span>
+              <div className="philosophy-card-top">
+                <span className="philosophy-card-tag">{tag}</span>
+                <span className="philosophy-card-icon" aria-hidden>
+                  <Icon />
+                </span>
+              </div>
+
               <h3 className="philosophy-card-title">{title}</h3>
               <p className="philosophy-card-text">{text}</p>
 
               <div className="philosophy-services">
-                <p className="philosophy-services-label">Services include:</p>
+                <p className="philosophy-services-label">
+                  <span className="philosophy-services-bar" />
+                  Services included
+                </p>
                 <ul className="philosophy-services-list">
                   {services.map((s) => (
                     <li key={s}>{s}</li>
@@ -71,14 +85,16 @@ export default function Philosophy() {
           ))}
         </ol>
 
-        <p className="philosophy-footnote">
-          At Best 3M Car Care Studio in HSR Layout, every recommendation is based on what your vehicle actually needs.
-        </p>
-
-        <p className="philosophy-tagline">
-          Protect what matters. Preserve what you value.{" "}
-          <span>Enhance what makes your car yours.</span>
-        </p>
+        <div className="philosophy-outro">
+          <p className="philosophy-footnote">
+            At Premium 3M Car Care Studio in Yelahanka, every recommendation
+            is based on what your vehicle actually needs.
+          </p>
+          <p className="philosophy-tagline">
+            Protect what matters. Preserve what you value.{" "}
+            <span>Enhance what makes your car yours.</span>
+          </p>
+        </div>
       </div>
     </section>
   );

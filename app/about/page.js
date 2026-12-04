@@ -10,9 +10,9 @@ import OurPromise from "./OurPromise";
 import AboutCta from "./AboutCta";
 
 export const metadata = {
-  title: "Best 3M Car Care Studio in HSR Layout",
+  title: "About Us | 3M Car Care Studio Yelahanka Bangalore",
   description:
-    "Discover the Best 3M Car Care Studio in HSR Layout for PPF, coatings, detailing, interior care, sun films, wraps and more.",
+    "Discover the Best 3M Car Care Studio in Yelahanka for PPF, coatings, detailing, interior care, sun films, wraps and more.",
   alternates: {
     canonical: "https://3mcarcarestudiohsr.com/about",
   },
@@ -36,7 +36,7 @@ const aboutFaqs = [
     a: "Yes. Our 3M Car Interior Cleaning service focuses on cleaning and maintaining the vehicle's interior for a cleaner and more comfortable cabin.",
   },
   {
-    q: "Can I visit the HSR Layout studio before booking?",
+    q: "Can I visit the Yelahanka studio before booking?",
     a: "Yes. You can visit our studio, discuss your vehicle's requirements and understand the available options before booking your service.",
   },
 ];
