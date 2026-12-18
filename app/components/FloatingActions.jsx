@@ -30,7 +30,7 @@ export default function FloatingActions() {
       </button>
 
       <a
-        href="tel:+918951100010"
+        href="tel:+919945359966"
         className="fab fab-call"
         aria-label="Call 3M Car Care Studio"
       >
@@ -38,7 +38,7 @@ export default function FloatingActions() {
       </a>
 
       <a
-        href="https://wa.me/918951100010?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."
+        href="https://wa.me/919945359966?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%203M%20Car%20Care%20Studio."
         target="_blank"
         rel="noopener noreferrer"
         className="fab fab-whatsapp"

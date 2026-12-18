@@ -310,13 +310,13 @@ export default function BookingForm() {
 
         {/* ============ FOOTER CONTACT BAR ============ */}
         <footer className="bf-foot">
-          <a href="tel:+919740015736" className="bf-foot-item">
+          <a href="tel:+919945359966" className="bf-foot-item">
             <span className="bf-foot-icon">
               <FiPhone />
             </span>
             <span>
               <small>Call us</small>
-              <strong>+91 97400 15736</strong>
+              <strong>+91 99453 59966</strong>
             </span>
           </a>
           <span className="bf-foot-sep" aria-hidden="true" />

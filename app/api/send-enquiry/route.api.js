@@ -9,9 +9,9 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const STUDIO_RECIPIENTS = {
-  "hsr-layout": "3mcarcarehsrlayout@gmail.com",
-  "hsr layout": "3mcarcarehsrlayout@gmail.com",
-  hsr: "3mcarcarehsrlayout@gmail.com",
+  "hsr-layout": "3mcarcarejudiciallayout@gmail.com",
+  "hsr layout": "3mcarcarejudiciallayout@gmail.com",
+  hsr: "3mcarcarejudiciallayout@gmail.com",
 };
 
 function pickRecipient(studioRaw) {

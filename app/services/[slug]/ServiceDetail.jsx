@@ -77,7 +77,7 @@ export default function ServiceDetail({ service }) {
               SEND AN ENQUIRY <FiArrowRight />
             </Link>
             <a
-              href="https://wa.me/918951100010"
+              href="https://wa.me/919945359966"
               target="_blank"
               rel="noopener noreferrer"
               className="svd-btn-ghost"
@@ -218,7 +218,7 @@ export default function ServiceDetail({ service }) {
               SEND AN ENQUIRY <FiArrowRight />
             </Link>
             <a
-              href="https://wa.me/918951100010"
+              href="https://wa.me/919945359966"
               target="_blank"
               rel="noopener noreferrer"
               className="svd-btn-ghost svd-btn-ghost-dark"

@@ -31,11 +31,11 @@ export default function ThankYou() {
           <Link href="/" className="thankyou-home">
             BACK TO HOME <FiArrowRight />
           </Link>
-          <a href="tel:+918951100010" className="thankyou-call">
+          <a href="tel:+919945359966" className="thankyou-call">
             <FiPhone /> CALL NOW
           </a>
           <a
-            href="https://wa.me/918951100010"
+            href="https://wa.me/919945359966"
             target="_blank"
             rel="noopener noreferrer"
             className="thankyou-wa"

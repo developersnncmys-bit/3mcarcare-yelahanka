@@ -91,7 +91,7 @@ export default function Header() {
 
             <div>
               <small>Call Us</small>
-              <strong>+91 8951100010</strong>
+              <strong>+91 99453 59966</strong>
             </div>
           </div>
 

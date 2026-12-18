@@ -18,7 +18,7 @@ export const metadata = {
 const contactFaqs = [
   {
     q: "Do I need an appointment before visiting 3M Car Care Studio Yelahanka?",
-    a: "An appointment is recommended. Call or WhatsApp us at +91 8951100010 to book your slot.",
+    a: "An appointment is recommended. Call or WhatsApp us at +91 99453 59966 to book your slot.",
   },
   {
     q: "Can I get a quote before booking a car care service?",
@@ -34,7 +34,7 @@ const contactFaqs = [
   },
   {
     q: "How can I book a car care service in Yelahanka?",
-    a: "Call or WhatsApp +91 8951100010 or submit the enquiry form on this page to book your preferred service.",
+    a: "Call or WhatsApp +91 99453 59966 or submit the enquiry form on this page to book your preferred service.",
   },
   {
     q: "What services can I enquire about at 3M Car Care Studio?",

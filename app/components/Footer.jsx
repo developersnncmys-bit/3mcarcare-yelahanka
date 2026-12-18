@@ -95,11 +95,11 @@ export default function Footer() {
           <ul className="footer-contact">
             <li>
               <FiPhone className="footer-icon" />
-              +91 8951100010
+              +91 99453 59966
             </li>
             <li>
               <FiMail className="footer-icon" />
-              info@3mcarcarestudio.com
+              3mcarcarejudiciallayout@gmail.com
             </li>
           </ul>
         </div>

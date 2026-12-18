@@ -17,7 +17,7 @@ export default function CtaBanner() {
             BOOK AN APPOINTMENT <FiArrowRight />
           </BookNowButton>
           <a
-            href="https://wa.me/918951100010"
+            href="https://wa.me/919945359966"
             className="cta-btn cta-btn-whatsapp"
             target="_blank"
             rel="noopener noreferrer"

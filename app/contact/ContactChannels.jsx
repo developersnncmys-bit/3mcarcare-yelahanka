@@ -6,21 +6,21 @@ const channels = [
   {
     Icon: FiPhone,
     label: "Call Us",
-    value: "+91 8951100010",
-    href: "tel:+918951100010",
+    value: "+91 99453 59966",
+    href: "tel:+919945359966",
   },
   {
     Icon: FaWhatsapp,
     label: "WhatsApp Us",
-    value: "+91 8951100010",
-    href: "https://wa.me/918951100010",
+    value: "+91 99453 59966",
+    href: "https://wa.me/919945359966",
     accent: "whatsapp",
   },
   {
     Icon: FiMail,
     label: "Email Us",
-    value: "info@3mcarcarestudio.com",
-    href: "mailto:info@3mcarcarestudio.com",
+    value: "3mcarcarejudiciallayout@gmail.com",
+    href: "mailto:3mcarcarejudiciallayout@gmail.com",
   },
   {
     Icon: FiClock,
