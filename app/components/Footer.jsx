@@ -45,7 +45,7 @@ export default function Footer() {
           <ul className="footer-social">
             <li>
               <a
-                href="https://www.instagram.com/3mcarcarehsrlayout?igsi=MXBzNjJ1a2xlc29pYQ=="
+                href="https://www.instagram.com/3mcarcarestudio.sahakarnagar?hvrq=MTVueDJnYmZ3ZGxkNg%3D%3D&utm_source=qr"
                 aria-label="Instagram"
                 target="_blank"
                 rel="noopener noreferrer"

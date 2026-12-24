@@ -24,7 +24,7 @@ const locations = [
   </>
 ),
     phone: "+91 99453 59966",
-    hours: "Monday – Sunday | 9:00 AM – 8:00 PM",
+    hours: "Monday – Sunday | 10:00 AM – 8:00 PM",
     mapsLink: "https://maps.app.goo.gl/UYWbt1oxJ4RPAVH27",
     mapEmbed:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124359.55627151608!2d77.43631999726561!3d13.0842157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae19cb63839477%3A0x78cdbe0182251b7c!2s3M%20Car%20Care%20Studio%20-%20Car%20Detailing%2C%20PPF%2C%20Ceramic%20Coating%20and%20Graphene%20Coating%2C%20Judicial%20Layout%2C%20Bengaluru!5e0!3m2!1sen!2sin!4v1797588501067!5m2!1sen!2sin",

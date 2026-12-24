@@ -25,7 +25,7 @@ const channels = [
   {
     Icon: FiClock,
     label: "Business Hours",
-    value: "Mon – Sun · 9:00 AM – 8:00 PM",
+    value: "Mon – Sun · 10:00 AM – 8:00 PM",
     href: null,
   },
 ];
