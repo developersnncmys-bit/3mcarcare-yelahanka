@@ -11,13 +11,13 @@ const studios = [
   <>
     3M Car Care Studio
     <br />
-    Besides State Bank of Hyderabad
+    12th A, 1926 Cross, 8th Main Road
     <br />
-    No. 991 & 992, 5th Main Rd
+    Judicial Layout
     <br />
-    7th Sector, Judicial Layout
+    Yelahanka, Bengaluru
     <br />
-    Bengaluru, Karnataka - 560034
+    Karnataka - 560065
   </>
 ),
     phone: "+91 99453 59966",

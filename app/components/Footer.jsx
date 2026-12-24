@@ -84,7 +84,9 @@ export default function Footer() {
             <li>
               <FiMapPin className="footer-icon" />
               <Link href="https://maps.app.goo.gl/mqtbsL6M7hdcKMky9" target="_blank" rel="noopener noreferrer">
-                Yelahanka, Bengaluru
+                12th A, 1926 Cross, 8th Main Road,<br />
+                Judicial Layout, Yelahanka,<br />
+                Bengaluru, Karnataka 560065
               </Link>
             </li>
           </ul>
