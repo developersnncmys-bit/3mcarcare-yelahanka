@@ -112,7 +112,7 @@
   margin: 0 auto;
   padding: 0 0;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   gap: 20px;
   color: #7a7a7a;

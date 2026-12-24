@@ -110,17 +110,6 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="footer-bottom-inner">
           <p>&copy; 2026 3M Car Care Studio. All Rights Reserved.</p>
-          <p className="footer-credit">
-            Developed by{" "}
-            <a
-              href="https://www.nakshatranamahacreations.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Nakshatra Namaha Creations
-            </a>
-          </p>
-          
         </div>
       </div>
     </footer>
