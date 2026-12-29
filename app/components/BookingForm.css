@@ -53,7 +53,7 @@
 }
 
 /* ==============================
-   LEFT — DARK HERO
+   LEFT - DARK HERO
 ================================= */
 .bf-hero {
   position: relative;
@@ -157,7 +157,7 @@
 }
 
 /* ==============================
-   RIGHT — FORM BODY
+   RIGHT - FORM BODY
 ================================= */
 .bf-body {
   padding: 44px 40px;
@@ -312,7 +312,7 @@
   border-radius: 10px;
 }
 
-/* Submit — full-width red bar */
+/* Submit - full-width red bar */
 .bf-submit {
   margin-top: 8px;
   display: inline-flex;

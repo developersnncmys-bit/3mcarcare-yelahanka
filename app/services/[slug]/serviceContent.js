@@ -17,12 +17,12 @@ export const serviceContent = {
       titleAccent: "for Your Car in Yelahanka",
       tagline: "Protect Your Car's Paint the Professional Way",
       subtitle:
-        "Professionally installed paint protection film keeps your vehicle's painted surfaces better protected from stone chips, minor scratches and everyday road exposure — with 3M paint protection film applied at our Yelahanka studio.",
+        "Professionally installed paint protection film keeps your vehicle's painted surfaces better protected from stone chips, minor scratches and everyday road exposure - with 3M paint protection film applied at our Yelahanka studio.",
       breadcrumb: "Paint Protection Film",
     },
     intro: {
       title: "Reliable Paint Protection Film in Yelahanka",
-      body: "Looking for a reliable paint protection film bangalore residents can trust for their vehicles? Our 3M paint protection film service focuses on preserving the painted surface of your car with a professionally installed, nearly invisible protective layer. Paint protection film — commonly known as PPF — creates a barrier against everyday exposure such as stone chips, minor scratches, insect residue and road contaminants. Ppf coating in bangalore is often chosen by car owners who want to keep their vehicle's paintwork looking fresh for longer. When customers evaluate paint protection film bangalore options, they usually prioritise material quality, installer experience and the overall finish — all areas where our 3M paint protection film service focuses, so you get a dependable ppf for car outcome.",
+      body: "Looking for a reliable paint protection film bangalore residents can trust for their vehicles? Our 3M paint protection film service focuses on preserving the painted surface of your car with a professionally installed, nearly invisible protective layer. Paint protection film - commonly known as PPF - creates a barrier against everyday exposure such as stone chips, minor scratches, insect residue and road contaminants. Ppf coating in bangalore is often chosen by car owners who want to keep their vehicle's paintwork looking fresh for longer. When customers evaluate paint protection film bangalore options, they usually prioritise material quality, installer experience and the overall finish - all areas where our 3M paint protection film service focuses, so you get a dependable ppf for car outcome.",
     },
     sections: [
       {
@@ -39,7 +39,7 @@ export const serviceContent = {
       },
       {
         title: "Our Studio",
-        body: "We offer 3M paint protection film installation at our Yelahanka studio. For customers looking for paint protection film bangalore-wide, our locations are conveniently accessible for drivers across the city. Ppf coating in bangalore is one of our most requested services, and our trained team inspects your vehicle, prepares the painted surface and installs the paint protection film with attention to detail. Book a slot to discuss the right ppf for car package for your driving needs — whether you want a partial ppf for car job on high-impact panels or a complete paint protection film bangalore installation covering the full body.",
+        body: "We offer 3M paint protection film installation at our Yelahanka studio. For customers looking for paint protection film bangalore-wide, our locations are conveniently accessible for drivers across the city. Ppf coating in bangalore is one of our most requested services, and our trained team inspects your vehicle, prepares the painted surface and installs the paint protection film with attention to detail. Book a slot to discuss the right ppf for car package for your driving needs - whether you want a partial ppf for car job on high-impact panels or a complete paint protection film bangalore installation covering the full body.",
       },
     ],
     productRange: [
@@ -133,7 +133,7 @@ export const serviceContent = {
       },
       {
         q: "What is the difference between PPF and ceramic coating?",
-        a: "Paint protection film creates a physical protective layer over the vehicle's painted surface, while ceramic coating focuses on gloss and hydrophobic performance. Ppf for car applications are chosen when the priority is scratch and stone-chip protection. Many customers combine both — 3M paint protection film on high-impact panels and ceramic coating on the rest.",
+        a: "Paint protection film creates a physical protective layer over the vehicle's painted surface, while ceramic coating focuses on gloss and hydrophobic performance. Ppf for car applications are chosen when the priority is scratch and stone-chip protection. Many customers combine both - 3M paint protection film on high-impact panels and ceramic coating on the rest.",
       },
       {
         q: "How long does a paint protection film installation take?",
@@ -161,7 +161,7 @@ export const serviceContent = {
       titleAccent: "for a Deeper, Refined Finish",
       tagline: "Enhance Gloss. Simplify Maintenance.",
       subtitle:
-        "Professionally applied 3M graphene coating enhances your vehicle's painted surfaces with a smooth, premium appearance and makes routine exterior maintenance more convenient — at our Yelahanka studio.",
+        "Professionally applied 3M graphene coating enhances your vehicle's painted surfaces with a smooth, premium appearance and makes routine exterior maintenance more convenient - at our Yelahanka studio.",
       breadcrumb: "Graphene Coating",
     },
     intro: {
@@ -205,7 +205,7 @@ export const serviceContent = {
     ],
     features: [
       "Deep, glass-like gloss finish",
-      "Hydrophobic — water beads and rolls off",
+      "Hydrophobic - water beads and rolls off",
       "Dual-layer application for maximum protection",
       "3 free topcoats included with package",
       "4-year warranty backed by 3M",
@@ -255,7 +255,7 @@ export const serviceContent = {
       titleAccent: "for a Lasting, Glossy Finish",
       tagline: "Make the Gloss Last Longer",
       subtitle:
-        "Enhance your vehicle's painted surfaces with professionally applied 3M ceramic coating. Our 3M ceramic coating for cars delivers a premium gloss, hydrophobic behaviour and easier routine maintenance — at our Yelahanka studio.",
+        "Enhance your vehicle's painted surfaces with professionally applied 3M ceramic coating. Our 3M ceramic coating for cars delivers a premium gloss, hydrophobic behaviour and easier routine maintenance - at our Yelahanka studio.",
       breadcrumb: "Ceramic Coating",
     },
     intro: {
@@ -265,7 +265,7 @@ export const serviceContent = {
     sections: [
       {
         title: "What Ceramic Coating Does for Your Car",
-        body: "Ceramic coating creates a hard, glass-like protective layer that bonds with the clear coat of your vehicle. Once cured, 3M ceramic coating adds gloss, water repellency and easier cleaning. 3M ceramic coating for cars also helps reduce the impact of water spots, dust and light chemical contaminants. If you value a cleaner exterior and a richer finish, ceramic coating is a strong option — and our team applies 3M ceramic coating with a structured, panel-by-panel process.",
+        body: "Ceramic coating creates a hard, glass-like protective layer that bonds with the clear coat of your vehicle. Once cured, 3M ceramic coating adds gloss, water repellency and easier cleaning. 3M ceramic coating for cars also helps reduce the impact of water spots, dust and light chemical contaminants. If you value a cleaner exterior and a richer finish, ceramic coating is a strong option - and our team applies 3M ceramic coating with a structured, panel-by-panel process.",
       },
       {
         title: "Why 3M Ceramic Coating for Cars",
@@ -318,7 +318,7 @@ export const serviceContent = {
     ],
     features: [
       "Premium glossy finish",
-      "Hydrophobic — water beads and rolls off",
+      "Hydrophobic - water beads and rolls off",
       "Panel-by-panel application by trained technicians",
       "Reduced water spotting and dust buildup",
       "Chemical resistance against road salt and acid rain",
@@ -368,17 +368,17 @@ export const serviceContent = {
       titleAccent: "& Interior Cleaning",
       tagline: "Bring Back the Fresh-Car Feel",
       subtitle:
-        "Professional 3M car detailing focused on the areas you use every day — from cabin surfaces to exterior paint. Our car interior cleaning and 3M car care interior cleaning services help restore a clean, well-maintained feel to your vehicle.",
+        "Professional 3M car detailing focused on the areas you use every day - from cabin surfaces to exterior paint. Our car interior cleaning and 3M car care interior cleaning services help restore a clean, well-maintained feel to your vehicle.",
       breadcrumb: "Car Detailing",
     },
     intro: {
       title: "Complete Car Interior Cleaning & 3M Car Detailing",
-      body: "Daily use leaves behind dust, stains, food particles, spills and general grime inside your vehicle. Professional car interior cleaning is one of the most requested services at our studios, and our 3M car detailing package is designed to restore the fresh feel of your car both inside and out. Auto interior cleaning is not just about vacuuming — it covers seats, dashboards, panels, floor mats, roof lining and hard-to-reach cabin areas. Our 3M car care interior cleaning process follows a structured approach so nothing is missed, and every 3M car detailing job is customised to the condition of your vehicle.",
+      body: "Daily use leaves behind dust, stains, food particles, spills and general grime inside your vehicle. Professional car interior cleaning is one of the most requested services at our studios, and our 3M car detailing package is designed to restore the fresh feel of your car both inside and out. Auto interior cleaning is not just about vacuuming - it covers seats, dashboards, panels, floor mats, roof lining and hard-to-reach cabin areas. Our 3M car care interior cleaning process follows a structured approach so nothing is missed, and every 3M car detailing job is customised to the condition of your vehicle.",
     },
     sections: [
       {
         title: "What Car Interior Cleaning Involves",
-        body: "A thorough car interior cleaning starts with removing loose items and thoroughly vacuuming the cabin — including under seats, between seat rails and inside storage pockets. Auto interior cleaning then extends to surface cleaning of the dashboard, centre console, door panels and steering wheel. Our 3M car care interior cleaning process uses appropriate cleaning products for fabric, leather, plastic and vinyl surfaces, so the interior is cleaned without damaging the finish. When you choose 3M car detailing, this level of attention is applied to every accessible area of the cabin.",
+        body: "A thorough car interior cleaning starts with removing loose items and thoroughly vacuuming the cabin - including under seats, between seat rails and inside storage pockets. Auto interior cleaning then extends to surface cleaning of the dashboard, centre console, door panels and steering wheel. Our 3M car care interior cleaning process uses appropriate cleaning products for fabric, leather, plastic and vinyl surfaces, so the interior is cleaned without damaging the finish. When you choose 3M car detailing, this level of attention is applied to every accessible area of the cabin.",
       },
       {
         title: "Exterior Detailing With 3M Care",
@@ -411,7 +411,7 @@ export const serviceContent = {
       },
       {
         q: "Is auto interior cleaning safe for all cabin materials?",
-        a: "Yes. Our auto interior cleaning uses appropriate products for each surface — fabric, leather, plastic and vinyl. Our 3M car care interior cleaning process is designed to clean thoroughly without damaging the finish of your cabin materials.",
+        a: "Yes. Our auto interior cleaning uses appropriate products for each surface - fabric, leather, plastic and vinyl. Our 3M car care interior cleaning process is designed to clean thoroughly without damaging the finish of your cabin materials.",
       },
       {
         q: "How long does a full 3M car detailing session take?",
@@ -442,12 +442,12 @@ export const serviceContent = {
       titleAccent: "in Yelahanka",
       tagline: "Make Every Drive More Comfortable",
       subtitle:
-        "Professionally installed 3M sun control film for car applications helps manage heat and glare entering through the windows — with a clean, premium appearance. Available at our Yelahanka studio.",
+        "Professionally installed 3M sun control film for car applications helps manage heat and glare entering through the windows - with a clean, premium appearance. Available at our Yelahanka studio.",
       breadcrumb: "Sun Control Film",
     },
     intro: {
       title: "Premium Sun Control Film for Car",
-      body: "Bangalore's climate makes cabin comfort a serious consideration for car owners. Our sun control film for car service is designed to help manage the heat and sunlight that enters through your vehicle's windows. 3M sun control film for car applications is a widely trusted option because of its consistent quality and clean appearance. Sun films are chosen not just for comfort — they also give the vehicle a more refined look. Whether you drive daily or use your car on weekends, professionally installed sun films can meaningfully improve your driving experience.",
+      body: "Bangalore's climate makes cabin comfort a serious consideration for car owners. Our sun control film for car service is designed to help manage the heat and sunlight that enters through your vehicle's windows. 3M sun control film for car applications is a widely trusted option because of its consistent quality and clean appearance. Sun films are chosen not just for comfort - they also give the vehicle a more refined look. Whether you drive daily or use your car on weekends, professionally installed sun films can meaningfully improve your driving experience.",
     },
     sections: [
       {
@@ -456,11 +456,11 @@ export const serviceContent = {
       },
       {
         title: "The Difference With 3M Sun Films",
-        body: "Not all sun films are created equal. Low-quality films may fade, bubble or peel over time. 3M sun control film for car applications uses advanced material technology, which is why 3M has become a preferred choice for premium car owners looking for reliable sun films. Choosing sun control film for car applications from a certified studio ensures the film is stored correctly, cut precisely and installed with attention to detail — an important factor in how long the sun films will last on your vehicle.",
+        body: "Not all sun films are created equal. Low-quality films may fade, bubble or peel over time. 3M sun control film for car applications uses advanced material technology, which is why 3M has become a preferred choice for premium car owners looking for reliable sun films. Choosing sun control film for car applications from a certified studio ensures the film is stored correctly, cut precisely and installed with attention to detail - an important factor in how long the sun films will last on your vehicle.",
       },
       {
         title: "Installation at Our Studios",
-        body: "Installing sun films correctly requires proper preparation, a clean workspace and trained hands. Our team measures each window, cuts the 3M sun control film for car specification you've chosen and installs it with care. Sun films that are installed poorly often show bubbles, edges lifting or uneven appearance — avoidable when 3M sun control film for car applications are handled by trained professionals. Book a slot at our Yelahanka studio to plan your installation.",
+        body: "Installing sun films correctly requires proper preparation, a clean workspace and trained hands. Our team measures each window, cuts the 3M sun control film for car specification you've chosen and installs it with care. Sun films that are installed poorly often show bubbles, edges lifting or uneven appearance - avoidable when 3M sun control film for car applications are handled by trained professionals. Book a slot at our Yelahanka studio to plan your installation.",
       },
       {
         title: "Choosing the Right Sun Films",
@@ -485,7 +485,7 @@ export const serviceContent = {
       },
       {
         q: "Do sun films really help with heat?",
-        a: "Yes. Good-quality sun films — especially 3M sun control film for car applications — help reject a meaningful amount of solar heat, improving cabin comfort. The exact heat rejection depends on the specification of the sun control film for car you choose.",
+        a: "Yes. Good-quality sun films - especially 3M sun control film for car applications - help reject a meaningful amount of solar heat, improving cabin comfort. The exact heat rejection depends on the specification of the sun control film for car you choose.",
       },
       {
         q: "Are sun films for cars legal in India?",
@@ -516,21 +516,21 @@ export const serviceContent = {
       titleAccent: "for Your Vehicle",
       tagline: "Protect the Areas You Don't Always See",
       subtitle:
-        "3M anti corrosion treatment provides additional protection for your vehicle's underbody and vulnerable panels. Professional anti rust coating for cars — available at our Yelahanka studio.",
+        "3M anti corrosion treatment provides additional protection for your vehicle's underbody and vulnerable panels. Professional anti rust coating for cars - available at our Yelahanka studio.",
       breadcrumb: "Anti-Corrosion Treatment",
     },
     intro: {
       title: "Professional 3M Anti Corrosion Treatment",
-      body: "Your vehicle's underbody regularly encounters water, mud, moisture and challenging road conditions — yet it's an area that most owners never see. That's exactly why 3M anti corrosion treatment matters. Our anti rust coating for cars is designed to add a protective layer to vulnerable areas of the vehicle. Whether you drive through waterlogged roads during monsoon or park outdoors regularly, 3M anti corrosion treatment helps address one of the most commonly overlooked aspects of long-term car care. Anti rust coating for cars is particularly valuable for owners planning to keep their vehicle for years.",
+      body: "Your vehicle's underbody regularly encounters water, mud, moisture and challenging road conditions - yet it's an area that most owners never see. That's exactly why 3M anti corrosion treatment matters. Our anti rust coating for cars is designed to add a protective layer to vulnerable areas of the vehicle. Whether you drive through waterlogged roads during monsoon or park outdoors regularly, 3M anti corrosion treatment helps address one of the most commonly overlooked aspects of long-term car care. Anti rust coating for cars is particularly valuable for owners planning to keep their vehicle for years.",
     },
     sections: [
       {
         title: "Why Anti Rust Coating for Cars Matters",
-        body: "Corrosion often starts in areas you cannot easily inspect — the underbody, wheel arches, chassis members and inside doors. Once rust starts, it can spread and become expensive to repair. Anti rust coating for cars adds a barrier layer that helps reduce direct contact between metal and moisture. 3M anti corrosion treatment is applied to the areas that are most exposed to water, dirt and salt, giving your vehicle an added line of defence. Anti rust coating for cars is a preventive service — it's much easier and more cost-effective than dealing with corrosion later.",
+        body: "Corrosion often starts in areas you cannot easily inspect - the underbody, wheel arches, chassis members and inside doors. Once rust starts, it can spread and become expensive to repair. Anti rust coating for cars adds a barrier layer that helps reduce direct contact between metal and moisture. 3M anti corrosion treatment is applied to the areas that are most exposed to water, dirt and salt, giving your vehicle an added line of defence. Anti rust coating for cars is a preventive service - it's much easier and more cost-effective than dealing with corrosion later.",
       },
       {
         title: "The 3M Anti Corrosion Treatment Process",
-        body: "3M anti corrosion treatment starts with a thorough underbody wash to remove existing dirt and grime. The vehicle is then dried, inspected and prepared for application. Our team applies the anti rust coating for cars evenly across the target areas, allowing it to cure properly before the vehicle is returned. Because 3M anti corrosion treatment involves working on the underside of the car, it's important that the service is done at a properly equipped studio — which is why we offer this service at our Yelahanka location.",
+        body: "3M anti corrosion treatment starts with a thorough underbody wash to remove existing dirt and grime. The vehicle is then dried, inspected and prepared for application. Our team applies the anti rust coating for cars evenly across the target areas, allowing it to cure properly before the vehicle is returned. Because 3M anti corrosion treatment involves working on the underside of the car, it's important that the service is done at a properly equipped studio - which is why we offer this service at our Yelahanka location.",
       },
       {
         title: "Who Should Consider Anti Rust Coating for Cars",
@@ -538,7 +538,7 @@ export const serviceContent = {
       },
       {
         title: "Book Anti Corrosion Treatment in Yelahanka",
-        body: "If you're looking to book 3M anti corrosion treatment in Bangalore, our team at Yelahanka can help. We inspect your vehicle, discuss the areas to be treated and provide a clear plan for the anti rust coating for cars service. Because 3M anti corrosion treatment is a preventive investment, it's a good idea to have a walkthrough with our team before committing — so you understand exactly what anti rust coating for cars covers.",
+        body: "If you're looking to book 3M anti corrosion treatment in Bangalore, our team at Yelahanka can help. We inspect your vehicle, discuss the areas to be treated and provide a clear plan for the anti rust coating for cars service. Because 3M anti corrosion treatment is a preventive investment, it's a good idea to have a walkthrough with our team before committing - so you understand exactly what anti rust coating for cars covers.",
       },
     ],
     features: [
@@ -595,12 +595,12 @@ export const serviceContent = {
     },
     intro: {
       title: "Custom Styling With 3M Car Wraps",
-      body: "Want to transform the look of your vehicle without changing the paint? 3M car wraps let you personalise the exterior with a wide range of finishes, colours and textures. An automotive wrap is a professionally installed film applied over your car's paint — it allows you to change the look now and revert later if you want. Whether you want a bold matte finish, a glossy accent or a specialty look, 3M car wraps give you creative flexibility. Choosing a certified studio for your automotive wrap is important because material quality, cutting and installation all affect the final finish.",
+      body: "Want to transform the look of your vehicle without changing the paint? 3M car wraps let you personalise the exterior with a wide range of finishes, colours and textures. An automotive wrap is a professionally installed film applied over your car's paint - it allows you to change the look now and revert later if you want. Whether you want a bold matte finish, a glossy accent or a specialty look, 3M car wraps give you creative flexibility. Choosing a certified studio for your automotive wrap is important because material quality, cutting and installation all affect the final finish.",
     },
     sections: [
       {
         title: "Types of Automotive Wrap Finishes",
-        body: "3M car wraps are available in a wide range of finishes, including matte, satin, gloss, metallic and specialty textures. An automotive wrap can cover the entire vehicle or just specific panels — such as the roof, bonnet or mirrors — for a two-tone effect. Full-body automotive wrap projects are a popular choice for owners looking for a dramatic change, while partial 3M car wraps are ideal for subtle styling. Our team can walk you through the current 3M car wraps colour range to help you pick a finish that matches your style.",
+        body: "3M car wraps are available in a wide range of finishes, including matte, satin, gloss, metallic and specialty textures. An automotive wrap can cover the entire vehicle or just specific panels - such as the roof, bonnet or mirrors - for a two-tone effect. Full-body automotive wrap projects are a popular choice for owners looking for a dramatic change, while partial 3M car wraps are ideal for subtle styling. Our team can walk you through the current 3M car wraps colour range to help you pick a finish that matches your style.",
       },
       {
         title: "Why Choose 3M Car Wraps",
@@ -608,11 +608,11 @@ export const serviceContent = {
       },
       {
         title: "The Automotive Wrap Installation Process",
-        body: "Installing an automotive wrap is a detailed process that starts with an exterior wash, decontamination and inspection. The vehicle is then dried thoroughly, and each panel is measured before cutting the 3M car wraps material. Our team applies the automotive wrap section-by-section, working carefully around body lines, curves and openings. A well-installed automotive wrap should look clean and factory-tight — which is why professional application matters when working with 3M car wraps.",
+        body: "Installing an automotive wrap is a detailed process that starts with an exterior wash, decontamination and inspection. The vehicle is then dried thoroughly, and each panel is measured before cutting the 3M car wraps material. Our team applies the automotive wrap section-by-section, working carefully around body lines, curves and openings. A well-installed automotive wrap should look clean and factory-tight - which is why professional application matters when working with 3M car wraps.",
       },
       {
         title: "Care and Longevity of Car Wraps",
-        body: "3M car wraps are designed to last several years when installed and maintained correctly. To preserve the appearance of the automotive wrap, hand washing with pH-neutral shampoo is recommended over automated brush washes. Avoid high-pressure water directly on wrap edges, and dry the vehicle gently with microfibre. When it's time for a change, 3M car wraps can typically be removed cleanly — one of the biggest advantages of choosing an automotive wrap over repainting your vehicle.",
+        body: "3M car wraps are designed to last several years when installed and maintained correctly. To preserve the appearance of the automotive wrap, hand washing with pH-neutral shampoo is recommended over automated brush washes. Avoid high-pressure water directly on wrap edges, and dry the vehicle gently with microfibre. When it's time for a change, 3M car wraps can typically be removed cleanly - one of the biggest advantages of choosing an automotive wrap over repainting your vehicle.",
       },
     ],
     features: [
@@ -665,17 +665,17 @@ export const serviceContent = {
       titleAccent: "for Cars Parked Long Hours",
       tagline: "Keep Rodents Away from Your Car",
       subtitle:
-        "3M rodent repellent treatment is a preventive service designed to help deter rodents from your parked vehicle — reducing the risk of damage to wiring, insulation and cabin components at our Yelahanka studio.",
+        "3M rodent repellent treatment is a preventive service designed to help deter rodents from your parked vehicle - reducing the risk of damage to wiring, insulation and cabin components at our Yelahanka studio.",
       breadcrumb: "Rodent Repellent Treatment",
     },
     intro: {
       title: "Professional 3M Rodent Repellent Treatment",
-      body: "Cars that spend long hours in basements, driveways or covered parking are exposed to a common but overlooked risk — rodents. Rats and mice are drawn to the warmth of the engine bay and the shelter of enclosed cabins, and can chew through wiring harnesses, insulation and soft interior components in a matter of days. Our 3M rodent repellent treatment is a preventive service designed to help deter rodents from settling in your vehicle. 3M rodent repellent treatment applies a specialised deterrent to key areas of the vehicle where rodents typically enter and nest, giving car owners an added layer of confidence when the car is parked for extended periods. When you book 3M rodent repellent treatment at a professional studio, you're taking a practical step to reduce the risk of expensive rodent-related repairs.",
+      body: "Cars that spend long hours in basements, driveways or covered parking are exposed to a common but overlooked risk - rodents. Rats and mice are drawn to the warmth of the engine bay and the shelter of enclosed cabins, and can chew through wiring harnesses, insulation and soft interior components in a matter of days. Our 3M rodent repellent treatment is a preventive service designed to help deter rodents from settling in your vehicle. 3M rodent repellent treatment applies a specialised deterrent to key areas of the vehicle where rodents typically enter and nest, giving car owners an added layer of confidence when the car is parked for extended periods. When you book 3M rodent repellent treatment at a professional studio, you're taking a practical step to reduce the risk of expensive rodent-related repairs.",
     },
     sections: [
       {
         title: "What 3M Rodent Repellent Treatment Involves",
-        body: "3M rodent repellent treatment is a targeted application of a specialised deterrent across the engine bay, wiring harness zones and other areas of the vehicle that rodents tend to explore. The service starts with an inspection to identify high-risk areas — around the firewall, under the bonnet, along cable runs and near the cabin filter housing. Our team then applies the 3M rodent repellent treatment carefully so it stays effective without interfering with your vehicle's regular operation. Every 3M rodent repellent treatment session is planned around your specific car's layout, so coverage is thorough where it matters most.",
+        body: "3M rodent repellent treatment is a targeted application of a specialised deterrent across the engine bay, wiring harness zones and other areas of the vehicle that rodents tend to explore. The service starts with an inspection to identify high-risk areas - around the firewall, under the bonnet, along cable runs and near the cabin filter housing. Our team then applies the 3M rodent repellent treatment carefully so it stays effective without interfering with your vehicle's regular operation. Every 3M rodent repellent treatment session is planned around your specific car's layout, so coverage is thorough where it matters most.",
       },
       {
         title: "Why Choose 3M Rodent Repellent Treatment",
@@ -700,7 +700,7 @@ export const serviceContent = {
     faqs: [
       {
         q: "How does 3M rodent repellent treatment work?",
-        a: "3M rodent repellent treatment applies a specialised deterrent to areas of the vehicle that rodents typically enter and nest — such as the engine bay and wiring zones. The deterrent helps make these areas less attractive to rodents, reducing the likelihood of them settling in your car.",
+        a: "3M rodent repellent treatment applies a specialised deterrent to areas of the vehicle that rodents typically enter and nest - such as the engine bay and wiring zones. The deterrent helps make these areas less attractive to rodents, reducing the likelihood of them settling in your car.",
       },
       {
         q: "How long does 3M rodent repellent treatment last?",
@@ -712,7 +712,7 @@ export const serviceContent = {
       },
       {
         q: "Will 3M rodent repellent treatment fix existing rodent damage?",
-        a: "3M rodent repellent treatment is a preventive service — it helps deter future rodent activity but does not repair existing damage. If your car already has chewed wiring or nesting material, we recommend having those addressed first and then applying 3M rodent repellent treatment as a preventive step.",
+        a: "3M rodent repellent treatment is a preventive service - it helps deter future rodent activity but does not repair existing damage. If your car already has chewed wiring or nesting material, we recommend having those addressed first and then applying 3M rodent repellent treatment as a preventive step.",
       },
       {
         q: "How long does a 3M rodent repellent treatment session take?",
@@ -741,21 +741,21 @@ export const serviceContent = {
       titleAccent: "for a Fresh, Clean Cabin",
       tagline: "Refresh the Cabin You Sit In Every Day",
       subtitle:
-        "3M car interior cleaning gives your cabin a deep, professional clean — removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our Yelahanka studio.",
+        "3M car interior cleaning gives your cabin a deep, professional clean - removing dust, stains and unwanted odours while refreshing interior surfaces. Available at our Yelahanka studio.",
       breadcrumb: "Car Interior Cleaning",
     },
     intro: {
       title: "Deep 3M Car Interior Cleaning",
-      body: "The cabin is the part of your car you spend the most time in — yet it's often the first place to show signs of daily use. Our 3M car interior cleaning service is a focused deep-clean of the cabin, covering seats, dashboard, panels, roof lining, floor and hard-to-reach areas. Car interior cleaning goes well beyond a routine vacuum — it treats the interior as an environment that deserves the same care as the exterior. 3M car interior cleaning uses appropriate cleaning products for each surface type, so fabric, leather, plastic and vinyl are all cleaned without damage. Whether your car sees heavy family use or long daily commutes, 3M car interior cleaning helps restore the fresh, well-kept feel you had when the vehicle was new.",
+      body: "The cabin is the part of your car you spend the most time in - yet it's often the first place to show signs of daily use. Our 3M car interior cleaning service is a focused deep-clean of the cabin, covering seats, dashboard, panels, roof lining, floor and hard-to-reach areas. Car interior cleaning goes well beyond a routine vacuum - it treats the interior as an environment that deserves the same care as the exterior. 3M car interior cleaning uses appropriate cleaning products for each surface type, so fabric, leather, plastic and vinyl are all cleaned without damage. Whether your car sees heavy family use or long daily commutes, 3M car interior cleaning helps restore the fresh, well-kept feel you had when the vehicle was new.",
     },
     sections: [
       {
         title: "What 3M Car Interior Cleaning Covers",
-        body: "3M car interior cleaning starts with removing loose items and thorough vacuuming — under seats, between seat rails and inside every storage pocket. Car interior cleaning then moves to surface cleaning: dashboard, centre console, door panels, steering wheel, gear shifter and switchgear. Fabric seats are shampooed where required, leather seats are cleaned with appropriate conditioner, and mats are cleaned separately. 3M car interior cleaning also includes attention to the roof lining, pillars and floor carpet, so the cabin gets a complete refresh rather than a surface wipe.",
+        body: "3M car interior cleaning starts with removing loose items and thorough vacuuming - under seats, between seat rails and inside every storage pocket. Car interior cleaning then moves to surface cleaning: dashboard, centre console, door panels, steering wheel, gear shifter and switchgear. Fabric seats are shampooed where required, leather seats are cleaned with appropriate conditioner, and mats are cleaned separately. 3M car interior cleaning also includes attention to the roof lining, pillars and floor carpet, so the cabin gets a complete refresh rather than a surface wipe.",
       },
       {
         title: "Odour Management and Cabin Refresh",
-        body: "Over time, cabins can develop lingering odours from food spills, damp mats, pets or long hours of use. Our 3M car interior cleaning process addresses these at source — by cleaning the affected surfaces rather than masking the smell. Car interior cleaning includes attention to fabric surfaces, floor carpet and other areas that trap odours. After a 3M car interior cleaning session, the cabin feels noticeably fresher and cleaner. For owners with kids or pets, regular car interior cleaning is one of the best ways to maintain cabin hygiene.",
+        body: "Over time, cabins can develop lingering odours from food spills, damp mats, pets or long hours of use. Our 3M car interior cleaning process addresses these at source - by cleaning the affected surfaces rather than masking the smell. Car interior cleaning includes attention to fabric surfaces, floor carpet and other areas that trap odours. After a 3M car interior cleaning session, the cabin feels noticeably fresher and cleaner. For owners with kids or pets, regular car interior cleaning is one of the best ways to maintain cabin hygiene.",
       },
       {
         title: "Why Professional Car Interior Cleaning",
@@ -763,7 +763,7 @@ export const serviceContent = {
       },
       {
         title: "Book at Our Yelahanka Studio",
-        body: "3M car interior cleaning is available at our Yelahanka studio. Our team walks you through the current cabin condition and suggests the right level of car interior cleaning for your vehicle — from a focused refresh to a full deep-clean. Because 3M car interior cleaning is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
+        body: "3M car interior cleaning is available at our Yelahanka studio. Our team walks you through the current cabin condition and suggests the right level of car interior cleaning for your vehicle - from a focused refresh to a full deep-clean. Because 3M car interior cleaning is a multi-hour service, we recommend booking a slot in advance so we can plan the visit around your schedule.",
       },
     ],
     features: [
@@ -805,7 +805,7 @@ export const serviceContent = {
     metaTitle:
       "3M Nomad Mats for Cars | Custom-Fit Car Mats",
     metaDescription:
-      "3M Nomad Mats at Yelahanka — practical everyday floor protection that traps dirt and debris while complementing a well-kept car interior.",
+      "3M Nomad Mats at Yelahanka - practical everyday floor protection that traps dirt and debris while complementing a well-kept car interior.",
     canonical: "https://3mcarcarestudiohsr.com/services/car-mats",
     image: "/images/mats-car.png",
     category: "Interior",
@@ -815,12 +815,12 @@ export const serviceContent = {
       titleAccent: "for Everyday Interior Protection",
       tagline: "Practical Protection for Your Cabin Floor",
       subtitle:
-        "3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring — designed for everyday practical protection at our Yelahanka studio.",
+        "3M Nomad Mats help trap dirt and debris before it spreads across your vehicle flooring - designed for everyday practical protection at our Yelahanka studio.",
       breadcrumb: "Car Mats",
     },
     intro: {
       title: "3M Nomad Mats for Your Car",
-      body: "Dust, mud and everyday dirt often enter your car on the soles of your footwear. 3M Nomad Mats are designed to trap this debris at the entry point before it spreads across the cabin. Our range of 3M Nomad Mats is built for daily practical use — they're easy to clean, hold dirt effectively and complement a well-maintained interior. Whether you drive in urban Bangalore traffic or take your car outdoors regularly, 3M Nomad Mats give you a simple, effective way to keep the cabin floor cleaner between cleaning sessions.",
+      body: "Dust, mud and everyday dirt often enter your car on the soles of your footwear. 3M Nomad Mats are designed to trap this debris at the entry point before it spreads across the cabin. Our range of 3M Nomad Mats is built for daily practical use - they're easy to clean, hold dirt effectively and complement a well-maintained interior. Whether you drive in urban Bangalore traffic or take your car outdoors regularly, 3M Nomad Mats give you a simple, effective way to keep the cabin floor cleaner between cleaning sessions.",
     },
     sections: [
       {
@@ -837,7 +837,7 @@ export const serviceContent = {
       },
       {
         title: "Available at Our Yelahanka Studio",
-        body: "3M Nomad Mats are available at our Yelahanka studio. Our team can help you pick the right specification for your car and answer any questions on care and maintenance. If you're combining 3M Nomad Mats with other services — such as interior cleaning or detailing — we can coordinate the visit so everything is completed in a single appointment.",
+        body: "3M Nomad Mats are available at our Yelahanka studio. Our team can help you pick the right specification for your car and answer any questions on care and maintenance. If you're combining 3M Nomad Mats with other services - such as interior cleaning or detailing - we can coordinate the visit so everything is completed in a single appointment.",
       },
     ],
     features: [

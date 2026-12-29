@@ -43,7 +43,7 @@ export default function AboutHero() {
         <p className="about-hero-subtitle">
           3M Car Care Studio in Yelahanka is a certified automotive care centre backed by 3M's trusted product range and over 100 years of global innovation in materials science and automotive solutions.
         </p>
-        <p className="about-hero-subtitle">We offer professional-grade protection, detailing and styling services — from Paint Protection Film and Ceramic Coatings to Interior Cleaning, Sun Films and more.</p>
+        <p className="about-hero-subtitle">We offer professional-grade protection, detailing and styling services, from Paint Protection Film and Ceramic Coatings to Interior Cleaning, Sun Films and more.</p>
         <p className="about-hero-subtitle">Every service at our Yelahanka studio is delivered using genuine 3M products, applied by trained professionals who follow a disciplined process from preparation to final handover.</p>
 
         <div className="about-hero-ctas">

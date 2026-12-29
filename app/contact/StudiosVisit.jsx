@@ -50,7 +50,7 @@ export default function StudiosVisit() {
               <div className="studio-map">
                 <iframe
                   src={s.mapSrc}
-                  title={`Map — ${s.name}`}
+                  title={`Map - ${s.name}`}
                   width="100%"
                   height="100%"
                   loading="lazy"

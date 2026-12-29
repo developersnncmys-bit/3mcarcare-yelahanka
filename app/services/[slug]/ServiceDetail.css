@@ -355,7 +355,7 @@
 }
 
 /* ==============================
-   INTRO — SPLIT EDITORIAL
+   INTRO - SPLIT EDITORIAL
 ================================= */
 .svd-intro {
   background: #ffffff;
@@ -436,7 +436,7 @@
 }
 
 /* =========================================================
-   SERVICE SHOWCASE — Premium dark cards
+   SERVICE SHOWCASE - Premium dark cards
 ========================================================= */
 .svd-showcase {
   position: relative;
@@ -511,7 +511,7 @@
   line-height: 1.8;
 }
 
-/* ---------- GRID — refined 2-col cards ---------- */
+/* ---------- GRID - refined 2-col cards ---------- */
 .svd-showcase-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -1301,7 +1301,7 @@
 .svd-grph-step-label { font-size: 13px; font-weight: 600; color: #333; }
 
 /* ==============================
-   RESPONSIVE — NEW SECTIONS
+   RESPONSIVE - NEW SECTIONS
 ================================= */
 @media (max-width: 900px) {
   .svd-ppf-range-grid { grid-template-columns: repeat(2, 1fr); }

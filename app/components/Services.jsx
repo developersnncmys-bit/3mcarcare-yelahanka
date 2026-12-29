@@ -114,7 +114,7 @@ export default function Services() {
             Complete Car Care Solutions Under One Roof
           </h2>
           <p className="section-subtitle services-subtitle">
-            Professional protection, appearance, comfort and maintenance — all
+            Professional protection, appearance, comfort and maintenance - all
             at Premium 3M Car Care Studio in Yelahanka.
           </p>
         </header>

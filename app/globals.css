@@ -168,7 +168,7 @@ img {
 .btn-outline {
   background: transparent;
   color: var(--ink);
-  border: 1px solid var(--ink);
+  border: 1.5px solid #111;
 }
 
 .btn-outline:hover {

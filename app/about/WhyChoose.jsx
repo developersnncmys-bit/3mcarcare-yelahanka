@@ -5,7 +5,7 @@ const reasons = [
   {
     Icon: FaFlask,
     title: "100+ Years of 3M Science",
-    text: "Every product we use is backed by over a century of 3M research and innovation — not generic alternatives.",
+    text: "Every product we use is backed by over a century of 3M research and innovation - not generic alternatives.",
   },
   {
     Icon: FaMapMarkerAlt,
@@ -20,17 +20,17 @@ const reasons = [
   {
     Icon: FaCar,
     title: "Every Car Brand Covered",
-    text: "From hatchbacks to luxury SUVs — our services are suitable for every make and model on the road.",
+    text: "From hatchbacks to luxury SUVs - our services are suitable for every make and model on the road.",
   },
   {
     Icon: FaShieldAlt,
     title: "Genuine 3M Products Only",
-    text: "We use only certified 3M products — no substitutes, no shortcuts. Your vehicle deserves the real thing.",
+    text: "We use only certified 3M products - no substitutes, no shortcuts. Your vehicle deserves the real thing.",
   },
   {
     Icon: FaCommentDots,
     title: "Transparent at Every Step",
-    text: "We explain the process, the products and the aftercare clearly before we begin — no surprises at handover.",
+    text: "We explain the process, the products and the aftercare clearly before we begin - no surprises at handover.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function WhyChoose() {
           <h2 className="wc-title">Why Choose 3M Car Care Studio?</h2>
           <p className="wc-lede">
             A science-backed approach, genuine products and trained professionals
-            — built on 3M's global legacy, delivered locally in Yelahanka.
+            - built on 3M's global legacy, delivered locally in Yelahanka.
           </p>
         </header>
 

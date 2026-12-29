@@ -58,7 +58,7 @@ export default function Intro() {
 
           <p className="intro-body">
             Our Yelahanka studio provides a complete range of 3M car care
-            services — from Paint Protection Film and Graphene Coating to
+            services - from Paint Protection Film and Graphene Coating to
             ceramic coating, sun control film, detailing, interior cleaning,
             anti-corrosion treatment, wraps and mats. Our trained professionals
             deliver careful, detail-focused workmanship so your vehicle looks

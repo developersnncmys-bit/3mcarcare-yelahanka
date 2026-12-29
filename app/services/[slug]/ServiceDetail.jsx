@@ -143,7 +143,7 @@ export default function ServiceDetail({ service }) {
 
             <p className="svd-showcase-lead">
               Every service is built around precision, transparency and
-              attention to detail — from the first inspection to the final
+              attention to detail - from the first inspection to the final
               handover.
             </p>
           </header>
@@ -215,7 +215,7 @@ export default function ServiceDetail({ service }) {
                 3M PPF <span className="svd-ppf-range-accent">Series Options</span>
               </h2>
               <p className="svd-ppf-range-lead">
-                Four protection levels to match your vehicle and budget — all backed by 3M warranty.
+                Four protection levels to match your vehicle and budget - all backed by 3M warranty.
               </p>
             </header>
             <div className="svd-ppf-range-grid">
@@ -260,7 +260,7 @@ export default function ServiceDetail({ service }) {
                 Protection <span className="svd-ppf-coverage-accent">Packages</span>
               </h2>
               <p className="svd-ppf-coverage-lead">
-                From essential touch-point coverage to whole-car protection — pick what fits your car and driving habits.
+                From essential touch-point coverage to whole-car protection - pick what fits your car and driving habits.
               </p>
             </header>
             <ul className="svd-ppf-cov-list">
@@ -324,7 +324,7 @@ export default function ServiceDetail({ service }) {
                 Choose Your <span className="svd-cer-tiers-accent">Package</span>
               </h2>
               <p className="svd-cer-tiers-lead">
-                3M Ceramic Coating is available in three tiers — from a short-term refresh to long-term protection.
+                3M Ceramic Coating is available in three tiers - from a short-term refresh to long-term protection.
               </p>
             </header>
             <div className="svd-cer-tiers-grid">
@@ -360,7 +360,7 @@ export default function ServiceDetail({ service }) {
                 How We <span className="svd-grph-process-accent">Apply It</span>
               </h2>
               <p className="svd-grph-process-lead">
-                Every 3M Graphene Coating job follows a structured 15-step process — from the first wash to final vehicle handover.
+                Every 3M Graphene Coating job follows a structured 15-step process - from the first wash to final vehicle handover.
               </p>
             </header>
             <ol className="svd-grph-process-grid">

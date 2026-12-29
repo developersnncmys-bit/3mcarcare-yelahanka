@@ -11,7 +11,7 @@ const shots = [
   },
   {
     src: "/images/car-detailing-in-kanakapura-road-complete-interior-and-exterior-guide.webp",
-    alt: "Complete car detailing — interior & exterior, Kanakapura Road",
+    alt: "Complete car detailing - interior & exterior, Kanakapura Road",
     caption: "3M Paint Protection Film",
   },
   {

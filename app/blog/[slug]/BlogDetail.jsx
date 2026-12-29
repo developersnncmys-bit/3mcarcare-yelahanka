@@ -146,7 +146,7 @@ export default function BlogDetail({ post }) {
                 Talk to Our Team About Your Car
               </h3>
               <p className="bd-inline-cta-text">
-                Visit our Yelahanka studio or send an enquiry — we&rsquo;ll
+                Visit our Yelahanka studio or send an enquiry - we&rsquo;ll
                 help you pick the right solution for your vehicle.
               </p>
             </div>

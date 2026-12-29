@@ -4,7 +4,7 @@ const stats = [
   { value: "100,000+", label: "Vehicles Serviced" },
   { value: "75+", label: "Studios Across India" },
   { value: "10M+", label: "Satisfied Customers" },
-  { value: "100+", label: "Years of 3M Innovation" },
+  { value: "10+", label: "Years of 3M Innovation" },
 ];
 
 export default function Stats() {

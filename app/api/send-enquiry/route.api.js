@@ -118,7 +118,7 @@ export async function POST(req) {
       from: `"3M Car Care Studio" <${GMAIL_USER}>`,
       to,
       replyTo: data.email || undefined,
-      subject: `New Enquiry — ${service} (${studioLabel})`,
+      subject: `New Enquiry - ${service} (${studioLabel})`,
       html: buildHtml(data, studioLabel),
       text: [
         `New enquiry (${studioLabel})`,

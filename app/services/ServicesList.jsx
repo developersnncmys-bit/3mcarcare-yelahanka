@@ -57,7 +57,7 @@ const services = [
     tagline: "Fresh-Car Feel, Restored",
     image:
       "/images/car-detailing-in-nagasandra-complete-interior-and-exterior-guide.webp",
-    body: "Focused attention to interior and exterior surfaces — refresh frequently used cabin areas and finishes.",
+    body: "Focused attention to interior and exterior surfaces - refresh frequently used cabin areas and finishes.",
     features: ["Interior refresh", "Exterior clean-up", "Showroom finish"],
   },
   {
@@ -114,7 +114,7 @@ export default function ServicesList() {
           </h2>
           <p className="svl-lede">
             Ten focused services across protection, coating, detailing, comfort
-            and styling — pick what fits your vehicle best.
+            and styling - pick what fits your vehicle best.
           </p>
         </header>
 

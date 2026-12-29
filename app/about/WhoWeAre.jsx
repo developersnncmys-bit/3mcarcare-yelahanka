@@ -1,19 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
-import { FiArrowRight, FiCheck } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
+import { FaFlask, FaMapMarkerAlt, FaCarAlt, FaShieldAlt } from "react-icons/fa";
 import "./WhoWeAre.css";
 
-const whoServices = [
-  { label: "3M Paint Protection Film", slug: "paint-protection-film" },
-  { label: "3M Graphene Coating", slug: "graphene-coating" },
-  { label: "3M Ceramic Coating", slug: "ceramic-coating" },
-  { label: "3M Sun Control Film", slug: "sun-control-film" },
-  { label: "3M Rodent Repellent Treatment", slug: "rodent-repellent-treatment" },
-  { label: "3M Car Detailing", slug: "car-detailing" },
-  { label: "3M Car Interior Cleaning", slug: "car-interior-cleaning" },
-  { label: "3M Anti-Corrosion Treatment", slug: "anti-corrosion" },
-  { label: "3M Car Wraps", slug: "car-wraps" },
-  { label: "3M Car Mats", slug: "car-mats" },
+const highlights = [
+  { Icon: FaFlask,       label: "10+ Years of 3M Innovation" },
+  { Icon: FaMapMarkerAlt, label: "Certified Studio in Yelahanka" },
+  { Icon: FaCarAlt,      label: "All Car Brands Covered" },
+  { Icon: FaShieldAlt,   label: "Genuine 3M Products Only" },
 ];
 
 export default function WhoWeAre() {
@@ -29,10 +24,8 @@ export default function WhoWeAre() {
             className="who-img"
           />
           <div className="who-media-badge">
-            <span className="who-media-badge-value">2</span>
-            <span className="who-media-badge-label">
-              Studios in Bangalore
-            </span>
+            <span className="who-media-badge-value">10+</span>
+            <span className="who-media-badge-label">Years of Expertise</span>
           </div>
         </div>
 
@@ -47,30 +40,26 @@ export default function WhoWeAre() {
 
           <div className="who-body">
             <p>
-              We are a certified 3M Car Care Studio in Yelahanka — operating with the full backing of 3M's trusted product range and over 100 years of global automotive innovation and excellence.
+              Located in Yelahanka, Bangalore, 3M Car Care Studio is your trusted destination for professional car care - backed by over 100 years of 3M innovation and equipped with the latest tools and techniques.
             </p>
             <p>
-              From daily drivers to premium cars, every vehicle that enters our studio is handled with the same standard — thorough inspection, genuine 3M products and professional finishing.
+              Whether you want to protect your car&rsquo;s paint, preserve its interior or give it a showroom finish, our comprehensive range of services - from high-pressure wash and expert detailing to ceramic coating and Paint Protection Film - keeps your car looking new for years to come.
+            </p>
+            <p>
+              Every service at our Yelahanka studio is performed using genuine 3M certified products, applied by trained professionals who follow 3M&rsquo;s global standards - so the result you see is always consistent, reliable and long-lasting.
             </p>
           </div>
 
-          <div className="who-services">
-            <p className="who-services-eyebrow">
-              <span className="eyebrow-line" /> OUR CAR CARE SERVICES
-            </p>
-            <ul className="who-services-list">
-              {whoServices.map(({ label, slug }) => (
-                <li key={slug}>
-                  <Link href={`/services/${slug}`}>
-                    <FiCheck aria-hidden /> {label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <p className="who-services-note">
-              Backed by 3M's science-driven product portfolio, we serve all major car brands with certified protection, coating and care services in Yelahanka, Bangalore.
-            </p>
-          </div>
+          <ul className="who-highlights">
+            {highlights.map(({ Icon, label }) => (
+              <li key={label} className="who-highlight-item">
+                <span className="who-highlight-icon" aria-hidden>
+                  <Icon />
+                </span>
+                <span className="who-highlight-label">{label}</span>
+              </li>
+            ))}
+          </ul>
 
           <Link href="/services" className="btn btn-outline">
             EXPLORE OUR SERVICES <FiArrowRight />

@@ -130,7 +130,7 @@ export default function BookingForm() {
               <span className="bf-title-accent">on the schedule.</span>
             </h2>
             <p className="bf-lede">
-              Share a few details — our team will reach out within hours to
+              Share a few details - our team will reach out within hours to
               confirm your appointment.
             </p>
 
@@ -151,7 +151,7 @@ export default function BookingForm() {
               <span className="bf-success-icon">
                 <FiCheckCircle />
               </span>
-              <h3>Thanks — enquiry received.</h3>
+              <h3>Thanks - enquiry received.</h3>
               <p>Our team will reach out shortly to confirm your slot.</p>
             </div>
           ) : (

@@ -10,7 +10,7 @@ const pillars = [
   {
     Icon: FaAward,
     title: "Quality",
-    text: "Only genuine 3M products — backed by 100+ years of science, applied by trained professionals.",
+    text: "Only genuine 3M products, backed by 100+ years of science, applied by trained professionals.",
   },
   {
     Icon: FaHandHoldingHeart,
@@ -20,7 +20,7 @@ const pillars = [
   {
     Icon: FaBullseye,
     title: "Precision",
-    text: "Every job follows a disciplined process — from surface preparation to final quality inspection.",
+    text: "Every job follows a disciplined process from surface preparation to final quality inspection.",
   },
 ];
 
@@ -42,7 +42,7 @@ export default function OurPromise() {
           <p className="promise-body">
             Every 3M product we use has gone through decades of research and development. We combine that science with hands-on expertise to deliver consistent, reliable results on every vehicle.
           </p>
-          <p className="promise-body">At 3M Car Care Studio Yelahanka, we focus on doing the job right — the right product, applied correctly, with clear communication and no shortcuts.</p>
+          <p className="promise-body">At 3M Car Care Studio Yelahanka, we focus on doing the job right the right product, applied correctly, with clear communication and no shortcuts.</p>
         </div>
 
         <ul className="promise-pillars">

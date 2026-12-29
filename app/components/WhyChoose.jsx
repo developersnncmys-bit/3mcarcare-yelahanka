@@ -12,7 +12,7 @@ const reasons = [
   },
   {
     title: "Complete Car Care",
-    text: "Paint protection, coatings, detailing, interior care and styling — multiple solutions under one roof.",
+    text: "Paint protection, coatings, detailing, interior care and styling - multiple solutions under one roof.",
   },
   {
     title: "Attention to Detail",
@@ -104,7 +104,7 @@ export default function WhyChoose() {
             </p>
 
             <h2 className="why-title">
-              Six reasons you&apos;ll choose us —{" "}
+              Six reasons you&apos;ll choose us -{" "}
               <span className="why-title-accent">and stay.</span>
             </h2>
 

@@ -20,7 +20,7 @@ const concernOptions = [
   "Sun / heat control",
   "Underbody / anti-rust protection",
   "Styling & customisation",
-  "Not sure — please recommend",
+  "Not sure - please recommend",
 ];
 
 const locationOptions = ["Yelahanka"];
@@ -66,7 +66,7 @@ export default function FindRightCare() {
           {submitted ? (
             <div className="find-care-success">
               <p>
-                Thanks — we&rsquo;ve noted your requirements. Our team will be
+                Thanks - we&rsquo;ve noted your requirements. Our team will be
                 in touch shortly with a recommendation.
               </p>
             </div>

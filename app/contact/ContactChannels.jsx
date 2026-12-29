@@ -47,7 +47,7 @@ export default function ContactChannels() {
             Bangalore can help you understand the right solution based on your
             vehicle, its condition and your requirements. Whether you&rsquo;re
             considering paint protection, coatings, detailing, interior care or
-            styling — speak with our team before you decide.
+            styling - speak with our team before you decide.
           </p>
         </header>
 

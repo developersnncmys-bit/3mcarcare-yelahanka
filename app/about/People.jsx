@@ -25,10 +25,10 @@ export default function People() {
 
           <div className="people-body">
             <p>
-              Our team is trained in the proper application of 3M's certified product range — covering Paint Protection Film, Ceramic and Graphene Coatings, Sun Films, Interior treatments and more.
+              Our team is trained in the proper application of 3M's certified product range covering Paint Protection Film, Ceramic and Graphene Coatings, Sun Films, Interior treatments and more.
             </p>
             <p>
-              Every technician at our Yelahanka studio follows a process-driven approach rooted in 3M's global standards — consistent preparation, skilled application and careful finishing on every job.
+              Every technician at our Yelahanka studio follows a process-driven approach rooted in 3M's global standards consistent preparation, skilled application and careful finishing on every job.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export default function People() {
           </ul>
 
           <p className="people-note">
-            At 3M Car Care Studio Yelahanka, we take the time to do every service properly — because the quality of the result matters more than the speed of the process.
+            At 3M Car Care Studio Yelahanka, we take the time to do every service properly because the quality of the result matters more than the speed of the process.
           </p>
         </div>
 

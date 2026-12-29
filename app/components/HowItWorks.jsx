@@ -34,7 +34,7 @@ const steps = [
     tag: "Care",
     icon: <FiAward />,
     title: "Get Professional Care",
-    text: "Drop your vehicle at our Yelahanka studio — we handle the rest.",
+    text: "Drop your vehicle at our Yelahanka studio - we handle the rest.",
   },
 ];
 
@@ -51,7 +51,7 @@ export default function HowItWorks() {
             <span className="how-title-accent">Four steps.</span>
           </h2>
           <p className="how-sub">
-            Professional car care doesn&apos;t have to be complicated — four
+            Professional car care doesn&apos;t have to be complicated - four
             quick steps and you&apos;re done.
           </p>
         </header>

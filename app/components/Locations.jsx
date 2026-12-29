@@ -68,7 +68,7 @@ export default function Locations() {
 
               <div className="location-card-body">
                 <h3 className="location-name">
-                  3M Car Care Studio — {l.city}
+                  3M Car Care Studio - {l.city}
                 </h3>
 
                 <p className="location-intro">{l.intro}</p>
@@ -115,7 +115,7 @@ export default function Locations() {
           <div className="location-map">
             <iframe
               src={locations[0].mapEmbed}
-              title={`Map — 3M Car Care Studio ${locations[0].city}`}
+              title={`Map - 3M Car Care Studio ${locations[0].city}`}
               width="100%"
               height="100%"
               loading="lazy"

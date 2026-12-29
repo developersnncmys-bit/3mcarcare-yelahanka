@@ -9,7 +9,7 @@
   overflow: clip;
 }
 
-/* Fine diagonal line texture — appears in top-left corner only */
+/* Fine diagonal line texture - appears in top-left corner only */
 .why-grain {
   position: absolute;
   top: 0;
@@ -55,7 +55,7 @@
 }
 
 /* ==============================
-   LEFT — sticky editorial header
+   LEFT - sticky editorial header
 ================================= */
 .why-aside {
   position: sticky;
@@ -188,7 +188,7 @@
 }
 
 /* ==============================
-   RIGHT — numbered list
+   RIGHT - numbered list
 ================================= */
 .why-list {
   position: relative;
@@ -263,7 +263,7 @@
   width: 100%;
 }
 
-/* Rail node — centered on the track */
+/* Rail node - centered on the track */
 .why-node {
   position: absolute;
   left: -48px;

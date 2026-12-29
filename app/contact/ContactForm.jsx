@@ -99,7 +99,7 @@ export default function ContactForm() {
 
         {status === "success" ? (
           <div className="contact-form-success">
-            <h3>Thank you — we&rsquo;ve received your enquiry.</h3>
+            <h3>Thank you - we&rsquo;ve received your enquiry.</h3>
             <p>
               Our team will reach out to you shortly to discuss your
               requirement.

@@ -4,7 +4,7 @@ import "./StudioExperience.css";
 const highlights = [
   {
     tag: "Certified Products Only",
-    text: "Every service we offer uses genuine 3M products — the same range trusted by automotive professionals globally for over 100 years.",
+    text: "Every service we offer uses genuine 3M products - the same range trusted by automotive professionals globally for over 100 years.",
   },
   {
     tag: "Protection & Coatings",
@@ -44,7 +44,7 @@ export default function StudioExperience() {
           </h2>
 
           <p className="studio-exp-lede">
-            Our Yelahanka studio is fully equipped to handle the complete 3M automotive care portfolio — from paint surface protection to interior treatments and vehicle styling.
+            Our Yelahanka studio is fully equipped to handle the complete 3M automotive care portfolio - from paint surface protection to interior treatments and vehicle styling.
           </p>
           
 
