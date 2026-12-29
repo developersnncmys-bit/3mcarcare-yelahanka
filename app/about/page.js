@@ -1,12 +1,15 @@
 import Faq from "../components/Faq";
 import AboutHero from "./AboutHero";
 import WhoWeAre from "./WhoWeAre";
+import Stats from "./Stats";
+import BrandsWeServe from "./BrandsWeServe";
 import MissionVision from "./MissionVision";
 import Philosophy from "./Philosophy";
 import Standards from "./Standards";
 import People from "./People";
 import StudioExperience from "./StudioExperience";
 import OurPromise from "./OurPromise";
+import WhyChoose from "./WhyChoose";
 import AboutCta from "./AboutCta";
 
 export const metadata = {
@@ -46,12 +49,15 @@ export default function AboutPage() {
     <>
       <AboutHero />
       <WhoWeAre />
+      
+      <BrandsWeServe />
       <MissionVision />
-      <Philosophy />
+      {/* <Philosophy /> */}
       <Standards />
-      <People />
+      {/* <People /> */}
       <StudioExperience />
-      <OurPromise />
+      <Stats />
+      <WhyChoose />
       <AboutCta />
       <Faq
         eyebrow="COMMON QUESTIONS"

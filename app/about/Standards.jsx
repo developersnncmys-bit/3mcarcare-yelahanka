@@ -10,28 +10,28 @@ import "./Standards.css";
 const standards = [
   {
     Icon: FaClipboardCheck,
-    title: "Careful Preparation",
-    text: "We inspect the vehicle and prepare the required surfaces before beginning the service.",
+    title: "Thorough Inspection",
+    text: "Every vehicle is inspected before the service begins — we assess the paint condition, surface requirements and service suitability.",
   },
   {
     Icon: FaTools,
-    title: "Professional Application",
-    text: "Our team follows proper application methods to achieve a clean and consistent finish.",
+    title: "Genuine 3M Products",
+    text: "We use only certified 3M products — the same globally trusted range backed by 100+ years of science and research.",
   },
   {
     Icon: FaSearchPlus,
-    title: "Detail-Focused Work",
-    text: "We pay attention to small details that can make a noticeable difference to the final result.",
+    title: "Detail-Focused Application",
+    text: "Our trained technicians follow 3M's recommended application processes to deliver a clean, consistent and long-lasting finish.",
   },
   {
     Icon: FaComments,
-    title: "Clear Communication",
-    text: "We explain the recommended service, process and care requirements before starting the work.",
+    title: "Transparent Communication",
+    text: "We explain the service, the process and the aftercare requirements clearly before work begins — no surprises.",
   },
   {
     Icon: FaCheckDouble,
-    title: "Final Quality Check",
-    text: "Every vehicle is checked after completion before it is handed back to the customer.",
+    title: "Quality Handover",
+    text: "Every vehicle is thoroughly inspected after completion and handed back only when we are satisfied with the result.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function Standards() {
           </p>
           <h2 className="standards-title">The Standard Behind Every Detail</h2>
           <p className="standards-lede">
-            At Best 3M Car Care Studio in Yelahanka, quality starts before the actual treatment.
+            At 3M Car Care Studio Yelahanka, every job follows the same standard — backed by 3M's global processes and our team's attention to every detail.
           </p>
         </header>
 

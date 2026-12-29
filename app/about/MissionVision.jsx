@@ -20,10 +20,10 @@ export default function MissionVision() {
             </span>
             <h3 className="mv-card-title">Our Mission</h3>
             <p>
-              Our mission is to make professional car care reliable, convenient and customer-focused.
+              To deliver professional automotive care using 3M's certified products and 100+ years of proven science — protecting, maintaining and enhancing vehicles for every car owner in Yelahanka and Bangalore.
             </p>
             <p>
-              We combine quality products, proper preparation and professional application to help protect and maintain every vehicle.
+              We combine innovation with hands-on expertise to make quality car care accessible, reliable and customer-focused.
             </p>
           </article>
 
@@ -33,10 +33,10 @@ export default function MissionVision() {
             </span>
             <h3 className="mv-card-title">Our Vision</h3>
             <p>
-              We aim to become a trusted destination for professional vehicle care in Bangalore.
+              To be the most trusted automotive care studio in Yelahanka — built on 3M's global legacy, consistently high service standards and long-term customer relationships.
             </p>
             <p>
-              Our focus is on consistent workmanship, clear communication and customer satisfaction.
+              We aim to serve every car brand with equal dedication, transparent practices and results that speak for themselves.
             </p>
           </article>
         </div>

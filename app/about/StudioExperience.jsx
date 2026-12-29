@@ -3,8 +3,8 @@ import "./StudioExperience.css";
 
 const highlights = [
   {
-    tag: "Dedicated Work Areas",
-    text: "Each service is handled with appropriate preparation and attention to the vehicle's condition.",
+    tag: "Certified Products Only",
+    text: "Every service we offer uses genuine 3M products — the same range trusted by automotive professionals globally for over 100 years.",
   },
   {
     tag: "Protection & Coatings",
@@ -12,11 +12,11 @@ const highlights = [
   },
   {
     tag: "Interior & Vehicle Care",
-    text: "Maintain your cabin and vehicle with 3M Car Detailing, 3M Car Interior Cleaning, 3M Rodent Repellent Treatment and 3M Car Mats.",
+    text: "Maintain your cabin with 3M Car Detailing, 3M Interior GermKleen, 3M Rodent Repellent Treatment and 3M Anti-Corrosion Treatment.",
   },
   {
-    tag: "Styling & Protection",
-    text: "Personalise your vehicle with 3M Car Wraps while supporting long-term vehicle protection with 3M Anti-Corrosion Treatment.",
+    tag: "Styling & Personalisation",
+    text: "Personalise and upgrade your vehicle with 3M Car Wraps, 3M Car Mats and a range of protective finishing solutions.",
   },
 ];
 
@@ -44,7 +44,7 @@ export default function StudioExperience() {
           </h2>
 
           <p className="studio-exp-lede">
-           Our Yelahanka studio provides an organised environment for professional vehicle care.
+            Our Yelahanka studio is fully equipped to handle the complete 3M automotive care portfolio — from paint surface protection to interior treatments and vehicle styling.
           </p>
           
 

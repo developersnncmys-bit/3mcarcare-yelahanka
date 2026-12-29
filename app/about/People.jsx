@@ -2,12 +2,12 @@ import Image from "next/image";
 import "./People.css";
 
 const traits = [
-  "Detail-focused workmanship",
-  "Careful vehicle handling",
-  "Proper surface preparation",
-  "Professional application",
-  "Clear customer communication",
-  "Final quality inspection"
+  "Trained in 3M product application",
+  "Careful vehicle handling throughout",
+  "Thorough surface preparation",
+  "Process-driven professional application",
+  "Transparent customer communication",
+  "Final quality inspection before handover"
 ];
 
 export default function People() {
@@ -25,10 +25,10 @@ export default function People() {
 
           <div className="people-body">
             <p>
-              Good results depend on proper preparation, skilled application and careful finishing.
+              Our team is trained in the proper application of 3M's certified product range — covering Paint Protection Film, Ceramic and Graphene Coatings, Sun Films, Interior treatments and more.
             </p>
             <p>
-              Our team handles paint protection, coatings, detailing, interiors, sun control films, vehicle styling and protective treatments with attention to detail.
+              Every technician at our Yelahanka studio follows a process-driven approach rooted in 3M's global standards — consistent preparation, skilled application and careful finishing on every job.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export default function People() {
           </ul>
 
           <p className="people-note">
-            At Best 3M Car Care Studio in Yelahanka, we focus on completing every service with care rather than rushing through the process.
+            At 3M Car Care Studio Yelahanka, we take the time to do every service properly — because the quality of the result matters more than the speed of the process.
           </p>
         </div>
 

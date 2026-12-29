@@ -10,17 +10,17 @@ const pillars = [
   {
     Icon: FaAward,
     title: "Quality",
-    text: "Professional products and quality-focused workmanship.",
+    text: "Only genuine 3M products — backed by 100+ years of science, applied by trained professionals.",
   },
   {
     Icon: FaHandHoldingHeart,
     title: "Care",
-    text: "Careful handling of your vehicle throughout the service.",
+    text: "Your vehicle is treated with the same respect and attention regardless of its make or age.",
   },
   {
     Icon: FaBullseye,
     title: "Precision",
-    text: "Attention to detail from preparation to final inspection.",
+    text: "Every job follows a disciplined process — from surface preparation to final quality inspection.",
   },
 ];
 
@@ -40,9 +40,9 @@ export default function OurPromise() {
           <h2 className="promise-title">Your Car Matters to Us</h2>
 
           <p className="promise-body">
-            We believe professional car care should be built around quality, care and precision.
+            Every 3M product we use has gone through decades of research and development. We combine that science with hands-on expertise to deliver consistent, reliable results on every vehicle.
           </p>
-          <p className="promise-body">At Best 3M Car Care Studio in Yelahanka, we focus on suitable service recommendations, careful workmanship and transparent communication.</p>
+          <p className="promise-body">At 3M Car Care Studio Yelahanka, we focus on doing the job right — the right product, applied correctly, with clear communication and no shortcuts.</p>
         </div>
 
         <ul className="promise-pillars">

@@ -47,10 +47,10 @@ export default function WhoWeAre() {
 
           <div className="who-body">
             <p>
-             Every car has different requirements based on its condition, usage and owner's expectations.
+              We are a certified 3M Car Care Studio in Yelahanka — operating with the full backing of 3M's trusted product range and over 100 years of global automotive innovation and excellence.
             </p>
             <p>
-              At Best 3M Car Care Studio in Yelahanka, we understand these requirements before recommending a suitable service.
+              From daily drivers to premium cars, every vehicle that enters our studio is handled with the same standard — thorough inspection, genuine 3M products and professional finishing.
             </p>
           </div>
 
@@ -68,7 +68,7 @@ export default function WhoWeAre() {
               ))}
             </ul>
             <p className="who-services-note">
-              From paint protection and coatings to interior care and styling, we offer complete 3M car care services in Bangalore.
+              Backed by 3M's science-driven product portfolio, we serve all major car brands with certified protection, coating and care services in Yelahanka, Bangalore.
             </p>
           </div>
 

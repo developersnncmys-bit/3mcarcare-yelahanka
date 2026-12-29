@@ -87,11 +87,10 @@ export default function Philosophy() {
 
         <div className="philosophy-outro">
           <p className="philosophy-footnote">
-            At Premium 3M Car Care Studio in Yelahanka, every recommendation
-            is based on what your vehicle actually needs.
+            At 3M Car Care Studio Yelahanka, every recommendation is based on 3M's science, your vehicle's actual needs and your expectations — not a one-size-fits-all package.
           </p>
           <p className="philosophy-tagline">
-            Protect what matters. Preserve what you value.{" "}
+            Protect what you've invested. Preserve what you value.{" "}
             <span>Enhance what makes your car yours.</span>
           </p>
         </div>
