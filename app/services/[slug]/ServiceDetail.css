@@ -712,6 +712,7 @@
   color: #ffffff;
   padding: 70px 40px;
   overflow: hidden;
+  margin-top: 60px;
 }
 
 .svd-cta-strip::before {
@@ -976,4 +977,349 @@
   .svd-trust-item + .svd-trust-item::before {
     display: none;
   }
+}
+
+/* ==============================
+   PPF PRODUCT RANGE
+================================= */
+.svd-ppf-range {
+  padding: 80px 24px;
+  background: #f2f2f2;
+}
+.svd-ppf-range-inner { max-width: 1100px; margin: 0 auto; }
+.svd-ppf-range-head { margin-bottom: 44px; }
+.svd-ppf-range-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); text-transform: uppercase; margin-bottom: 12px;
+}
+.svd-ppf-range-title {
+  font-size: clamp(26px, 4vw, 36px); font-weight: 800; color: #111;
+  line-height: 1.15; margin-bottom: 10px;
+}
+.svd-ppf-range-accent { color: var(--brand-red); }
+.svd-ppf-range-lead { font-size: 15px; color: #555; max-width: 520px; }
+
+.svd-ppf-range-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+/* Card shell */
+.svd-ppf-range-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+.svd-ppf-range-card:hover {
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.11);
+  transform: translateY(-5px);
+}
+.svd-ppf-range-card--top { border-color: #111; }
+
+/* Card header */
+.svd-ppf-card-hd {
+  background: #ebebeb;
+  padding: 28px 20px 24px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+.svd-ppf-range-card--top .svd-ppf-card-hd {
+  background: #111;
+  border-bottom-color: rgba(255, 255, 255, 0.07);
+}
+
+.svd-ppf-tier {
+  display: block;
+  font-size: 10px; font-weight: 800; letter-spacing: 2.5px;
+  text-transform: uppercase; color: #aaa; margin-bottom: 14px;
+}
+.svd-ppf-range-card--top .svd-ppf-tier { color: rgba(255, 255, 255, 0.38); }
+
+.svd-ppf-warranty-yr {
+  font-size: 58px; font-weight: 900; line-height: 1;
+  color: var(--brand-red); margin-bottom: 7px;
+}
+.svd-ppf-warranty-yr span {
+  font-size: 22px; vertical-align: super; font-weight: 700; margin-left: 2px;
+}
+.svd-ppf-warranty-lbl {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; color: #bbb;
+}
+.svd-ppf-range-card--top .svd-ppf-warranty-lbl { color: rgba(255, 255, 255, 0.3); }
+
+/* Card body */
+.svd-ppf-card-bd { padding: 20px 20px 26px; }
+.svd-ppf-range-name {
+  font-size: 14px; font-weight: 700; color: #111;
+  margin-bottom: 4px; line-height: 1.35;
+}
+.svd-ppf-range-meta { font-size: 12px; color: #999; margin-bottom: 16px; }
+.svd-ppf-range-feat {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 9px;
+}
+.svd-ppf-range-feat li {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 12px; color: #555;
+}
+.svd-ppf-range-feat li svg { color: var(--brand-red); flex-shrink: 0; font-size: 11px; }
+
+/* ==============================
+   PPF COVERAGE PACKAGES
+================================= */
+.svd-ppf-coverage {
+  padding: 80px 24px;
+  background: #111;
+}
+.svd-ppf-coverage-inner { max-width: 1100px; margin: 0 auto; }
+.svd-ppf-coverage-head { margin-bottom: 44px; }
+.svd-ppf-coverage-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); text-transform: uppercase; margin-bottom: 12px;
+}
+.svd-ppf-coverage-title {
+  font-size: clamp(26px, 4vw, 36px); font-weight: 800; color: #fff;
+  line-height: 1.15; margin-bottom: 10px;
+}
+.svd-ppf-coverage-accent { color: var(--brand-red); }
+.svd-ppf-coverage-lead { font-size: 15px; color: rgba(255, 255, 255, 0.5); max-width: 520px; }
+
+.svd-ppf-cov-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.svd-ppf-cov-row {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  border-left: 3px solid transparent;
+  transition: background 0.2s ease;
+}
+.svd-ppf-cov-row:last-child { border-bottom: none; }
+.svd-ppf-cov-row:hover { background: rgba(255, 255, 255, 0.04); }
+
+.svd-ppf-cov-row--featured {
+  border-left-color: var(--brand-red);
+  background: rgba(227, 6, 19, 0.05);
+}
+.svd-ppf-cov-row--featured:hover { background: rgba(227, 6, 19, 0.09); }
+
+.svd-ppf-cov-num {
+  font-size: 22px; font-weight: 800;
+  color: rgba(255, 255, 255, 0.15);
+  line-height: 1; letter-spacing: -0.5px;
+}
+.svd-ppf-cov-row--featured .svd-ppf-cov-num { color: rgba(227, 6, 19, 0.45); }
+
+.svd-ppf-cov-name {
+  font-size: 16px; font-weight: 700; color: #fff;
+  line-height: 1.3; margin: 0;
+}
+
+.svd-ppf-cov-tags {
+  display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end;
+}
+.svd-ppf-cov-tag {
+  font-size: 11px; font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 4px 10px; border-radius: 999px;
+  white-space: nowrap;
+}
+.svd-ppf-cov-row--featured .svd-ppf-cov-tag {
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(227, 6, 19, 0.1);
+  border-color: rgba(227, 6, 19, 0.2);
+}
+
+/* ==============================
+   PPF CARE TIPS
+================================= */
+.svd-ppf-care {
+  padding: 100px 24px;
+  background: #f3f3f3;
+}
+.svd-ppf-care-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.svd-ppf-care-head {
+  position: sticky; top: 100px;
+}
+.svd-ppf-care-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); text-transform: uppercase; margin-bottom: 14px;
+}
+.svd-ppf-care-title {
+  font-size: clamp(26px, 3.5vw, 34px); font-weight: 800; color: #111;
+  line-height: 1.15; margin-bottom: 14px;
+}
+.svd-ppf-care-accent { color: var(--brand-red); }
+.svd-ppf-care-lead {
+  font-size: 15px; color: #666; line-height: 1.65;
+}
+
+.svd-ppf-care-list {
+  list-style: none; padding: 0; margin: 0;
+  border-top: 1px solid #d8d8d8;
+}
+.svd-ppf-care-item {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #d8d8d8;
+}
+.svd-ppf-care-num {
+  flex-shrink: 0;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); line-height: 1; min-width: 22px;
+}
+.svd-ppf-care-text {
+  font-size: 15px; color: #3a3a3a; line-height: 1.65; margin: 0;
+}
+
+/* ==============================
+   CERAMIC TREATMENT TIERS
+================================= */
+.svd-cer-tiers {
+  padding: 80px 24px 100px;
+  background: #111;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.svd-cer-tiers-inner { max-width: 1100px; margin: 0 auto; }
+.svd-cer-tiers-head { margin-bottom: 44px; }
+.svd-cer-tiers-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); text-transform: uppercase; margin-bottom: 12px;
+}
+.svd-cer-tiers-title {
+  font-size: clamp(26px, 4vw, 36px); font-weight: 800; color: #fff;
+  line-height: 1.15; margin-bottom: 10px;
+}
+.svd-cer-tiers-accent { color: var(--brand-red); }
+.svd-cer-tiers-lead { font-size: 15px; color: rgba(255, 255, 255, 0.55); max-width: 520px; }
+
+.svd-cer-tiers-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.svd-cer-tier-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px; padding: 28px 24px;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.svd-cer-tier-card:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+}
+.svd-cer-tier-card--featured {
+  border-color: var(--brand-red);
+  background: rgba(227, 6, 19, 0.08);
+}
+.svd-cer-tier-card--featured:hover { background: rgba(227, 6, 19, 0.12); }
+
+.svd-cer-tier-name { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+.svd-cer-tier-dur {
+  display: inline-block;
+  font-size: 12px; font-weight: 700;
+  color: var(--brand-red);
+  background: rgba(227, 6, 19, 0.15);
+  padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
+}
+.svd-cer-tier-product {
+  font-size: 12px; color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 20px; padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.svd-cer-tier-list {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.svd-cer-tier-list li {
+  display: flex; align-items: flex-start; gap: 8px;
+  font-size: 13px; color: rgba(255, 255, 255, 0.75); line-height: 1.4;
+}
+.svd-cer-tier-list li svg { color: var(--brand-red); flex-shrink: 0; margin-top: 2px; }
+
+/* ==============================
+   GRAPHENE SERVICE PROCESS
+================================= */
+.svd-grph-process {
+  padding: 80px 24px;
+  background: #f9f9f9;
+}
+.svd-grph-process-inner { max-width: 1100px; margin: 0 auto; }
+.svd-grph-process-head { margin-bottom: 44px; }
+.svd-grph-process-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  color: var(--brand-red); text-transform: uppercase; margin-bottom: 12px;
+}
+.svd-grph-process-title {
+  font-size: clamp(26px, 4vw, 36px); font-weight: 800; color: #111;
+  line-height: 1.15; margin-bottom: 10px;
+}
+.svd-grph-process-accent { color: var(--brand-red); }
+.svd-grph-process-lead { font-size: 15px; color: #555; max-width: 520px; }
+
+.svd-grph-process-grid {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+}
+.svd-grph-step {
+  display: flex; align-items: center; gap: 12px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px; padding: 14px 16px;
+  transition: box-shadow 0.2s ease;
+}
+.svd-grph-step:hover { box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); }
+.svd-grph-step-num {
+  font-size: 11px; font-weight: 800; letter-spacing: 0.5px;
+  color: var(--brand-red); flex-shrink: 0; min-width: 24px;
+}
+.svd-grph-step-label { font-size: 13px; font-weight: 600; color: #333; }
+
+/* ==============================
+   RESPONSIVE — NEW SECTIONS
+================================= */
+@media (max-width: 900px) {
+  .svd-ppf-range-grid { grid-template-columns: repeat(2, 1fr); }
+  .svd-ppf-cov-card { padding: 30px 24px; }
+  .svd-ppf-care-inner { grid-template-columns: 1fr; gap: 40px; }
+  .svd-ppf-care-head { position: static; }
+}
+@media (max-width: 768px) {
+  .svd-cer-tiers-grid { grid-template-columns: 1fr; }
+  .svd-grph-process-grid { grid-template-columns: repeat(2, 1fr); }
+  .svd-ppf-cov-row { grid-template-columns: 48px 1fr; padding: 18px 20px; }
+  .svd-ppf-cov-tags { display: none; }
+}
+@media (max-width: 640px) {
+  .svd-ppf-range, .svd-ppf-coverage, .svd-ppf-care,
+  .svd-cer-tiers, .svd-grph-process { padding: 50px 20px; }
+}
+@media (max-width: 480px) {
+  .svd-ppf-range-grid { grid-template-columns: 1fr; }
+  .svd-grph-process-grid { grid-template-columns: 1fr; }
 }

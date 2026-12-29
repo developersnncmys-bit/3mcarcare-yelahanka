@@ -22,7 +22,13 @@ const trustChips = [
 ];
 
 export default function ServiceDetail({ service }) {
-  const { hero, image, category, intro, sections, features, faqs } = service;
+  const {
+    hero, image, category, intro, sections, features,
+    productRange, coveragePackages, careTips,
+    treatmentTiers,
+    serviceProcess,
+    faqs,
+  } = service;
 
   return (
     <>
@@ -193,6 +199,178 @@ export default function ServiceDetail({ service }) {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+      )}
+
+      {/* ============== PPF PRODUCT RANGE ============== */}
+      {productRange && productRange.length > 0 && (
+        <section className="svd-ppf-range">
+          <div className="svd-ppf-range-inner">
+            <header className="svd-ppf-range-head">
+              <p className="svd-ppf-range-eyebrow">
+                <span className="svd-eyebrow-bar" /> PRODUCT RANGE
+              </p>
+              <h2 className="svd-ppf-range-title">
+                3M PPF <span className="svd-ppf-range-accent">Series Options</span>
+              </h2>
+              <p className="svd-ppf-range-lead">
+                Four protection levels to match your vehicle and budget — all backed by 3M warranty.
+              </p>
+            </header>
+            <div className="svd-ppf-range-grid">
+              {productRange.map((p) => (
+                <article
+                  key={p.name}
+                  className={`svd-ppf-range-card${p.tier === "Best" ? " svd-ppf-range-card--top" : ""}`}
+                >
+                  <div className="svd-ppf-card-hd">
+                    <span className="svd-ppf-tier">{p.tier}</span>
+                    <p className="svd-ppf-warranty-yr">
+                      {p.warranty.split(" ")[0]}<span>yr</span>
+                    </p>
+                    <p className="svd-ppf-warranty-lbl">3M Warranty</p>
+                  </div>
+                  <div className="svd-ppf-card-bd">
+                    <h3 className="svd-ppf-range-name">{p.name}</h3>
+                    <p className="svd-ppf-range-meta">{p.thickness} · {p.finish}</p>
+                    <ul className="svd-ppf-range-feat">
+                      <li><FiCheck /><span>{p.stainResistance} stain resistance</span></li>
+                      {p.hydrophobic && <li><FiCheck /><span>Hydrophobic coating</span></li>}
+                      <li><FiCheck /><span>Self-healing technology</span></li>
+                      <li><FiCheck /><span>High gloss clarity</span></li>
+                    </ul>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ============== PPF COVERAGE PACKAGES ============== */}
+      {coveragePackages && coveragePackages.length > 0 && (
+        <section className="svd-ppf-coverage">
+          <div className="svd-ppf-coverage-inner">
+            <header className="svd-ppf-coverage-head">
+              <p className="svd-ppf-coverage-eyebrow">
+                <span className="svd-eyebrow-bar" /> COVERAGE OPTIONS
+              </p>
+              <h2 className="svd-ppf-coverage-title">
+                Protection <span className="svd-ppf-coverage-accent">Packages</span>
+              </h2>
+              <p className="svd-ppf-coverage-lead">
+                From essential touch-point coverage to whole-car protection — pick what fits your car and driving habits.
+              </p>
+            </header>
+            <ul className="svd-ppf-cov-list">
+              {coveragePackages.map((pkg, i) => (
+                <li
+                  key={pkg.name}
+                  className={`svd-ppf-cov-row${i === coveragePackages.length - 1 ? " svd-ppf-cov-row--featured" : ""}`}
+                >
+                  <span className="svd-ppf-cov-num">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="svd-ppf-cov-name">{pkg.name}</h3>
+                  <div className="svd-ppf-cov-tags">
+                    {pkg.coverage.split(", ").map((area, j) => (
+                      <span key={j} className="svd-ppf-cov-tag">{area}</span>
+                    ))}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* ============== PPF CARE TIPS ============== */}
+      {careTips && careTips.length > 0 && (
+        <section className="svd-ppf-care">
+          <div className="svd-ppf-care-inner">
+            <header className="svd-ppf-care-head">
+              <p className="svd-ppf-care-eyebrow">
+                <span className="svd-eyebrow-bar" /> MAINTENANCE GUIDE
+              </p>
+              <h2 className="svd-ppf-care-title">
+                Care &amp; <span className="svd-ppf-care-accent">Maintenance</span>
+              </h2>
+              <p className="svd-ppf-care-lead">
+                Keep your 3M Paint Protection Film in excellent condition with these care guidelines.
+              </p>
+            </header>
+            <ul className="svd-ppf-care-list">
+              {careTips.map((tip, i) => (
+                <li key={i} className="svd-ppf-care-item">
+                  <span className="svd-ppf-care-num" aria-hidden>
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <p className="svd-ppf-care-text">{tip}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* ============== CERAMIC TREATMENT TIERS ============== */}
+      {treatmentTiers && treatmentTiers.length > 0 && (
+        <section className="svd-cer-tiers">
+          <div className="svd-cer-tiers-inner">
+            <header className="svd-cer-tiers-head">
+              <p className="svd-cer-tiers-eyebrow">
+                <span className="svd-eyebrow-bar" /> TREATMENT OPTIONS
+              </p>
+              <h2 className="svd-cer-tiers-title">
+                Choose Your <span className="svd-cer-tiers-accent">Package</span>
+              </h2>
+              <p className="svd-cer-tiers-lead">
+                3M Ceramic Coating is available in three tiers — from a short-term refresh to long-term protection.
+              </p>
+            </header>
+            <div className="svd-cer-tiers-grid">
+              {treatmentTiers.map((tier) => (
+                <article
+                  key={tier.name}
+                  className={`svd-cer-tier-card${tier.featured ? " svd-cer-tier-card--featured" : ""}`}
+                >
+                  <h3 className="svd-cer-tier-name">{tier.name}</h3>
+                  <span className="svd-cer-tier-dur">{tier.duration}</span>
+                  <p className="svd-cer-tier-product">{tier.product}</p>
+                  <ul className="svd-cer-tier-list">
+                    {tier.highlights.map((h, i) => (
+                      <li key={i}><FiCheck /><span>{h}</span></li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ============== GRAPHENE SERVICE PROCESS ============== */}
+      {serviceProcess && serviceProcess.length > 0 && (
+        <section className="svd-grph-process">
+          <div className="svd-grph-process-inner">
+            <header className="svd-grph-process-head">
+              <p className="svd-grph-process-eyebrow">
+                <span className="svd-eyebrow-bar" /> SERVICE PROCESS
+              </p>
+              <h2 className="svd-grph-process-title">
+                How We <span className="svd-grph-process-accent">Apply It</span>
+              </h2>
+              <p className="svd-grph-process-lead">
+                Every 3M Graphene Coating job follows a structured 15-step process — from the first wash to final vehicle handover.
+              </p>
+            </header>
+            <ol className="svd-grph-process-grid">
+              {serviceProcess.map((step, i) => (
+                <li key={i} className="svd-grph-step">
+                  <span className="svd-grph-step-num">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="svd-grph-step-label">{step}</span>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
       )}
